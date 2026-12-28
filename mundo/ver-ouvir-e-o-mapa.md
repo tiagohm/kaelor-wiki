@@ -49,6 +49,7 @@ Você vê a tela inteira, menos o que uma montanha esconde. O que está fora del
 - **R15.** **Marcar um destino:** um clique em qualquer quadrado do mapa, mesmo em um que você nunca viu. Só há um destino por vez. Outro clique nele o tira.
 - **R16.** Uma seta na borda da tela aponta para o destino em linha reta, sem olhar o caminho. Quando ele entra na tela, uma caixa de quatro cantos com um ponto no meio mostra o quadrado.
 - **R17.** O destino some quando você pisa nele, mesmo sem parar. Passar por cima com a [Investida](../habilidades/investida.md) não conta: vale só o quadrado em que ela para.
+- **R18.** Um losango amarelo mostra a mochila que ficou onde você [morreu](../acoes/morrer.md), por mais longe que esteja.
 
 ## Roadmap
 

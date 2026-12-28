@@ -83,10 +83,10 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 
 ## As telas
 
-- **R36.** A mochila abre à direita. A ficha do personagem e o posto abrem à esquerda, um de cada vez. O personagem continua à vista entre os painéis. O mapa ocupa a tela toda.
+- **R36.** A mochila abre à direita. A ficha do personagem e o posto abrem à esquerda, um de cada vez. O personagem continua à vista entre os painéis. O mapa ocupa a tela toda, e a [tela da morte](../acoes/morrer.md) também. Com ela aberta, nenhuma outra abre.
 - **R37.** A tela do posto **abre sozinha**, com a mochila ao lado, quando você para de frente para ele. Fecha sozinha quando você anda ou se vira. Se você a fecha, ela só volta com a tecla E, ou quando você sai e para ali de novo.
 - **R38.** O botão **Fixar** impede a mochila ou o posto de fechar sozinho. Longe do posto, a tela dele só mostra o que se faz sem posto.
-- **R39.** Só o mapa e a ficha pausam o jogo. Com a mochila e o posto abertos, o mundo continua.
+- **R39.** Só o mapa, a ficha e a tela da morte pausam o jogo. Com a mochila e o posto abertos, o mundo continua.
 - **R40.** Um clique em algo que está na mochila, no corpo, no cinto ou no uso rápido abre uma caixa ao lado. Ela diz o que é, a qualidade, o peso e o que faz, com os números do seu personagem. Uma arma ou uma roupa da mochila é comparada com a que está em uso. Os botões da caixa são o que dá para fazer com o item. Outro clique no mesmo lugar a fecha.
 - **R41.** O **uso rápido** se escolhe na caixa de uma comida ou poção que está na mochila, com um botão para cada um dos quatro lugares. Quando ela acaba, o lugar continua com ela e mostra zero.
 - **R42.** O botão **Fabricar**, na mochila, abre em qualquer lugar a tela do que se faz sem posto. Ela não fecha sozinha, nem com a tecla E, que continua a agir no mundo. Mas, se você para diante de um posto com ela aberta, ela passa a mostrá-lo, e fecha quando você sai dali.

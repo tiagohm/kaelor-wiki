@@ -88,7 +88,7 @@ Como é o mundo de Kaelor, o que vive nele e o que dá para fazer. Cada página 
 - [Lutar](acoes/lutar.md) (ACO-004): golpes, acerto, abertura e bloqueio.
 - [Comer, beber e descansar](acoes/comer-beber-e-descansar.md) (ACO-005): a fome, e como a vida e a mana voltam.
 - [Carregar e vestir](acoes/carregar-e-vestir.md) (ACO-006): o peso, o cinto e o que se veste.
-- [Morrer](acoes/morrer.md) (ACO-007): onde se acorda, o que fica e o que se perde.
+- [Morrer](acoes/morrer.md) (ACO-007): onde se acorda, o que fica e a mochila que espera por você.
 - [Fila de pedidos e pausa](acoes/fila-de-pedidos-e-pausa.md) (ACO-008): o que vale para todas as ações, e quando o jogo para.
 
 ## Tela

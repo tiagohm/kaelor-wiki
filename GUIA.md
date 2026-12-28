@@ -162,7 +162,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | Levar mais                                          | SIS-06 R7                    | Roadmap de ACO-006                        |
 | Marcar itens                                        | SIS-06 R29                   | Roadmap de ACO-006                        |
 | Quando se morre                                     | SIS-11 R1                    | ACO-007, quadro                           |
-| A tela da morte                                     | SIS-11 R2                    | Roadmap de ACO-007                        |
+| A tela da morte                                     | SIS-11 R2                    | ACO-007 R10                               |
 | A mesma hora do mundo                               | SIS-11 R3                    | ACO-007 R1                                |
 | Nada desfaz a morte                                 | SIS-11 R4                    | ACO-007 R4                                |
 | Onde se acorda                                      | SIS-11 R6 a R8               | ACO-007, quadro e Roadmap                 |
@@ -170,8 +170,8 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | Como se acorda                                      | SIS-11 R11                   | ACO-007, quadro, e R8                     |
 | O desgaste ao morrer                                | SIS-11 R12                   | Roadmap de ACO-007                        |
 | Refeição no povoado                                 | SIS-11 R13                   | Roadmap de ACO-007                        |
-| A mochila que fica                                  | SIS-11 R15 a R20, SIS-06 R33 | Roadmap de ACO-007                        |
-| A segunda morte                                     | SIS-11 R21                   | Roadmap de ACO-007                        |
+| A mochila que fica                                  | SIS-11 R15 a R20, SIS-06 R33 | ACO-007 R7 e R11 a R14                    |
+| A segunda morte                                     | SIS-11 R21                   | ACO-007 R15 e R16                         |
 | Os viajantes                                        | SIS-11 R22 e R23             | Roadmap de ACO-007                        |
 | O animal que espera                                 | SIS-11 R24                   | Roadmap de ACO-007                        |
 | Só uma ação por vez                                 | SIS-01 R14                   | ACO-008 R1                                |
@@ -268,7 +268,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | A mesma regra para as criaturas            | SIS-20 R21                  | MUN-002 R4                                                |
 | O mapa                                     | SIS-28 R1 e R2              | MUN-002 R13 e R14                                         |
 | O destino                                  | SIS-28 R3                   | MUN-002 R15 a R17                                         |
-| O que o mapa marca                         | SIS-28 R4 e R5              | Roadmap de MUN-002                                        |
+| O que o mapa marca                         | SIS-28 R4 e R5              | MUN-002 R18 e Roadmap                                     |
 | Mapas de cavernas e ruínas                 | SIS-28 R6                   | Roadmap de MUN-002                                        |
 | Placas                                     | SIS-28 R7                   | Roadmap de MUN-002                                        |
 | De que distância se ouve                   | SIS-28 R9 e R10             | MUN-002 R9                                                |
@@ -325,7 +325,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | Vários personagens no mesmo mundo          | SIS-10 R4 a R6              | MUN-004 R3 e Roadmap                                      |
 | O que dura e o que se refaz                | SIS-10 R7                   | MUN-004 R7, R8 e Roadmap                                  |
 | O jogo salva sozinho                       | SIS-10 R9                   | MUN-004 R1 e R2                                           |
-| O que é salvo na hora                      | SIS-10 R10                  | Roadmap de MUN-004                                        |
+| O que é salvo na hora                      | SIS-10 R10                  | MUN-004 R16 e Roadmap                                     |
 | O que pede confirmação                     | SIS-10 R11                  | PER-001 R13, Roadmap de MUN-004                           |
 | O sinal de que o jogo está salvando        | SIS-10 R12                  | Roadmap de MUN-004                                        |
 | O que se encontra ao voltar                | SIS-10 R13                  | MUN-004 R5 a R9                                           |

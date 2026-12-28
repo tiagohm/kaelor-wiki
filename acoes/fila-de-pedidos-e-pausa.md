@@ -43,7 +43,7 @@ O personagem faz uma coisa por vez. O que você pede enquanto isso espera em uma
 
 ## A pausa
 
-- **R12.** O jogo pausa com a tecla P, com o mapa ou a ficha do personagem abertos e quando a janela perde o foco.
+- **R12.** O jogo pausa com a tecla P, com o mapa ou a ficha do personagem abertos, na [tela da morte](morrer.md) e quando a janela perde o foco.
 - **R13.** A mochila e o posto **não pausam**. Com eles abertos, o mundo continua, e o personagem pode ser atacado.
 - **R14.** Em pausa, não se pede nenhuma ação, nem para depois, e não se experimentam materiais. Dá para olhar tudo, marcar o destino no mapa, distribuir pontos, escolher o uso rápido, fixar um painel e tirar pedidos da fila.
 - **R15.** A fila espera durante a pausa, e continua na volta.

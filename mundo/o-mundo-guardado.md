@@ -10,16 +10,17 @@ conferido: 2026-12-28
 
 O jogo salva sozinho, e o que aconteceu não se desfaz. Ao voltar, você encontra tudo como deixou.
 
-| Dado                       | Valor                                                      |
-| -------------------------- | ---------------------------------------------------------- |
-| Salva                      | A cada 30 segundos de jogo, em toda pausa e ao sair        |
-| Se o jogo fecha de repente | Perdem-se no máximo os últimos 30 segundos                 |
-| Com o jogo fechado         | Nada muda, e o tempo não passa                             |
-| Perto do personagem        | Até 60 quadrados para os lados e 34 para cima e para baixo |
+| Dado                       | Valor                                                          |
+| -------------------------- | -------------------------------------------------------------- |
+| Salva                      | A cada 30 segundos de jogo, em toda pausa, ao morrer e ao sair |
+| Se o jogo fecha de repente | Perdem-se no máximo os últimos 30 segundos                     |
+| Com o jogo fechado         | Nada muda, e o tempo não passa                                 |
+| Perto do personagem        | Até 60 quadrados para os lados e 34 para cima e para baixo     |
 
 ## Salvar
 
 - **R1.** O jogo salva sozinho. Não há botão para isso.
+- **R16.** [Morrer](../acoes/morrer.md) é salvo na hora. Fechar o jogo logo depois não desfaz a morte.
 - **R2.** Só fica guardado o momento mais recente. Não dá para voltar a um anterior, nem depois de um engano ou de [morrer](../acoes/morrer.md).
 - **R3.** Por enquanto, há um mundo só, com um personagem.
 - **R4.** Um mundo que já existe continua como é, mesmo quando uma versão nova do jogo cria mundos diferentes.
@@ -52,7 +53,7 @@ O que se perde é a ação que estava no meio e a fila, como diz [Fila de pedido
 
 ## Roadmap
 
-- **M1 · Aprovado.** Morrer, fabricar e subir de nível são salvos na hora. Depois, também abrir um baú, comprar, vender e descobrir um lugar.
+- **M1 · Aprovado.** Fabricar e subir de nível também são salvos na hora. Depois, abrir um baú, comprar, vender e descobrir um lugar.
 - **M2 · Aprovado.** Um sinal discreto mostra quando o jogo está salvando.
 - **M3 · Aprovado.** Ao criar um mundo, você escolhe a seed ou deixa que ela seja sorteada. A mesma seed dá sempre o mesmo mundo.
 - **M4 · Aprovado.** Plantas e animais voltam, no prazo que está na página de cada um, esteja você perto ou longe. Quase sempre, volta a cada vez metade do que falta. Se não sobrou nenhum na área, a volta demora o dobro para começar. Os animais chegam andando, de fora da vista. Pedras e minérios não voltam.
