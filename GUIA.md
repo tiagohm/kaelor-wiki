@@ -12,14 +12,13 @@ As decisões por trás dele são DEC-214, DEC-215, DEC-218 a DEC-221 e DEC-223, 
 
 ## 2. A página
 
-**[APROVADO]** Em cima, só o que já está no jogo. No fim, o **Roadmap**, com o que pode vir, e o **changelog**, com o que já mudou.
+**[APROVADO]** Em cima, só o que já está no jogo. No fim, o **Roadmap**, com o que pode vir.
 
 1. **Cabeçalho,** entre as duas linhas `---`: `id`, `nome`, `tipo`, `texto` (rascunho ou em vigor) e `conferido`, o dia em que a página foi comparada com o jogo.
 2. **Uma frase** que diz o que é a coisa e o que mais importa saber dela.
 3. **Quadro de dados.** Só entra a linha que tem o que dizer. O código cita o quadro pelo ID da página.
 4. **As seções do modelo,** na ordem. O comportamento vem antes dos números. Uma seção vazia sai.
 5. **Roadmap.**
-6. **Changelog,** só a partir da primeira mudança.
 
 Se a coisa ainda não existe, a página abre com **Ainda não está no jogo**, e a ficha toda fica no Roadmap.
 
@@ -412,37 +411,13 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 - O que é recusado sai da página e fica registrado em `REJECTED_IDEAS.md`, com o motivo.
 - Um valor que o jogo usa sem o design ter dito fica no texto, porque é verdade, e ganha uma linha Em aberto.
 
-## 5. Changelog
-
-**[APROVADO]** Fica abaixo do Roadmap, e diz a data e o que mudou. O que decide o que fazer é o assunto da regra, e não o tamanho da mudança. Nada fica riscado, porque a página descreve o jogo de hoje.
-
-| O que aconteceu                           | A regra                                      | O changelog            |
-| ----------------------------------------- | -------------------------------------------- | ---------------------- |
-| O assunto é o mesmo, mas a resposta mudou | Mantém o número e recebe o texto novo        | Diz como era           |
-| O assunto deixou de existir               | Sai do texto, e o número não é usado de novo | Guarda o que ela dizia |
-| O assunto é novo                          | Recebe o próximo número livre                | Registra a entrada     |
-
-- **[APROVADO]** Só entra o que muda uma regra ou um valor do quadro. Correção de escrita e mudança no Roadmap ficam fora.
-- **[APROVADO]** A linha entra quando a mudança já está no jogo.
-- A mudança mais nova fica em cima.
-- Uma linha que revela um segredo fica em um bloco `<details>`, como diz a seção 6.
-
-Um exemplo, com mudanças inventadas:
-
-| Data       | O que mudou                                                     |
-| ---------- | --------------------------------------------------------------- |
-| 10/01/2027 | **Recarga:** de 8 para 10 segundos                              |
-| 10/01/2027 | **R5** mudou: o golpe da arma leve passou de 15 para 17 de dano |
-| 07/01/2027 | **R13** entrou                                                  |
-| 05/01/2027 | **R10** saiu: "Faz o ruído de quem corre"                       |
-
-## 6. Receitas e segredos
+## 5. Receitas e segredos
 
 **[APROVADO]** Ficam escondidos até o leitor clicar. Em Markdown, é um bloco `<details>`, com uma linha vazia depois do `<summary>` e outra antes do fim. O título diz o que há dentro sem o revelar.
 
 É segredo o que o jogador sente prazer em descobrir sozinho: uma receita, um lugar escondido, um comportamento raro. **Não é segredo** o que ele precisa para não ser pego de surpresa pela primeira página, como a vida e os ataques comuns de uma criatura.
 
-## 7. Como escrever
+## 6. Como escrever
 
 - Fale do mundo, e não do código. Nada de nomes de arquivo, números de decisão, alternativas recusadas ou contas de balanceamento.
 - Frases curtas, com os termos do glossário.
@@ -452,18 +427,17 @@ Um exemplo, com mudanças inventadas:
 - O que os moradores contam fica em **O que se diz**, separado do que é verdade.
 - Cada valor mora em uma só página. As outras levam até ela por um link. A lista geral de criaturas e de itens é a exceção, e o site deve montá-la a partir das páginas.
 
-## 8. Desenhos
+## 7. Desenhos
 
 Ficam em `imagens/`, copiados dos aprovados em `docs/SPRITES/` e ampliados quatro vezes, sem suavizar. Quando o desenho do jogo muda, a cópia muda junto.
 
-## 9. Quando o jogo muda
+## 8. Quando o jogo muda
 
 1. O texto muda na mesma entrega, e a linha sai do Roadmap, se havia uma. A seção 5 diz o que fazer com o número.
-2. O changelog recebe uma linha.
-3. A página é relida ao lado do jogo, e `conferido` recebe a data.
-4. As páginas que levam até ela são conferidas.
+2. A página é relida ao lado do jogo, e `conferido` recebe a data.
+3. As páginas que levam até ela são conferidas.
 
-## 10. O que o site precisa fazer
+## 9. O que o site precisa fazer
 
 Requisitos para o projeto de desenvolvimento, que vai montá-lo:
 
