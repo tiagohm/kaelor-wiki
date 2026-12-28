@@ -81,6 +81,9 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 | **R34.** Um som fora da vista ou um destino no mapa                    | Na borda da tela, como explica a página [Ver, ouvir e o mapa](../mundo/ver-ouvir-e-o-mapa.md)                                                                                                                               |
 | **R35.** A pausa ou a falta de conexão                                 | Uma faixa no alto, no centro                                                                                                                                                                                                |
 
+- **R43.** Quando o jogo é salvo, a palavra **Salvando** aparece por um instante embaixo do relógio.
+- **R44.** Em uma janela menor que 1280 por 720, o jogo para, e um aviso cobre a tela e diz o tamanho de que ele precisa. Ele volta de onde parou quando a janela cresce.
+
 ## As telas
 
 - **R36.** A mochila abre à direita. A ficha do personagem e o posto abrem à esquerda, um de cada vez. O personagem continua à vista entre os painéis. O mapa ocupa a tela toda, e a [tela da morte](../acoes/morrer.md) também. Com ela aberta, nenhuma outra abre.
@@ -93,18 +96,17 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 
 ## Roadmap
 
-- **M1 · Aprovado.** O jogo recusa uma janela menor que 1280 por 720.
-- **M2 · Planejado.** Uma tela de opções, em que se trocam as teclas, se escolhe o tamanho da interface, em 100%, 125% ou 150%, e se desliga o número do dano.
-- **M3 · Planejado.** Esc, sem nenhuma tela aberta, abre o menu.
-- **M4 · Planejado.** Duas telas novas: as habilidades, na tecla K, e o livro de descobertas, na L. Duas habilidades de criação, nas teclas 7 e 8.
-- **M5 · Planejado.** Telas para o baú, a negociação, a conversa e o encantamento.
-- **M6 · Planejado.** Parar o ponteiro sobre qualquer símbolo mostra o nome dele e uma frase curta.
-- **M7 · Planejado.** O frio, o calor, os efeitos de luta e os benefícios de uma refeição também aparecem junto das barras.
-- **M8 · Planejado.** A pouca vida e um nível novo têm som próprio.
-- **M9 · Planejado.** Jogando com amigos, os companheiros aparecem no alto, à esquerda, que por isso fica vazio.
-- **M10 · Em aberto.** O silêncio ia ficar no Ctrl, mas o navegador usa essa tecla. A barra de espaço fica de vez?
-- **M11 · Em aberto.** A ficha do personagem e o posto usam o mesmo lado, e abrir um fecha o outro (R36). Isso fica assim?
-- **M12 · Em aberto.** Em uma tela muito larga, o mundo corta em cima e embaixo ou ganha faixas dos lados? Hoje, corta.
-- **M13 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
-- **M14 · Em aberto.** Vai dar para jogar com controle?
-- **M15 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila e guarda o lugar do que acabou (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?
+- **M1 · Planejado.** Uma tela de opções, em que se trocam as teclas, se escolhe o tamanho da interface, em 100%, 125% ou 150%, e se desliga o número do dano.
+- **M2 · Planejado.** Esc, sem nenhuma tela aberta, abre o menu.
+- **M3 · Planejado.** Duas telas novas: as habilidades, na tecla K, e o livro de descobertas, na L. Duas habilidades de criação, nas teclas 7 e 8.
+- **M4 · Planejado.** Telas para o baú, a negociação, a conversa e o encantamento.
+- **M5 · Planejado.** Parar o ponteiro sobre qualquer símbolo mostra o nome dele e uma frase curta.
+- **M6 · Planejado.** O frio, o calor, os efeitos de luta e os benefícios de uma refeição também aparecem junto das barras.
+- **M7 · Planejado.** A pouca vida e um nível novo têm som próprio.
+- **M8 · Planejado.** Jogando com amigos, os companheiros aparecem no alto, à esquerda, que por isso fica vazio.
+- **M9 · Em aberto.** O silêncio ia ficar no Ctrl, mas o navegador usa essa tecla. A barra de espaço fica de vez?
+- **M10 · Em aberto.** A ficha do personagem e o posto usam o mesmo lado, e abrir um fecha o outro (R36). Isso fica assim?
+- **M11 · Em aberto.** Em uma tela muito larga, o mundo corta em cima e embaixo ou ganha faixas dos lados? Hoje, corta.
+- **M12 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
+- **M13 · Em aberto.** Vai dar para jogar com controle?
+- **M14 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila e guarda o lugar do que acabou (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?
