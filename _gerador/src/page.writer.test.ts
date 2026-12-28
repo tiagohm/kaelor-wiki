@@ -206,6 +206,24 @@ describe('desenhos', () => {
         expect(text).toContain('src="../arte/lebre.png" width="128" height="512" style="margin:-128px 0 0 0px" alt="Uma &amp; outra"')
     })
 
+    test('com um tamanho, a janela e a folha dentro dela seguem a mesma ampliação', () => {
+        // A segunda figura da folha, que tem 32 pontos de lado, no tamanho de um ícone de 16.
+        const { text, problems } = write('![Uma](../../art/lebre.png?tamanho=16&recorte=0,32,32,32)')
+        expect(problems).toEqual([])
+        expect(text).toContain('style="width:64px;height:64px"')
+        expect(text).toContain('src="../arte/lebre.png" width="64" height="256" style="margin:-64px 0 0 0px" alt="Uma"')
+    })
+
+    test('uma ampliação que não é inteira fica com até três casas', () => {
+        expect(write('![Uma](../../art/lebre.png?recorte=1,2,30,20&tamanho=16)').text).toContain(
+            '<span class="drawing" style="width:64px;height:42.667px"><img src="../arte/lebre.png" width="68.267" height="273.067" style="margin:-4.267px 0 0 -2.133px"',
+        )
+    })
+
+    test('um tamanho errado é avisado', () => {
+        expect(write('![L](../../art/lebre.png?tamanho=0)')).toMatchObject({ text: '<p>L</p>', problems: [expect.stringContaining('tamanho=pontos')] })
+    })
+
     test('uma imagem inteira não precisa de janela', () => {
         expect(write('![B](../imagens/bosque.png)').text).toBe('<p><img src="../imagens/bosque.png" width="1280" height="720" alt="B" /></p>')
     })

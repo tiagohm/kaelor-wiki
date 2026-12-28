@@ -8,8 +8,11 @@ export const ART = '../art/'
 // A pasta do site com as folhas de arte que ele usa.
 const PUBLISHED_ART = 'arte/'
 
-// O que vem depois do caminho de um desenho, para mostrar só um pedaço dele: a coluna, a linha, a largura e a altura, em pontos da imagem.
+// O pedaço de um desenho que aparece, escrito depois do caminho dele: a coluna, a linha, a largura e a altura, em pontos da imagem.
 const CROP = /^recorte=(\d+),(\d+),(\d+),(\d+)$/
+
+// O tamanho em que ele aparece, escrito no mesmo lugar: quantos pontos o maior lado passa a ter. Um tamanho de zero não mostraria nada.
+const SIZE = /^tamanho=([1-9]\d*)$/
 
 // O maior lado de um desenho no quadro de dados, em pixels.
 const PORTRAIT = 144
@@ -37,6 +40,8 @@ export interface Drawing {
     readonly width: number
     // Altura do pedaço.
     readonly height: number
+    // Quantos pontos o maior lado do pedaço passa a ter, quando a página diz. Sem isto, tem os da imagem.
+    readonly size?: number
 }
 
 // O motivo de um desenho não poder ser mostrado.
@@ -45,8 +50,8 @@ export interface DrawingProblem {
     readonly problem: string
 }
 
-// Lê o endereço de um desenho escrito em uma página, como "../imagens/bosque.png" ou "../../art/objeto-toca.png?recorte=8,16,16,16".
-// Sem um recorte, a imagem aparece inteira.
+// Lê o endereço de um desenho escrito em uma página, como "../imagens/bosque.png" ou "../../art/objeto-toca.png?recorte=8,16,16,16&tamanho=16".
+// Sem um recorte, a imagem aparece inteira, e, sem um tamanho, no que ela tem. Os dois vêm em qualquer ordem, uma vez cada um.
 export function readDrawing(from: string, source: string, sizes: ReadonlyMap<string, PictureSize>): Drawing | DrawingProblem {
     // Onde o caminho acaba.
     const mark = source.includes('?') ? source.indexOf('?') : source.length
@@ -57,15 +62,28 @@ export function readDrawing(from: string, source: string, sizes: ReadonlyMap<str
     if (!sheet) return { problem: `o desenho "${source}" não existe ou não é um PNG.` }
     if (mark === source.length) return { path, sheet, left: 0, top: 0, ...sheet }
 
-    // Os quatro números do recorte.
-    const crop = CROP.exec(source.slice(mark + 1))
-    if (!crop) return { problem: `o desenho "${source}" tem um recorte que não é da forma recorte=coluna,linha,largura,altura.` }
-    // O pedaço pedido.
-    const [left, top, width, height] = crop.slice(1).map(Number)
+    // O recorte pedido, se há um.
+    let crop: RegExpExecArray | null = null
+    // O tamanho pedido, se há um.
+    let size: RegExpExecArray | null = null
+
+    // Um pedido por vez.
+    for (const part of source.slice(mark + 1).split('&')) {
+        // O que ele é, se é um dos dois.
+        const [asCrop, asSize] = [CROP.exec(part), SIZE.exec(part)]
+        if ((!asCrop && !asSize) || (asCrop && crop) || (asSize && size)) {
+            return { problem: `o desenho "${source}" só aceita, depois do "?", um recorte=coluna,linha,largura,altura e um tamanho=pontos, juntos com "&".` }
+        }
+        crop ??= asCrop
+        size ??= asSize
+    }
+
+    // O pedaço pedido, ou a imagem inteira.
+    const [left, top, width, height] = crop ? crop.slice(1).map(Number) : [0, 0, sheet.width, sheet.height]
     if (width === 0 || height === 0 || left + width > sheet.width || top + height > sheet.height) {
         return { problem: `o recorte de "${source}" é vazio ou sai da imagem, que tem ${sheet.width} por ${sheet.height}.` }
     }
-    return { path, sheet, left, top, width, height }
+    return { path, sheet, left, top, width, height, ...(size && { size: Number(size[1]) }) }
 }
 
 // O caminho de uma imagem dentro do site. As folhas de arte ficam em uma pasta só delas, e as imagens do wiki, no mesmo lugar em que estão nele.
@@ -74,19 +92,29 @@ export function publishedPath(path: string): string {
 }
 
 // Quantas vezes um desenho é ampliado no quadro de dados: um número inteiro, para os pontos continuarem quadrados. Um maior que o quadro fica como é.
-export function portraitScale({ width, height }: Drawing): number {
-    return Math.max(1, Math.floor(PORTRAIT / Math.max(width, height)))
+// Quando a página diz o tamanho, vale o mesmo do meio do texto.
+export function portraitScale(drawing: Drawing): number {
+    return drawing.size === undefined ? Math.max(1, Math.floor(PORTRAIT / longestSide(drawing))) : textScale(drawing)
 }
 
-// Quantas vezes um desenho é ampliado no meio do texto.
-export function textScale({ path }: Drawing): number {
-    return path.startsWith(ART) ? TEXT_SCALE : 1
+// Quantas vezes um desenho é ampliado no meio do texto. Com um tamanho, ele fica como outro da mesma origem que tivesse esses pontos no maior lado:
+// é assim que uma árvore, de 35, e uma toca, de 16, ficam iguais em uma lista. A ampliação pode então não ser inteira.
+export function textScale(drawing: Drawing): number {
+    // Quanto a origem dele é ampliada.
+    const scale = drawing.path.startsWith(ART) ? TEXT_SCALE : 1
+    return drawing.size === undefined ? scale : (scale * drawing.size) / longestSide(drawing)
 }
 
 // Quantas vezes um desenho é ampliado para virar um ícone. Se ele é grande demais para isso, responde indefinido.
-export function iconScale({ width, height }: Drawing): number | undefined {
+// O tamanho escrito na página do desenho não vale aqui: o ícone aparece nas outras.
+export function iconScale(drawing: Drawing): number | undefined {
     // O maior lado dele.
-    const side = Math.max(width, height)
+    const side = longestSide(drawing)
     if (side > ICON) return undefined
     return side > SMALL ? 1 : 2
+}
+
+// O maior lado do pedaço de um desenho que aparece, em pontos da imagem.
+function longestSide({ width, height }: Drawing): number {
+    return Math.max(width, height)
 }

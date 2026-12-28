@@ -46,6 +46,36 @@ describe('endereço de um desenho (GUIA.md, seção 7)', () => {
         }
     })
 
+    test('com um tamanho, o desenho leva quantos pontos o maior lado passa a ter, com ou sem um recorte, em qualquer ordem', () => {
+        expect(read('../../art/carvalho.png?tamanho=16')).toEqual({ ...sized(96, 64, `${ART}carvalho.png`), size: 16 })
+        // O pedaço, com o tamanho.
+        const expected = { path: `${ART}carvalho.png`, sheet: { width: 96, height: 64 }, left: 7, top: 13, width: 35, height: 30, size: 16 }
+        expect(read('../../art/carvalho.png?recorte=7,13,35,30&tamanho=16')).toEqual(expected)
+        expect(read('../../art/carvalho.png?tamanho=16&recorte=7,13,35,30')).toEqual(expected)
+    })
+
+    test('o recorte continua conferido quando há um tamanho', () => {
+        expect(read('../../art/carvalho.png?tamanho=16&recorte=0,0,97,64')).toMatchObject({ problem: expect.stringContaining('sai da imagem') })
+    })
+
+    test.each([
+        '?tamanho',
+        '?tamanho=',
+        '?tamanho=0',
+        '?tamanho=016',
+        '?tamanho=-4',
+        '?tamanho=1.5',
+        '?tamanho=16px',
+        '?Tamanho=16',
+        '?tamanho=16&tamanho=16',
+        '?tamanho=16&',
+        '?tamanho=16&recorte',
+        '?recorte=0,0,4,4,tamanho=16',
+        '?recorte=0,0,4,4&recorte=0,0,4,4',
+    ])('recusa "%s", em que o tamanho ou o que vem com ele não serve', (query) => {
+        expect(read(`../imagens/bosque.png${query}`)).toMatchObject({ problem: expect.stringContaining('tamanho=pontos') })
+    })
+
     test.each([
         '?',
         '?recorte',
@@ -90,6 +120,30 @@ describe('tamanho de um desenho', () => {
     test('no meio do texto, só a arte do jogo é ampliada', () => {
         expect(textScale(sized(16, 16, `${ART}toco.png`))).toBe(4)
         expect(textScale(sized(320, 180, 'imagens/bosque.png'))).toBe(1)
+    })
+
+    test('com um tamanho, desenhos diferentes da arte do jogo ficam com o mesmo lado, e o mesmo de um que já tivesse esses pontos', () => {
+        // Um lado de cada: a toca, uma planta, uma criatura, um carvalho, e um que é mais alto que largo.
+        for (const [width, height] of [
+            [16, 16],
+            [18, 18],
+            [32, 32],
+            [35, 35],
+            [20, 40],
+        ] as const) {
+            // O desenho, com o tamanho pedido.
+            const drawing = { ...sized(width, height, `${ART}toco.png`), size: 16 }
+            expect(Math.max(width, height) * textScale(drawing)).toBeCloseTo(64, 9)
+            expect(portraitScale(drawing)).toBe(textScale(drawing))
+        }
+
+        // Uma imagem do wiki não é ampliada: o tamanho são os pixels dela.
+        expect(1280 * textScale({ ...sized(1280, 720, 'imagens/bosque.png'), size: 320 })).toBe(320)
+    })
+
+    test('o tamanho escrito na página de um desenho não muda o ícone dele nas outras', () => {
+        expect(iconScale({ ...sized(32, 32), size: 8 })).toBe(2)
+        expect(iconScale({ ...sized(1280, 720), size: 16 })).toBeUndefined()
     })
 
     test('em uma lista, os pequenos dobram de tamanho, e um largo não vira ícone', () => {

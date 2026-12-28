@@ -435,13 +435,15 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 
 São as folhas de arte do próprio jogo, do repositório [kaelor-art](https://github.com/tiagohm/kaelor-art), sem uma cópia aqui: quando o desenho do jogo muda, a página muda junto. Para o caminho funcionar, a pasta dele fica sempre ao lado da do wiki, com o nome `art`, como já é na pasta do jogo.
 
-| O que mostrar      | Como escrever                                            |
-| ------------------ | -------------------------------------------------------- |
-| A imagem inteira   | `![Texto](../../art/icone-carne.png)`                    |
-| Um pedaço da folha | `![Texto](../../art/objeto-toca.png?recorte=8,16,16,16)` |
+| O que mostrar      | Como escrever                                                       |
+| ------------------ | ------------------------------------------------------------------- |
+| A imagem inteira   | `![Texto](../../art/icone-carne.png)`                               |
+| Um pedaço da folha | `![Texto](../../art/objeto-toca.png?recorte=8,16,16,16)`            |
+| Em outro tamanho   | `![Texto](../../art/objeto-toca.png?tamanho=16&recorte=8,16,16,16)` |
 
 - Os números do recorte são a coluna e a linha em que ele começa, a largura e a altura, em pontos da folha e a partir do canto de cima, à esquerda. Em uma folha com células de 32 por 32, a primeira é `recorte=0,0,32,32`, e a de baixo dela, `recorte=0,32,32,32`.
 - O site amplia o desenho sozinho, sem suavizar.
+- O `tamanho` diz quantos pontos o maior lado passa a ter, antes de o site o ampliar. Com `tamanho=16`, um carvalho e uma lebre ficam do tamanho de um ícone de item, que já tem 16. Serve para os desenhos de uma lista ficarem iguais. Ele pode vir sozinho ou com o recorte, em qualquer ordem.
 - Em `imagens/` fica só o que não é arte do jogo, como o desenho de estudo do bosque.
 - No GitHub, as páginas aparecem sem os desenhos, porque a arte está em outro repositório. No site, eles aparecem.
 

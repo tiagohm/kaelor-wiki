@@ -17,8 +17,8 @@ Na pasta do jogo, `bun run wiki` faz o mesmo que `bun run site`.
 ## Como funciona
 
 - **Leitura.** `page.ts` separa as partes de uma página, e `page.writer.ts` as transforma em HTML com o leitor de Markdown do próprio Bun. Só o trecho escondido, `<details>`, vale como HTML nas páginas.
-- **Avisos.** O comando lista os links que não levam a lugar nenhum, as regras repetidas ou citadas sem existir, os identificadores repetidos, os desenhos que faltam, os recortes que saem da imagem, os status desconhecidos, as páginas que o início não cita e os valores do início diferentes dos da página. Com algum aviso, o site sai assim mesmo, e o comando termina com erro.
-- **Desenhos.** `drawing.ts` lê o caminho e o recorte de cada um e escolhe a ampliação. O recorte é feito por CSS, e só vão para o site as folhas que alguma página mostra.
+- **Avisos.** O comando lista os links que não levam a lugar nenhum, as regras repetidas ou citadas sem existir, os identificadores repetidos, os desenhos que faltam, os recortes que saem da imagem, os tamanhos que não servem, os status desconhecidos, as páginas que o início não cita e os valores do início diferentes dos da página. Com algum aviso, o site sai assim mesmo, e o comando termina com erro.
+- **Desenhos.** `drawing.ts` lê o caminho, o recorte e o tamanho de cada um e escolhe a ampliação. O recorte é feito por CSS, e só vão para o site as folhas que alguma página mostra.
 - **Seções.** O menu sai dos títulos de `index.md`, e não das pastas.
 - **No navegador.** `browser/` tem a busca e as cenas. São scripts comuns, e não módulos, porque o navegador recusa um módulo aberto do disco.
 - **Uma cena no alto de uma página.** Fica em `SCENES`, em `browser/scenes.ts`, pelo identificador da página: as coisas paradas, a linha em que a criatura anda e os momentos, com a legenda de cada um. A legenda não diz números, porque eles são das regras da página.
