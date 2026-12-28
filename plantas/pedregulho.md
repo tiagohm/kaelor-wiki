@@ -38,6 +38,6 @@ A única fonte de pedra. Quebrado, não volta nunca.
 
 ## Roadmap
 
-- **M1 · Aprovado.** São cerca de 6 em cada área de 60 por 60 quadrados.
+- **M1 · Planejado.** Em um mundo gerado, são cerca de 6 em cada área de 60 por 60 quadrados.
 - **M2 · Planejado.** O Golpe de queda (HAB-010) também o quebra.
 - **M3 · Planejado.** Quebrar treina uma perícia própria, a de mineração.
