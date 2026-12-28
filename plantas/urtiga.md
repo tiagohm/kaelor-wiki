@@ -30,8 +30,11 @@ A erva que dá fibra. Tem um caule só, com folhas pontudas aos pares.
 - **R3.** Quanto mais Destreza, mais rápido. A perícia de plantas também apressa, e às vezes rende 1 fibra a mais.
 - **R4.** Colhida, some.
 
+## Como volta
+
+- **R5.** A cada **2 dias do mundo**, nasce metade das que faltam, em outros lugares, nas clareiras: nunca encostada a uma árvore. O resto está em [O mundo guardado](../mundo/o-mundo-guardado.md).
+
 ## Roadmap
 
-- **M1 · Aprovado.** Volta com o tempo: a cada 2 dias do mundo volta metade das que faltam, em outro lugar.
-- **M2 · Planejado.** Em um mundo gerado, são 20 em cada área de 60 por 60 quadrados.
-- **M3 · Planejado.** Dá sementes de vez em quando. Semeada, fica pronta em 4 dias do mundo.
+- **M1 · Planejado.** Em um mundo gerado, são 20 em cada área de 60 por 60 quadrados.
+- **M2 · Planejado.** Dá sementes de vez em quando. Semeada, fica pronta em 4 dias do mundo.

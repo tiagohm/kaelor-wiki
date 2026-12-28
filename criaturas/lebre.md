@@ -51,13 +51,16 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 - **R11.** O corpo dá sempre o mesmo: **1 de [carne](../itens/carne.md)** e **1 de [couro comum](../itens/couro-comum.md)**. É preciso ter uma faca, na mão ou no cinto, e abrir o corpo leva 3 segundos. Um corpo que ninguém abre some depois de 1 dia do mundo.
 - **R12.** Ver uma lebre pela primeira vez dá 20 de experiência. Caçá-la não dá nada.
 
+## Como volta
+
+- **R13.** A cada **4 dias do mundo**, chega metade das que faltam, cada uma para uma toca vazia. O resto está em [O mundo guardado](../mundo/o-mundo-guardado.md).
+
 ## Roadmap
 
-- **M1 · Aprovado.** As lebres voltam: a cada 4 dias do mundo volta metade das que faltam.
-- **M2 · Planejado.** Em um mundo gerado, são 10 em cada área de 60 por 60 quadrados.
-- **M3 · Planejado.** Ela deixa sinais: pegadas em grupos de quatro e relva baixa roída.
-- **M4 · Planejado.** Ela também foge para a mata fechada, e não só para a toca.
-- **M5 · Planejado.** Ela ouve quem anda perto, mesmo sem ver.
-- **M6 · Planejado.** A raposa (CRI-005), o lince (CRI-006) e o [carrapicho](carrapicho.md) a caçam.
-- **M7 · Pendente de aprovação.** Parada na relva, de dia, ela usa o mesmo desenho de quando está de pé.
-- **M8 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Esquiva 5; enxerga igual de dia e de noite; território de 3 quadrados; espera de 1 segundo (R6); 3 segundos para abrir o corpo.
+- **M1 · Planejado.** Em um mundo gerado, são 10 em cada área de 60 por 60 quadrados.
+- **M2 · Planejado.** Ela deixa sinais: pegadas em grupos de quatro e relva baixa roída.
+- **M3 · Planejado.** Ela também foge para a mata fechada, e não só para a toca.
+- **M4 · Planejado.** Ela ouve quem anda perto, mesmo sem ver.
+- **M5 · Planejado.** A raposa (CRI-005), o lince (CRI-006) e o [carrapicho](carrapicho.md) a caçam.
+- **M6 · Pendente de aprovação.** Parada na relva, de dia, ela usa o mesmo desenho de quando está de pé.
+- **M7 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Esquiva 5; enxerga igual de dia e de noite; território de 3 quadrados; espera de 1 segundo (R6); 3 segundos para abrir o corpo.

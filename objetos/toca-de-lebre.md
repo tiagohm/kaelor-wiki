@@ -25,6 +25,7 @@ O buraco em que a lebre dorme e se esconde. Onde há uma toca, há uma lebre por
 - **R2.** Dentro dela, ninguém vê nem alcança a lebre.
 - **R3.** Dá para passar por cima e parar em cima. Enquanto alguém está ali, a lebre não sai.
 - **R4.** Não se abre, não se destrói e não dá nada.
+- **R5.** Se a lebre morre, a toca fica vazia até outra vir morar nela, como diz a página da [Lebre](../criaturas/lebre.md).
 
 ## Roadmap
 

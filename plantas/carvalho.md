@@ -18,6 +18,7 @@ A árvore mais comum do bosque, e a única fonte de madeira por enquanto.
 | Ferramenta       | [Machado](../itens/machado-simples.md)    |
 | Tempo            | 6 segundos                                |
 | Dá               | 5 de [madeira](../itens/madeira-comum.md) |
+| Volta            | A cada 10 dias, metade dos que faltam     |
 | Barra o caminho? | Sim, mas deixa ver atrás                  |
 
 ## Onde nasce
@@ -32,14 +33,18 @@ A árvore mais comum do bosque, e a única fonte de madeira por enquanto.
 
 ![Toco de carvalho](../../art/objeto-carvalho-toco.png?recorte=8,16,16,16)
 
+## Como volta
+
+- **R6.** A cada **10 dias do mundo**, nasce metade dos que faltam, em outros lugares da relva. A cada um que nasce, um toco some. O resto está em [O mundo guardado](../mundo/o-mundo-guardado.md).
+- **R7.** Nenhum nasce onde fecharia uma passagem, nem ao lado de um posto de trabalho, em cima de algo no chão ou onde mora uma criatura.
+
 ## Para que mais serve
 
 - **R5.** O [carrapicho](../criaturas/carrapicho.md) que rola contra ele fica preso. Vale a pena deixar alguns de pé.
 
 ## Roadmap
 
-- **M1 · Aprovado.** Volta com o tempo: a cada 10 dias do mundo volta metade dos que faltam, em outro lugar. O toco some quando outro nasce.
-- **M2 · Planejado.** Em um mundo gerado, são 100 em cada área de 60 por 60 quadrados.
-- **M3 · Planejado.** Dá sementes de vez em quando. Semeado, fica pronto em 20 dias do mundo.
-- **M4 · Planejado.** Uma magia de fogo pode queimá-lo. Abre o caminho mais depressa, mas não dá madeira.
-- **M5 · Planejado.** Cortar treina uma perícia própria, a de corte de madeira.
+- **M1 · Planejado.** Em um mundo gerado, são 100 em cada área de 60 por 60 quadrados.
+- **M2 · Planejado.** Dá sementes de vez em quando. Semeado, fica pronto em 20 dias do mundo.
+- **M3 · Planejado.** Uma magia de fogo pode queimá-lo. Abre o caminho mais depressa, mas não dá madeira.
+- **M4 · Planejado.** Cortar treina uma perícia própria, a de corte de madeira.

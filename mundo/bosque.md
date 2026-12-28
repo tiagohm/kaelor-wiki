@@ -43,7 +43,7 @@ Clareiras cheias de vida, com carvalhos espaçados e uma lagoa. É onde todo per
 | [Lebre](../criaturas/lebre.md)           | Em volta das tocas, nas clareiras                  | Nenhum |
 | [Carrapicho](../criaturas/carrapicho.md) | Na relva, perto de um pedregulho e longe do começo | 1      |
 
-- **R4.** Por enquanto, todo mundo novo tem o mesmo mapa, de 64 por 40 quadrados, com 6 lebres e 3 carrapichos. O que se colhe, quebra ou caça ainda não volta.
+- **R4.** Por enquanto, todo mundo novo tem o mesmo mapa, de 64 por 40 quadrados, com 6 lebres e 3 carrapichos. O que se colhe e se caça volta aos poucos, como diz [O mundo guardado](o-mundo-guardado.md). O pedregulho quebrado, não.
 
 ## O que muda com a hora
 
@@ -57,27 +57,26 @@ Clareiras cheias de vida, com carvalhos espaçados e uma lagoa. É onde todo per
 
 ### O mapa
 
-- **M1 · Aprovado.** Plantas e criaturas voltam com o tempo, até a quantidade que o mapa tinha no começo. O pedregulho quebrado, não.
-- **M2 · Planejado.** Cada mundo tem o próprio bosque, gerado por uma seed, com um começo seguro, água, os recursos e as duas criaturas.
-- **M3 · Planejado.** Paredes de mata fechada separam as clareiras, que se ligam por trilhas. Dá para abrir a mata com o machado, mas o barulho se ouve a 15 quadrados.
-- **M4 · Planejado.** Chove a cada 2 dias, em média. Os cogumelos nascem no dia seguinte.
-- **M5 · Planejado.** O **bosque velho**, de perigo 2: árvores enormes, musgo, clareiras pequenas e mais silêncio.
+- **M1 · Planejado.** Cada mundo tem o próprio bosque, gerado por uma seed, com um começo seguro, água, os recursos e as duas criaturas.
+- **M2 · Planejado.** Paredes de mata fechada separam as clareiras, que se ligam por trilhas. Dá para abrir a mata com o machado, mas o barulho se ouve a 15 quadrados.
+- **M3 · Planejado.** Chove a cada 2 dias, em média. Os cogumelos nascem no dia seguinte.
+- **M4 · Planejado.** O **bosque velho**, de perigo 2: árvores enormes, musgo, clareiras pequenas e mais silêncio.
 
 ### O que vive nele
 
-- **M6 · Planejado.** As perdizes (CRI-002) cantam enquanto não há perigo por perto. Quando se calam, algo se aproxima.
-- **M7 · Planejado.** Outros animais: veado (CRI-003), javali (CRI-004), raposa (CRI-005), lince (CRI-006), gralha (CRI-007) e urso (CRI-010).
-- **M8 · Planejado.** Outros seres: o cepo (CRI-009), que se passa por um toco, e a mariposa-lume (CRI-011).
-- **M9 · Planejado.** Outras plantas: freixo, macieira-silvestre, taboa, cogumelos, sineta-da-noite, trufa e erva-lume, além de colmeias.
+- **M5 · Planejado.** As perdizes (CRI-002) cantam enquanto não há perigo por perto. Quando se calam, algo se aproxima.
+- **M6 · Planejado.** Outros animais: veado (CRI-003), javali (CRI-004), raposa (CRI-005), lince (CRI-006), gralha (CRI-007) e urso (CRI-010).
+- **M7 · Planejado.** Outros seres: o cepo (CRI-009), que se passa por um toco, e a mariposa-lume (CRI-011).
+- **M8 · Planejado.** Outras plantas: freixo, macieira-silvestre, taboa, cogumelos, sineta-da-noite, trufa e erva-lume, além de colmeias.
 
 ### Lugares
 
-- **M10 · Planejado.** A árvore-mãe, o pomar esquecido, os marcos de pedra, a árvore das gralhas, a roda de cogumelos e a gruta de raízes.
-- **M11 · Planejado.** Vilas do povo da mata e do povo das margens.
+- **M9 · Planejado.** A árvore-mãe, o pomar esquecido, os marcos de pedra, a árvore das gralhas, a roda de cogumelos e a gruta de raízes.
+- **M10 · Planejado.** Vilas do povo da mata e do povo das margens.
 
 <details>
 <summary>Mostrar um segredo planejado</summary>
 
-- **M12 · Planejado.** O javali fareja trufas enterradas. Quem o segue de longe, sem ser visto, acha onde elas estão. A pista é a terra revolvida em fila.
+- **M11 · Planejado.** O javali fareja trufas enterradas. Quem o segue de longe, sem ser visto, acha onde elas estão. A pista é a terra revolvida em fila.
 
 </details>

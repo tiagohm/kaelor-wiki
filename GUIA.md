@@ -242,155 +242,159 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 
 **[APROVADO]** Vale o mesmo para as regras do mundo e da tela, com os prefixos MUN e TEL.
 
-| Regra                                      | Número antigo               | Número novo                                               |
-| ------------------------------------------ | --------------------------- | --------------------------------------------------------- |
-| Os quatro períodos do dia                  | SIS-16 R1                   | MUN-001 R1                                                |
-| Iguais em todo lugar e em todos os dias    | SIS-16 R2                   | MUN-001 R2                                                |
-| O tempo para na pausa e com o jogo fechado | SIS-16 R3                   | MUN-001 R4                                                |
-| A mudança da luz                           | SIS-16 R4                   | Roadmap de MUN-001                                        |
-| Criaturas diurnas e noturnas               | SIS-16 R5 e R6              | MUN-001 R6 e Roadmap                                      |
-| A noite não muda a força de ninguém        | SIS-16 R7                   | MUN-001 R8                                                |
-| A magia e a hora                           | SIS-16 R8                   | Roadmap de MUN-001                                        |
-| Dormir                                     | SIS-16 R9 a R14             | Roadmap de MUN-001                                        |
-| O calendário                               | SIS-16 R15 e R16            | MUN-001 R3                                                |
-| A hora em que um mundo começa              | SIS-16 R18                  | MUN-001, quadro                                           |
-| Quem enxerga melhor de dia ou à noite      | SIS-20 R22                  | MUN-001 R7                                                |
-| A melhor hora para pescar                  | SIS-18 R19                  | Roadmap de MUN-001                                        |
-| Os modos de ver e o que se lembra          | SIS-20 R1, R6 e R7          | MUN-002 R5, R6 e Roadmap                                  |
-| Até onde se vê, e para que lados           | SIS-20 R2 e R4              | MUN-002 R1 e Roadmap                                      |
-| O que foi visto fica no mapa               | SIS-20 R8                   | MUN-002 R6 e R14                                          |
-| O terreno nunca visto                      | SIS-20 R9                   | Roadmap de MUN-002                                        |
-| Fontes de luz                              | SIS-20 R10 e R11            | Roadmap de MUN-002                                        |
-| O que brilha                               | SIS-20 R14                  | Roadmap de MUN-002                                        |
-| O que esconde e o que não esconde          | SIS-20 R17 e R18            | MUN-002 R2, R3 e Roadmap                                  |
-| O que é alto fica translúcido              | SIS-20 R19 e R20            | MUN-002 R7                                                |
-| A mesma regra para as criaturas            | SIS-20 R21                  | MUN-002 R4                                                |
-| O mapa                                     | SIS-28 R1 e R2              | MUN-002 R13 e R14                                         |
-| O destino                                  | SIS-28 R3                   | MUN-002 R15 a R17                                         |
-| O que o mapa marca                         | SIS-28 R4 e R5              | MUN-002 R18 e Roadmap                                     |
-| Mapas de cavernas e ruínas                 | SIS-28 R6                   | Roadmap de MUN-002                                        |
-| Placas                                     | SIS-28 R7                   | Roadmap de MUN-002                                        |
-| De que distância se ouve                   | SIS-28 R9 e R10             | MUN-002 R9                                                |
-| O sinal de um som                          | SIS-28 R11 e R12            | MUN-002 R10 e Roadmap                                     |
-| Jogar sem áudio                            | SIS-28 R13                  | Roadmap de MUN-002                                        |
-| A chuva abafa os sons                      | SIS-28 R14                  | Roadmap de MUN-002                                        |
-| Pegadas                                    | SIS-28 R15 a R17, SIS-18 R2 | Roadmap de MUN-002                                        |
-| Notar o que está escondido                 | SIS-28 R19 a R22            | Roadmap de MUN-002                                        |
-| O perigo de uma região                     | SIS-28 R25 e R27            | Roadmap de MUN-002                                        |
-| Seguir com viajantes                       | SIS-28 R29 e R31            | Roadmap de MUN-002                                        |
-| Um solo por quadrado                       | SIS-17 R1                   | MUN-003 R1                                                |
-| O que cada solo muda                       | SIS-17 R2                   | ACO-001 R2, Roadmap de MUN-003                            |
-| A relva não vira terra                     | SIS-17 R5                   | MUN-003 R2                                                |
-| Estradas e trilhas                         | SIS-17 R6 e R7              | Roadmap de MUN-003                                        |
-| O solo molhado, nevado ou queimado         | SIS-17 R8 e R9              | Roadmap de MUN-003                                        |
-| Obstáculos                                 | SIS-17 R11 e R13            | MUN-003 R3 e R4                                           |
-| Dois obstáculos que se tocam pelo canto    | SIS-17 R12                  | MUN-003 R5                                                |
-| Penhascos e fendas                         | SIS-17 R14 e R15            | Roadmap de MUN-003                                        |
-| Montanhas, veios e pontos frágeis          | SIS-17 R16 a R18 e R20      | Roadmap de MUN-003                                        |
-| Capim alto e juncal                        | SIS-17 R28, R29 e R44       | Roadmap de MUN-003                                        |
-| Gelo                                       | SIS-17 R34                  | Roadmap de MUN-003                                        |
-| Neve funda                                 | SIS-17 R39 e R40            | Roadmap de MUN-003                                        |
-| Água rasa, média e funda                   | SIS-18 R1                   | MUN-003 R6 e Roadmap                                      |
-| O que se faz nadando                       | SIS-18 R3                   | MUN-003 R7, R8 e Roadmap                                  |
-| Nadar é mais lento                         | SIS-18 R4                   | ACO-001 R2 e R3                                           |
-| A água não muda                            | SIS-18 R6 e R25             | MUN-003 R11                                               |
-| Barco                                      | SIS-18 R7 e R8              | Roadmap de MUN-003                                        |
-| Rios                                       | SIS-18 R13 e R16            | Roadmap de MUN-003                                        |
-| Pontos de pesca                            | SIS-18 R17 e R18            | Roadmap de MUN-003                                        |
-| Criaturas da água                          | SIS-18 R23                  | Roadmap de MUN-003                                        |
-| Quem não sabe nadar                        | SIS-18 R24                  | MUN-003 R9                                                |
-| Cada coisa aparece onde acontece           | SIS-30 R4                   | TEL-001 R26 a R29                                         |
-| Explicar cada símbolo                      | SIS-30 R7                   | TEL-001 R15 e Roadmap                                     |
-| O que cada lugar da barra mostra           | SIS-30 R8 e R9              | TEL-001 R21                                               |
-| Os pontos que faltam distribuir            | SIS-30 R10                  | TEL-001 R22                                               |
-| O lugar dos companheiros                   | SIS-30 R11                  | Roadmap de TEL-001                                        |
-| Avisos curtos                              | SIS-30 R12                  | TEL-001 R31                                               |
-| Nível novo                                 | SIS-30 R13                  | TEL-001 R30 e Roadmap                                     |
-| O lado de cada painel                      | SIS-30 R16                  | TEL-001 R36                                               |
-| A mesma tecla abre e fecha, e o Esc        | SIS-30 R17                  | TEL-001 R8 a R12 e Roadmap                                |
-| O teclado e o mouse                        | SIS-30 R22                  | TEL-001 R13 a R16                                         |
-| O tamanho da interface                     | SIS-30 R23                  | Roadmap de TEL-001                                        |
-| A menor janela                             | SIS-30 R24                  | TEL-001, quadro e Roadmap                                 |
-| A tecla de agir                            | SIS-30 R29                  | TEL-001 R17 a R19                                         |
-| A caixa do ponteiro                        | SIS-30 R30                  | TEL-001 R33                                               |
-| As telas que pausam                        | SIS-30 R31                  | ACO-008 R12 e R13, TEL-001 R39                            |
-| A tela do posto                            | SIS-30 R32                  | TEL-001 R37                                               |
-| Fixar um painel                            | SIS-30 R33                  | TEL-001 R38                                               |
-| A fila na tela                             | SIS-30 R34                  | TEL-001 R32                                               |
-| O que a fila reservou                      | SIS-30 R35                  | ACO-008 R9                                                |
-| Criar um mundo                             | SIS-10 R1                   | Roadmap de MUN-004, Roadmap de MUN-002                    |
-| A mesma seed dá o mesmo mundo              | SIS-10 R2                   | Roadmap de MUN-004                                        |
-| Um mundo criado não muda                   | SIS-10 R3                   | MUN-004 R4                                                |
-| Vários personagens no mesmo mundo          | SIS-10 R4 a R6              | MUN-004 R3 e Roadmap                                      |
-| O que dura e o que se refaz                | SIS-10 R7                   | MUN-004 R7, R8 e Roadmap                                  |
-| O jogo salva sozinho                       | SIS-10 R9                   | MUN-004 R1 e R2                                           |
-| O que é salvo na hora                      | SIS-10 R10                  | MUN-004 R16 e Roadmap                                     |
-| O que pede confirmação                     | SIS-10 R11                  | PER-001 R13, Roadmap de MUN-004                           |
-| O sinal de que o jogo está salvando        | SIS-10 R12                  | Roadmap de MUN-004                                        |
-| O que se encontra ao voltar                | SIS-10 R13                  | MUN-004 R5 a R9                                           |
-| Lugares avistados e visitados              | SIS-10 R14 a R16            | Roadmap de MUN-004, Roadmap de MUN-002                    |
-| O livro de descobertas                     | SIS-10 R17 a R20            | Roadmap de MUN-004                                        |
-| A árvore com o nome do personagem          | SIS-10 R21                  | Roadmap de MUN-004                                        |
-| Perto e longe                              | SIS-25 R1 e R2              | MUN-004 R10                                               |
-| O que acontece longe                       | SIS-25 R3                   | MUN-004 R11, R12 e Roadmap                                |
-| Os prazos são os mesmos, perto ou longe    | SIS-25 R4                   | MUN-004 R12 e Roadmap                                     |
-| Nada surge nem desaparece diante de você   | SIS-25 R5                   | Roadmap de MUN-004                                        |
-| Quem perde você de vista volta para casa   | SIS-25 R6                   | MUN-005 R15, CRI-008 R14                                  |
-| Plantas e animais voltam                   | SIS-25 R7 a R10             | Roadmap de MUN-004                                        |
-| O que é seu fica como estava               | SIS-25 R11                  | Roadmap de MUN-004                                        |
-| Acontecimentos                             | SIS-25 R12 a R17 e R22      | Roadmap de MUN-004                                        |
-| Cidades longe de você                      | SIS-25 R18 e R19            | Roadmap de MUN-004                                        |
-| Nada muda em pausa nem com o jogo fechado  | SIS-25 R20                  | MUN-001 R4                                                |
-| Dormir conta como estar longe              | SIS-25 R21                  | Roadmap de MUN-004                                        |
-| O que você larga fica no chão              | SIS-27 R13                  | MUN-004 R8                                                |
-| Animal e monstro                           | SIS-09 R1                   | MUN-005 R1                                                |
-| O temperamento                             | SIS-09 R3                   | MUN-005 R2 e Roadmap                                      |
-| A fome muda o predador                     | SIS-09 R4                   | Roadmap de MUN-005                                        |
-| O animal encurralado                       | SIS-09 R5                   | MUN-005 R22 e Roadmap                                     |
-| Até onde uma criatura vê                   | SIS-09 R6                   | MUN-005 R5, MUN-001 R7                                    |
-| O que uma criatura ouve                    | SIS-09 R7                   | Roadmap de MUN-005, MUN-002 R9 e Roadmap                  |
-| O cheiro                                   | SIS-09 R8                   | Roadmap de MUN-005                                        |
-| A luz e o fogo                             | SIS-09 R9 e R21             | Roadmap de MUN-005, Roadmap de MUN-002                    |
-| A criatura distraída ou dormindo           | SIS-09 R10                  | MUN-005 R6, R7 e Roadmap                                  |
-| Perceber não depende de sorte              | SIS-09 R11                  | MUN-005 R9                                                |
-| Os estados de uma criatura                 | SIS-09 R12                  | MUN-005 R10                                               |
-| O aviso antes de atacar                    | SIS-09 R13, SIS-03 R33      | MUN-005 R11                                               |
-| O preparo do ataque forte                  | SIS-09 R14                  | MUN-005 R12, ACO-004 R8                                   |
-| Como as criaturas andam                    | SIS-09 R15 e R18            | MUN-005 R13 e Roadmap, MUN-003 R9                         |
-| Quando ela desiste                         | SIS-09 R16, SIS-03 R35      | MUN-005 R14                                               |
-| Depois de desistir ou de fugir             | SIS-09 R17                  | MUN-005 R15 a R17                                         |
-| Quem não alcança quem a ataca              | SIS-09 R19                  | MUN-005 R23 e Roadmap                                     |
-| Quando um animal ferido foge               | SIS-09 R20                  | Roadmap de MUN-005                                        |
-| Em bando                                   | SIS-09 R22 a R24            | Roadmap de MUN-005                                        |
-| Entre criaturas                            | SIS-09 R25 a R27            | MUN-005 R20 e Roadmap                                     |
-| Amansar                                    | SIS-09 R28 a R37            | Roadmap de MUN-005                                        |
-| Comportamentos que se repetem              | SIS-09 R39 a R42            | Roadmap de MUN-005                                        |
-| O perigo de uma espécie                    | SIS-04 R1, SIS-22 R4        | MUN-005 R3                                                |
-| Território                                 | SIS-22 R5                   | MUN-005 R18                                               |
-| Abrigo                                     | SIS-22 R6                   | MUN-005 R19 e Roadmap                                     |
-| Onde não há territórios                    | SIS-22 R8                   | Roadmap de MUN-005                                        |
-| A rotina de cada uma                       | SIS-22 R9                   | MUN-001 R6 e Roadmap                                      |
-| Predadores e presas                        | SIS-22 R11 a R18            | Roadmap de MUN-005                                        |
-| A volta das criaturas                      | SIS-22 R20 e R21            | Roadmap de MUN-004                                        |
-| Sinais de presença                         | SIS-22 R25 a R27            | Roadmap de MUN-005                                        |
-| O corpo que fica                           | SIS-22 R28                  | ACO-002 R13, CRI-001 R11, CRI-008 R16, Roadmap de MUN-004 |
-| Carniceiros e ossos                        | SIS-22 R29 e R30            | Roadmap de MUN-005                                        |
-| As criaturas lutam pelas mesmas regras     | SIS-03 R38                  | MUN-005 R12, ACO-004 R8 a R13                             |
-| Os segundos e as horas do mundo            | SIS-01 R1                   | MUN-001, quadro                                           |
-| Os solos                                   | SIS-17 R4 e R10             | ACO-001 R2, MUN-003 R1 e Roadmap                          |
-| As formas das plantas                      | SIS-21 R1                   | PLA-001 R4, PLA-002 R4, PLA-003 R4                        |
-| A árvore de corte                          | SIS-21 R2                   | PLA-001, quadro                                           |
-| A pedra não volta                          | SIS-21 R22                  | PLA-005 R5                                                |
-| As barras ficam à vista                    | SIS-30 R18                  | TEL-001 R20 a R23 e R36                                   |
-| As famílias de material                    | SIS-27 R1                   | MUN-006 R1 e Roadmap                                      |
-| A qualidade                                | SIS-27 R2                   | MUN-006 R3, R4 e Roadmap                                  |
-| Materiais que contam como um só            | SIS-27 R26 e R28            | Roadmap de MUN-006                                        |
-| O que o fogo faz                           | SIS-27 R6, R7, R9 e R11     | Roadmap de MUN-006                                        |
-| Molhado                                    | SIS-27 R8                   | Roadmap de MUN-006                                        |
-| Materiais e magia                          | SIS-27 R5                   | Roadmap de MUN-006                                        |
-| Nada estraga com o tempo                   | SIS-27 R16 e R22            | MUN-006 R5                                                |
-| O desgaste e o conserto                    | SIS-27 R17 a R21 e R24      | MUN-006 R6 e Roadmap                                      |
-| A caixa de um item                         | SIS-30 R19                  | TEL-001 R40                                               |
+| Regra                                      | Número antigo               | Número novo                                                |
+| ------------------------------------------ | --------------------------- | ---------------------------------------------------------- |
+| Os quatro períodos do dia                  | SIS-16 R1                   | MUN-001 R1                                                 |
+| Iguais em todo lugar e em todos os dias    | SIS-16 R2                   | MUN-001 R2                                                 |
+| O tempo para na pausa e com o jogo fechado | SIS-16 R3                   | MUN-001 R4                                                 |
+| A mudança da luz                           | SIS-16 R4                   | Roadmap de MUN-001                                         |
+| Criaturas diurnas e noturnas               | SIS-16 R5 e R6              | MUN-001 R6 e Roadmap                                       |
+| A noite não muda a força de ninguém        | SIS-16 R7                   | MUN-001 R8                                                 |
+| A magia e a hora                           | SIS-16 R8                   | Roadmap de MUN-001                                         |
+| Dormir                                     | SIS-16 R9 a R14             | Roadmap de MUN-001                                         |
+| O calendário                               | SIS-16 R15 e R16            | MUN-001 R3                                                 |
+| A hora em que um mundo começa              | SIS-16 R18                  | MUN-001, quadro                                            |
+| Quem enxerga melhor de dia ou à noite      | SIS-20 R22                  | MUN-001 R7                                                 |
+| A melhor hora para pescar                  | SIS-18 R19                  | Roadmap de MUN-001                                         |
+| Os modos de ver e o que se lembra          | SIS-20 R1, R6 e R7          | MUN-002 R5, R6 e Roadmap                                   |
+| Até onde se vê, e para que lados           | SIS-20 R2 e R4              | MUN-002 R1 e Roadmap                                       |
+| O que foi visto fica no mapa               | SIS-20 R8                   | MUN-002 R6 e R14                                           |
+| O terreno nunca visto                      | SIS-20 R9                   | Roadmap de MUN-002                                         |
+| Fontes de luz                              | SIS-20 R10 e R11            | Roadmap de MUN-002                                         |
+| O que brilha                               | SIS-20 R14                  | Roadmap de MUN-002                                         |
+| O que esconde e o que não esconde          | SIS-20 R17 e R18            | MUN-002 R2, R3 e Roadmap                                   |
+| O que é alto fica translúcido              | SIS-20 R19 e R20            | MUN-002 R7                                                 |
+| A mesma regra para as criaturas            | SIS-20 R21                  | MUN-002 R4                                                 |
+| O mapa                                     | SIS-28 R1 e R2              | MUN-002 R13 e R14                                          |
+| O destino                                  | SIS-28 R3                   | MUN-002 R15 a R17                                          |
+| O que o mapa marca                         | SIS-28 R4 e R5              | MUN-002 R18 e Roadmap                                      |
+| Mapas de cavernas e ruínas                 | SIS-28 R6                   | Roadmap de MUN-002                                         |
+| Placas                                     | SIS-28 R7                   | Roadmap de MUN-002                                         |
+| De que distância se ouve                   | SIS-28 R9 e R10             | MUN-002 R9                                                 |
+| O sinal de um som                          | SIS-28 R11 e R12            | MUN-002 R10 e Roadmap                                      |
+| Jogar sem áudio                            | SIS-28 R13                  | Roadmap de MUN-002                                         |
+| A chuva abafa os sons                      | SIS-28 R14                  | Roadmap de MUN-002                                         |
+| Pegadas                                    | SIS-28 R15 a R17, SIS-18 R2 | Roadmap de MUN-002                                         |
+| Notar o que está escondido                 | SIS-28 R19 a R22            | Roadmap de MUN-002                                         |
+| O perigo de uma região                     | SIS-28 R25 e R27            | Roadmap de MUN-002                                         |
+| Seguir com viajantes                       | SIS-28 R29 e R31            | Roadmap de MUN-002                                         |
+| Um solo por quadrado                       | SIS-17 R1                   | MUN-003 R1                                                 |
+| O que cada solo muda                       | SIS-17 R2                   | ACO-001 R2, Roadmap de MUN-003                             |
+| A relva não vira terra                     | SIS-17 R5                   | MUN-003 R2                                                 |
+| Estradas e trilhas                         | SIS-17 R6 e R7              | Roadmap de MUN-003                                         |
+| O solo molhado, nevado ou queimado         | SIS-17 R8 e R9              | Roadmap de MUN-003                                         |
+| Obstáculos                                 | SIS-17 R11 e R13            | MUN-003 R3 e R4                                            |
+| Dois obstáculos que se tocam pelo canto    | SIS-17 R12                  | MUN-003 R5                                                 |
+| Penhascos e fendas                         | SIS-17 R14 e R15            | Roadmap de MUN-003                                         |
+| Montanhas, veios e pontos frágeis          | SIS-17 R16 a R18 e R20      | Roadmap de MUN-003                                         |
+| Capim alto e juncal                        | SIS-17 R28, R29 e R44       | Roadmap de MUN-003                                         |
+| Gelo                                       | SIS-17 R34                  | Roadmap de MUN-003                                         |
+| Neve funda                                 | SIS-17 R39 e R40            | Roadmap de MUN-003                                         |
+| Água rasa, média e funda                   | SIS-18 R1                   | MUN-003 R6 e Roadmap                                       |
+| O que se faz nadando                       | SIS-18 R3                   | MUN-003 R7, R8 e Roadmap                                   |
+| Nadar é mais lento                         | SIS-18 R4                   | ACO-001 R2 e R3                                            |
+| A água não muda                            | SIS-18 R6 e R25             | MUN-003 R11                                                |
+| Barco                                      | SIS-18 R7 e R8              | Roadmap de MUN-003                                         |
+| Rios                                       | SIS-18 R13 e R16            | Roadmap de MUN-003                                         |
+| Pontos de pesca                            | SIS-18 R17 e R18            | Roadmap de MUN-003                                         |
+| Criaturas da água                          | SIS-18 R23                  | Roadmap de MUN-003                                         |
+| Quem não sabe nadar                        | SIS-18 R24                  | MUN-003 R9                                                 |
+| Cada coisa aparece onde acontece           | SIS-30 R4                   | TEL-001 R26 a R29                                          |
+| Explicar cada símbolo                      | SIS-30 R7                   | TEL-001 R15 e Roadmap                                      |
+| O que cada lugar da barra mostra           | SIS-30 R8 e R9              | TEL-001 R21                                                |
+| Os pontos que faltam distribuir            | SIS-30 R10                  | TEL-001 R22                                                |
+| O lugar dos companheiros                   | SIS-30 R11                  | Roadmap de TEL-001                                         |
+| Avisos curtos                              | SIS-30 R12                  | TEL-001 R31                                                |
+| Nível novo                                 | SIS-30 R13                  | TEL-001 R30 e Roadmap                                      |
+| O lado de cada painel                      | SIS-30 R16                  | TEL-001 R36                                                |
+| A mesma tecla abre e fecha, e o Esc        | SIS-30 R17                  | TEL-001 R8 a R12 e Roadmap                                 |
+| O teclado e o mouse                        | SIS-30 R22                  | TEL-001 R13 a R16                                          |
+| O tamanho da interface                     | SIS-30 R23                  | Roadmap de TEL-001                                         |
+| A menor janela                             | SIS-30 R24                  | TEL-001, quadro e Roadmap                                  |
+| A tecla de agir                            | SIS-30 R29                  | TEL-001 R17 a R19                                          |
+| A caixa do ponteiro                        | SIS-30 R30                  | TEL-001 R33                                                |
+| As telas que pausam                        | SIS-30 R31                  | ACO-008 R12 e R13, TEL-001 R39                             |
+| A tela do posto                            | SIS-30 R32                  | TEL-001 R37                                                |
+| Fixar um painel                            | SIS-30 R33                  | TEL-001 R38                                                |
+| A fila na tela                             | SIS-30 R34                  | TEL-001 R32                                                |
+| O que a fila reservou                      | SIS-30 R35                  | ACO-008 R9                                                 |
+| Criar um mundo                             | SIS-10 R1                   | Roadmap de MUN-004, Roadmap de MUN-002                     |
+| A mesma seed dá o mesmo mundo              | SIS-10 R2                   | Roadmap de MUN-004                                         |
+| Um mundo criado não muda                   | SIS-10 R3                   | MUN-004 R4                                                 |
+| Vários personagens no mesmo mundo          | SIS-10 R4 a R6              | MUN-004 R3 e Roadmap                                       |
+| O que dura e o que se refaz                | SIS-10 R7                   | MUN-004 R7, R8 e Roadmap                                   |
+| O jogo salva sozinho                       | SIS-10 R9                   | MUN-004 R1 e R2                                            |
+| O que é salvo na hora                      | SIS-10 R10                  | MUN-004 R16 e Roadmap                                      |
+| O que pede confirmação                     | SIS-10 R11                  | PER-001 R13, Roadmap de MUN-004                            |
+| O sinal de que o jogo está salvando        | SIS-10 R12                  | Roadmap de MUN-004                                         |
+| O que se encontra ao voltar                | SIS-10 R13                  | MUN-004 R5 a R9                                            |
+| Lugares avistados e visitados              | SIS-10 R14 a R16            | Roadmap de MUN-004, Roadmap de MUN-002                     |
+| O livro de descobertas                     | SIS-10 R17 a R20            | Roadmap de MUN-004                                         |
+| A árvore com o nome do personagem          | SIS-10 R21                  | Roadmap de MUN-004                                         |
+| Perto e longe                              | SIS-25 R1 e R2              | MUN-004 R10                                                |
+| O que acontece longe                       | SIS-25 R3                   | MUN-004 R11, R12 e Roadmap                                 |
+| Os prazos são os mesmos, perto ou longe    | SIS-25 R4                   | MUN-004 R12, R17 e Roadmap                                 |
+| Nada surge nem desaparece diante de você   | SIS-25 R5                   | MUN-004 R19 e Roadmap                                      |
+| Quem perde você de vista volta para casa   | SIS-25 R6                   | MUN-005 R15, CRI-008 R14                                   |
+| Plantas e animais voltam                   | SIS-25 R7 e R8              | MUN-004 R17                                                |
+| A área que ficou vazia                     | SIS-25 R9, SIS-21 R13       | MUN-004 R18                                                |
+| Pedras não voltam                          | SIS-25 R10                  | PLA-005 R5                                                 |
+| O que é seu fica como estava               | SIS-25 R11                  | Roadmap de MUN-004                                         |
+| Acontecimentos                             | SIS-25 R12 a R17 e R22      | Roadmap de MUN-004                                         |
+| Cidades longe de você                      | SIS-25 R18 e R19            | Roadmap de MUN-004                                         |
+| Nada muda em pausa nem com o jogo fechado  | SIS-25 R20                  | MUN-001 R4                                                 |
+| Dormir conta como estar longe              | SIS-25 R21                  | Roadmap de MUN-004                                         |
+| O que você larga fica no chão              | SIS-27 R13                  | MUN-004 R8                                                 |
+| Animal e monstro                           | SIS-09 R1                   | MUN-005 R1                                                 |
+| O temperamento                             | SIS-09 R3                   | MUN-005 R2 e Roadmap                                       |
+| A fome muda o predador                     | SIS-09 R4                   | Roadmap de MUN-005                                         |
+| O animal encurralado                       | SIS-09 R5                   | MUN-005 R22 e Roadmap                                      |
+| Até onde uma criatura vê                   | SIS-09 R6                   | MUN-005 R5, MUN-001 R7                                     |
+| O que uma criatura ouve                    | SIS-09 R7                   | Roadmap de MUN-005, MUN-002 R9 e Roadmap                   |
+| O cheiro                                   | SIS-09 R8                   | Roadmap de MUN-005                                         |
+| A luz e o fogo                             | SIS-09 R9 e R21             | Roadmap de MUN-005, Roadmap de MUN-002                     |
+| A criatura distraída ou dormindo           | SIS-09 R10                  | MUN-005 R6, R7 e Roadmap                                   |
+| Perceber não depende de sorte              | SIS-09 R11                  | MUN-005 R9                                                 |
+| Os estados de uma criatura                 | SIS-09 R12                  | MUN-005 R10                                                |
+| O aviso antes de atacar                    | SIS-09 R13, SIS-03 R33      | MUN-005 R11                                                |
+| O preparo do ataque forte                  | SIS-09 R14                  | MUN-005 R12, ACO-004 R8                                    |
+| Como as criaturas andam                    | SIS-09 R15 e R18            | MUN-005 R13 e Roadmap, MUN-003 R9                          |
+| Quando ela desiste                         | SIS-09 R16, SIS-03 R35      | MUN-005 R14                                                |
+| Depois de desistir ou de fugir             | SIS-09 R17                  | MUN-005 R15 a R17                                          |
+| Quem não alcança quem a ataca              | SIS-09 R19                  | MUN-005 R23 e Roadmap                                      |
+| Quando um animal ferido foge               | SIS-09 R20                  | Roadmap de MUN-005                                         |
+| Em bando                                   | SIS-09 R22 a R24            | Roadmap de MUN-005                                         |
+| Entre criaturas                            | SIS-09 R25 a R27            | MUN-005 R20 e Roadmap                                      |
+| Amansar                                    | SIS-09 R28 a R37            | Roadmap de MUN-005                                         |
+| Comportamentos que se repetem              | SIS-09 R39 a R42            | Roadmap de MUN-005                                         |
+| O perigo de uma espécie                    | SIS-04 R1, SIS-22 R4        | MUN-005 R3                                                 |
+| Território                                 | SIS-22 R5                   | MUN-005 R18                                                |
+| Abrigo                                     | SIS-22 R6                   | MUN-005 R19 e Roadmap                                      |
+| Onde não há territórios                    | SIS-22 R8                   | Roadmap de MUN-005                                         |
+| A rotina de cada uma                       | SIS-22 R9                   | MUN-001 R6 e Roadmap                                       |
+| Predadores e presas                        | SIS-22 R11 a R18            | Roadmap de MUN-005                                         |
+| A volta das criaturas                      | SIS-22 R20 e R21            | MUN-004 R17 a R20, CRI-001 R13, CRI-008 R18                |
+| Sinais de presença                         | SIS-22 R25 a R27            | Roadmap de MUN-005                                         |
+| O corpo que fica                           | SIS-22 R28                  | ACO-002 R13, CRI-001 R11, CRI-008 R16, Roadmap de MUN-004  |
+| Carniceiros e ossos                        | SIS-22 R29 e R30            | Roadmap de MUN-005                                         |
+| As criaturas lutam pelas mesmas regras     | SIS-03 R38                  | MUN-005 R12, ACO-004 R8 a R13                              |
+| Os segundos e as horas do mundo            | SIS-01 R1                   | MUN-001, quadro                                            |
+| Os solos                                   | SIS-17 R4 e R10             | ACO-001 R2, MUN-003 R1 e Roadmap                           |
+| As formas das plantas                      | SIS-21 R1                   | PLA-001 R4, PLA-002 R4, PLA-003 R4                         |
+| A árvore de corte                          | SIS-21 R2                   | PLA-001, quadro                                            |
+| A pedra não volta                          | SIS-21 R22                  | PLA-005 R5                                                 |
+| Uma planta nasce no lugar da outra         | SIS-21 R8, R10 e R11        | MUN-004 R17 e R19, PLA-001 R6 e R7, PLA-003 R5, PLA-004 R5 |
+| Os frutos voltam                           | SIS-21 R9                   | PLA-002 R6                                                 |
+| As barras ficam à vista                    | SIS-30 R18                  | TEL-001 R20 a R23 e R36                                    |
+| As famílias de material                    | SIS-27 R1                   | MUN-006 R1 e Roadmap                                       |
+| A qualidade                                | SIS-27 R2                   | MUN-006 R3, R4 e Roadmap                                   |
+| Materiais que contam como um só            | SIS-27 R26 e R28            | Roadmap de MUN-006                                         |
+| O que o fogo faz                           | SIS-27 R6, R7, R9 e R11     | Roadmap de MUN-006                                         |
+| Molhado                                    | SIS-27 R8                   | Roadmap de MUN-006                                         |
+| Materiais e magia                          | SIS-27 R5                   | Roadmap de MUN-006                                         |
+| Nada estraga com o tempo                   | SIS-27 R16 e R22            | MUN-006 R5                                                 |
+| O desgaste e o conserto                    | SIS-27 R17 a R21 e R24      | MUN-006 R6 e Roadmap                                       |
+| A caixa de um item                         | SIS-30 R19                  | TEL-001 R40                                                |
 
 ## 4. Roadmap
 
