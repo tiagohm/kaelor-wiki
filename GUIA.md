@@ -334,7 +334,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | Perto e longe                              | SIS-25 R1 e R2              | MUN-004 R10                                                |
 | O que acontece longe                       | SIS-25 R3                   | MUN-004 R11, R12 e Roadmap                                 |
 | Os prazos são os mesmos, perto ou longe    | SIS-25 R4                   | MUN-004 R12, R17 e Roadmap                                 |
-| Nada surge nem desaparece diante de você   | SIS-25 R5                   | MUN-004 R19 e Roadmap                                      |
+| Nada surge nem desaparece diante de você   | SIS-25 R5                   | MUN-004 R19, R20 e R22                                     |
 | Quem perde você de vista volta para casa   | SIS-25 R6                   | MUN-005 R15, CRI-008 R14                                   |
 | Plantas e animais voltam                   | SIS-25 R7 e R8              | MUN-004 R17                                                |
 | A área que ficou vazia                     | SIS-25 R9, SIS-21 R13       | MUN-004 R18                                                |
@@ -375,7 +375,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | Predadores e presas                        | SIS-22 R11 a R18            | Roadmap de MUN-005                                         |
 | A volta das criaturas                      | SIS-22 R20 e R21            | MUN-004 R17 a R20, CRI-001 R13, CRI-008 R18                |
 | Sinais de presença                         | SIS-22 R25 a R27            | Roadmap de MUN-005                                         |
-| O corpo que fica                           | SIS-22 R28                  | ACO-002 R13, CRI-001 R11, CRI-008 R16, Roadmap de MUN-004  |
+| O corpo que fica                           | SIS-22 R28                  | MUN-004 R22, ACO-002 R13, CRI-001 R11, CRI-008 R16         |
 | Carniceiros e ossos                        | SIS-22 R29 e R30            | Roadmap de MUN-005                                         |
 | As criaturas lutam pelas mesmas regras     | SIS-03 R38                  | MUN-005 R12, ACO-004 R8 a R13                              |
 | Os segundos e as horas do mundo            | SIS-01 R1                   | MUN-001, quadro                                            |

@@ -67,7 +67,7 @@ Bola de espinhos do tamanho de um cão, que rola em linha reta sobre quem chega 
 
 ## O que dá
 
-- **R16.** O corpo dá sempre o mesmo: **3 de [osso ou espinho](../itens/osso-ou-espinho.md)** e **1 de [carne](../itens/carne.md)**. É preciso ter uma faca, na mão ou no cinto, e abrir o corpo leva 3 segundos. Um corpo que ninguém abre some depois de 1 dia do mundo.
+- **R16.** O corpo dá sempre o mesmo: **3 de [osso ou espinho](../itens/osso-ou-espinho.md)** e **1 de [carne](../itens/carne.md)**. É preciso ter uma faca, na mão ou no cinto, e abrir o corpo leva 3 segundos. Um corpo que ninguém abre some depois de 1 dia do mundo, quando você não está por perto.
 - **R17.** Derrotar um carrapicho dá 20 de experiência, e 10 depois do vigésimo. Ver um pela primeira vez também dá 20.
 
 ## Como volta

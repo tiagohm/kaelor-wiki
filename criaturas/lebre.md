@@ -48,7 +48,7 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 
 ## O que dá
 
-- **R11.** O corpo dá sempre o mesmo: **1 de [carne](../itens/carne.md)** e **1 de [couro comum](../itens/couro-comum.md)**. É preciso ter uma faca, na mão ou no cinto, e abrir o corpo leva 3 segundos. Um corpo que ninguém abre some depois de 1 dia do mundo.
+- **R11.** O corpo dá sempre o mesmo: **1 de [carne](../itens/carne.md)** e **1 de [couro comum](../itens/couro-comum.md)**. É preciso ter uma faca, na mão ou no cinto, e abrir o corpo leva 3 segundos. Um corpo que ninguém abre some depois de 1 dia do mundo, quando você não está por perto.
 - **R12.** Ver uma lebre pela primeira vez dá 20 de experiência. Caçá-la não dá nada.
 
 ## Como volta

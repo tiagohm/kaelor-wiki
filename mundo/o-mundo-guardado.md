@@ -10,13 +10,13 @@ conferido: 2026-12-28
 
 O jogo salva sozinho, e o que aconteceu não se desfaz. Ao voltar, você encontra tudo como deixou.
 
-| Dado                       | Valor                                                          |
-| -------------------------- | -------------------------------------------------------------- |
-| Salva                      | A cada 30 segundos de jogo, em toda pausa, ao morrer e ao sair |
-| Se o jogo fecha de repente | Perdem-se no máximo os últimos 30 segundos                     |
-| Com o jogo fechado         | Nada muda, e o tempo não passa                                 |
-| Perto do personagem        | Até 60 quadrados para os lados e 34 para cima e para baixo     |
-| Nada volta perto de você   | A até 21 quadrados para os lados e 14 para cima e para baixo   |
+| Dado                              | Valor                                                          |
+| --------------------------------- | -------------------------------------------------------------- |
+| Salva                             | A cada 30 segundos de jogo, em toda pausa, ao morrer e ao sair |
+| Se o jogo fecha de repente        | Perdem-se no máximo os últimos 30 segundos                     |
+| Com o jogo fechado                | Nada muda, e o tempo não passa                                 |
+| Perto do personagem               | Até 60 quadrados para os lados e 34 para cima e para baixo     |
+| Nada volta nem some perto de você | A até 21 quadrados para os lados e 14 para cima e para baixo   |
 
 ## Salvar
 
@@ -43,6 +43,7 @@ O que se perde é a ação que estava no meio e a fila, como diz [Fila de pedido
 - **R10.** Perto do personagem, tudo age de verdade, mesmo fora da tela. São duas telas para cada lado.
 - **R11.** Mais longe, as criaturas param. Quando você se aproxima, elas continuam de onde estavam, com os mesmos ferimentos.
 - **R12.** Os prazos não param. Mesmo longe, o corpo de uma criatura some no prazo dele, e o trabalho deixado no meio de uma árvore ou de uma pedra também.
+- **R22.** O corpo de uma criatura fica no lugar por 1 dia do mundo, e nunca some à sua vista. Se o prazo acaba com você por perto, ele espera você se afastar, e ainda dá para abri-lo.
 - **R13.** O [bosque](bosque.md) de hoje cabe inteiro nessa distância. Nele, nada chega a parar.
 
 ## O que volta
@@ -66,17 +67,16 @@ O [pedregulho](../plantas/pedregulho.md) quebrado não volta nunca.
 
 - **M1 · Aprovado.** Fabricar e subir de nível também são salvos na hora. Depois, abrir um baú, comprar, vender e descobrir um lugar.
 - **M2 · Aprovado.** Um sinal discreto mostra quando o jogo está salvando.
-- **M3 · Aprovado.** O corpo de uma criatura deixa de sumir à sua vista. Se o prazo acaba enquanto você o vê, ele espera sair da vista.
-- **M4 · Planejado.** Ao criar um mundo, você escolhe a seed ou deixa que ela seja sorteada. A mesma seed dá sempre o mesmo mundo.
-- **M5 · Planejado.** Longe, vale o que teria acontecido. Até 1 hora do mundo, tudo está como você deixou. De 1 hora a 1 dia, as criaturas já se recuperaram e estão onde deveriam naquela hora. Depois de 1 dia, o lugar se refez. O mesmo vale para quem dorme.
-- **M6 · Planejado.** Nada do que é seu é destruído, roubado ou gasto enquanto você está longe. O acampamento, os baús abertos e os caminhos que você abriu ficam como estavam. A fogueira acesa se apaga.
-- **M7 · Planejado.** Ao criar um mundo, você também escolhe o nome e o tamanho: pequeno, médio ou grande. Só o nome pode mudar depois.
-- **M8 · Planejado.** Um mundo pode ter vários personagens, jogados um de cada vez. O mundo é o mesmo para todos, com o que cada um mudou e guardou nele. O mapa e as descobertas são de cada um. Quem não está em jogo não sente fome nem é atacado.
-- **M9 · Planejado.** Apagar um mundo apaga os personagens dele, e por isso pede confirmação. Gastar material de qualidade 4 ou 5 também pede.
-- **M10 · Planejado.** Um lugar de que alguém falou aparece no mapa só como um sinal na direção dele, sem nome. O nome e o lugar exato vêm com a visita.
-- **M11 · Planejado.** O livro de descobertas guarda os lugares, as plantas, as criaturas, os materiais e as receitas que o personagem conheceu. Cada registro se completa aos poucos: quem só viu uma criatura não sabe a fraqueza dela. Ele não dá bônus nem conta quanto falta.
-- **M12 · Planejado.** Acontecimentos mudam o mundo longe de você: monstros ocupam uma estrada, falta comida em uma cidade, um animal raro passa. Cada um tem uma causa, dá sinais e termina sozinho em 3 a 10 dias. Quem ajuda ganha algo.
-- **M13 · Planejado.** Há no máximo um acontecimento por região. No mundo inteiro, são até 3 ao mesmo tempo no pequeno, 5 no médio e 8 no grande, e um novo começa a cada 4, 3 ou 2 dias. Nenhum destrói uma cidade nem mata um morador. Perto do começo, não há nenhum ruim nos 3 primeiros dias.
-- **M14 · Planejado.** Nos povoados, o estoque e os preços mudam enquanto você está longe. Ao chegar, cada morador está onde a rotina dele manda.
-- **M15 · Planejado.** Em cada vila da mata, o personagem pode plantar uma árvore com o próprio nome. Ela fica para sempre.
-- **M16 · Em aberto.** Estes pontos foram supostos pelo jogo, porque o design não os dizia. Eles ficam? A que distância de você nada volta (R19); quem chega mora onde morava o que morreu (R20); um carvalho não nasce onde fecharia uma passagem, e, se todos os tocos estão à sua vista, espera (PLA-001 R6 e R7); a urtiga nunca nasce encostada a uma árvore, e a sálvia sempre nasce (PLA-003 R5 e PLA-004 R5).
+- **M3 · Planejado.** Ao criar um mundo, você escolhe a seed ou deixa que ela seja sorteada. A mesma seed dá sempre o mesmo mundo.
+- **M4 · Planejado.** Longe, vale o que teria acontecido. Até 1 hora do mundo, tudo está como você deixou. De 1 hora a 1 dia, as criaturas já se recuperaram e estão onde deveriam naquela hora. Depois de 1 dia, o lugar se refez. O mesmo vale para quem dorme.
+- **M5 · Planejado.** Nada do que é seu é destruído, roubado ou gasto enquanto você está longe. O acampamento, os baús abertos e os caminhos que você abriu ficam como estavam. A fogueira acesa se apaga.
+- **M6 · Planejado.** Ao criar um mundo, você também escolhe o nome e o tamanho: pequeno, médio ou grande. Só o nome pode mudar depois.
+- **M7 · Planejado.** Um mundo pode ter vários personagens, jogados um de cada vez. O mundo é o mesmo para todos, com o que cada um mudou e guardou nele. O mapa e as descobertas são de cada um. Quem não está em jogo não sente fome nem é atacado.
+- **M8 · Planejado.** Apagar um mundo apaga os personagens dele, e por isso pede confirmação. Gastar material de qualidade 4 ou 5 também pede.
+- **M9 · Planejado.** Um lugar de que alguém falou aparece no mapa só como um sinal na direção dele, sem nome. O nome e o lugar exato vêm com a visita.
+- **M10 · Planejado.** O livro de descobertas guarda os lugares, as plantas, as criaturas, os materiais e as receitas que o personagem conheceu. Cada registro se completa aos poucos: quem só viu uma criatura não sabe a fraqueza dela. Ele não dá bônus nem conta quanto falta.
+- **M11 · Planejado.** Acontecimentos mudam o mundo longe de você: monstros ocupam uma estrada, falta comida em uma cidade, um animal raro passa. Cada um tem uma causa, dá sinais e termina sozinho em 3 a 10 dias. Quem ajuda ganha algo.
+- **M12 · Planejado.** Há no máximo um acontecimento por região. No mundo inteiro, são até 3 ao mesmo tempo no pequeno, 5 no médio e 8 no grande, e um novo começa a cada 4, 3 ou 2 dias. Nenhum destrói uma cidade nem mata um morador. Perto do começo, não há nenhum ruim nos 3 primeiros dias.
+- **M13 · Planejado.** Nos povoados, o estoque e os preços mudam enquanto você está longe. Ao chegar, cada morador está onde a rotina dele manda.
+- **M14 · Planejado.** Em cada vila da mata, o personagem pode plantar uma árvore com o próprio nome. Ela fica para sempre.
+- **M15 · Em aberto.** Estes pontos foram supostos pelo jogo, porque o design não os dizia. Eles ficam? A que distância de você nada volta nem some (R19 e R22); quem chega mora onde morava o que morreu (R20); um carvalho não nasce onde fecharia uma passagem, e, se todos os tocos estão à sua vista, espera (PLA-001 R6 e R7); a urtiga nunca nasce encostada a uma árvore, e a sálvia sempre nasce (PLA-003 R5 e PLA-004 R5).
