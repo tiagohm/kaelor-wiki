@@ -38,7 +38,8 @@ A árvore mais comum do bosque, e a única fonte de madeira por enquanto.
 
 ## Roadmap
 
-- **M1 · Aprovado.** Volta com o tempo: são 100 em cada área de 60 por 60 quadrados, e a cada 10 dias do mundo volta metade dos que faltam, em outro lugar da área. O toco some quando outro nasce.
-- **M2 · Planejado.** Dá sementes de vez em quando. Semeado, fica pronto em 20 dias do mundo.
-- **M3 · Planejado.** Uma magia de fogo pode queimá-lo. Abre o caminho mais depressa, mas não dá madeira.
-- **M4 · Planejado.** Cortar treina uma perícia própria, a de corte de madeira.
+- **M1 · Aprovado.** Volta com o tempo: a cada 10 dias do mundo volta metade dos que faltam, em outro lugar. O toco some quando outro nasce.
+- **M2 · Planejado.** Em um mundo gerado, são 100 em cada área de 60 por 60 quadrados.
+- **M3 · Planejado.** Dá sementes de vez em quando. Semeado, fica pronto em 20 dias do mundo.
+- **M4 · Planejado.** Uma magia de fogo pode queimá-lo. Abre o caminho mais depressa, mas não dá madeira.
+- **M5 · Planejado.** Cortar treina uma perícia própria, a de corte de madeira.

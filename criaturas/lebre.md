@@ -53,10 +53,11 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 
 ## Roadmap
 
-- **M1 · Aprovado.** As lebres voltam: são 10 em cada área de 60 por 60 quadrados, e a cada 4 dias do mundo volta metade das que faltam.
-- **M2 · Planejado.** Ela deixa sinais: pegadas em grupos de quatro e relva baixa roída.
-- **M3 · Planejado.** Ela também foge para a mata fechada, e não só para a toca.
-- **M4 · Planejado.** Ela ouve quem anda perto, mesmo sem ver.
-- **M5 · Planejado.** A raposa (CRI-005), o lince (CRI-006) e o [carrapicho](carrapicho.md) a caçam.
-- **M6 · Pendente de aprovação.** Parada na relva, de dia, ela usa o mesmo desenho de quando está de pé.
-- **M7 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Esquiva 5; enxerga igual de dia e de noite; território de 3 quadrados; espera de 1 segundo (R6); 3 segundos para abrir o corpo.
+- **M1 · Aprovado.** As lebres voltam: a cada 4 dias do mundo volta metade das que faltam.
+- **M2 · Planejado.** Em um mundo gerado, são 10 em cada área de 60 por 60 quadrados.
+- **M3 · Planejado.** Ela deixa sinais: pegadas em grupos de quatro e relva baixa roída.
+- **M4 · Planejado.** Ela também foge para a mata fechada, e não só para a toca.
+- **M5 · Planejado.** Ela ouve quem anda perto, mesmo sem ver.
+- **M6 · Planejado.** A raposa (CRI-005), o lince (CRI-006) e o [carrapicho](carrapicho.md) a caçam.
+- **M7 · Pendente de aprovação.** Parada na relva, de dia, ela usa o mesmo desenho de quando está de pé.
+- **M8 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Esquiva 5; enxerga igual de dia e de noite; território de 3 quadrados; espera de 1 segundo (R6); 3 segundos para abrir o corpo.

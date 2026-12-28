@@ -32,5 +32,6 @@ A erva que dá fibra. Tem um caule só, com folhas pontudas aos pares.
 
 ## Roadmap
 
-- **M1 · Aprovado.** Volta com o tempo: são 20 em cada área de 60 por 60 quadrados, e a cada 2 dias do mundo volta metade das que faltam, em outro lugar da área.
-- **M2 · Planejado.** Dá sementes de vez em quando. Semeada, fica pronta em 4 dias do mundo.
+- **M1 · Aprovado.** Volta com o tempo: a cada 2 dias do mundo volta metade das que faltam, em outro lugar.
+- **M2 · Planejado.** Em um mundo gerado, são 20 em cada área de 60 por 60 quadrados.
+- **M3 · Planejado.** Dá sementes de vez em quando. Semeada, fica pronta em 4 dias do mundo.

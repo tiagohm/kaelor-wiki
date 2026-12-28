@@ -55,9 +55,9 @@ O que se perde é a ação que estava no meio e a fila, como diz [Fila de pedido
 
 - **M1 · Aprovado.** Fabricar e subir de nível também são salvos na hora. Depois, abrir um baú, comprar, vender e descobrir um lugar.
 - **M2 · Aprovado.** Um sinal discreto mostra quando o jogo está salvando.
-- **M3 · Aprovado.** Ao criar um mundo, você escolhe a seed ou deixa que ela seja sorteada. A mesma seed dá sempre o mesmo mundo.
-- **M4 · Aprovado.** Plantas e animais voltam, no prazo que está na página de cada um, esteja você perto ou longe. Quase sempre, volta a cada vez metade do que falta. Se não sobrou nenhum na área, a volta demora o dobro para começar. Os animais chegam andando, de fora da vista. Pedras e minérios não voltam.
-- **M5 · Aprovado.** O corpo de uma criatura deixa de sumir à sua vista. Se o prazo acaba enquanto você o vê, ele espera sair da vista.
+- **M3 · Aprovado.** Plantas e animais voltam, no prazo que está na página de cada um, esteja você perto ou longe. Quase sempre, volta a cada vez metade do que falta. Se não sobrou nenhum na área, a volta demora o dobro para começar. Os animais chegam andando, de fora da vista. Pedras e minérios não voltam.
+- **M4 · Aprovado.** O corpo de uma criatura deixa de sumir à sua vista. Se o prazo acaba enquanto você o vê, ele espera sair da vista.
+- **M5 · Planejado.** Ao criar um mundo, você escolhe a seed ou deixa que ela seja sorteada. A mesma seed dá sempre o mesmo mundo.
 - **M6 · Planejado.** Longe, vale o que teria acontecido. Até 1 hora do mundo, tudo está como você deixou. De 1 hora a 1 dia, as criaturas já se recuperaram e estão onde deveriam naquela hora. Depois de 1 dia, o lugar se refez. O mesmo vale para quem dorme.
 - **M7 · Planejado.** Nada do que é seu é destruído, roubado ou gasto enquanto você está longe. O acampamento, os baús abertos e os caminhos que você abriu ficam como estavam. A fogueira acesa se apaga.
 - **M8 · Planejado.** Ao criar um mundo, você também escolhe o nome e o tamanho: pequeno, médio ou grande. Só o nome pode mudar depois.

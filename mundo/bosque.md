@@ -57,8 +57,8 @@ Clareiras cheias de vida, com carvalhos espaçados e uma lagoa. É onde todo per
 
 ### O mapa
 
-- **M1 · Aprovado.** Cada mundo tem o próprio bosque, gerado por uma seed, com um começo seguro, água, os recursos e as duas criaturas.
-- **M2 · Aprovado.** Plantas e criaturas voltam com o tempo. O pedregulho quebrado, não.
+- **M1 · Aprovado.** Plantas e criaturas voltam com o tempo, até a quantidade que o mapa tinha no começo. O pedregulho quebrado, não.
+- **M2 · Planejado.** Cada mundo tem o próprio bosque, gerado por uma seed, com um começo seguro, água, os recursos e as duas criaturas.
 - **M3 · Planejado.** Paredes de mata fechada separam as clareiras, que se ligam por trilhas. Dá para abrir a mata com o machado, mas o barulho se ouve a 15 quadrados.
 - **M4 · Planejado.** Chove a cada 2 dias, em média. Os cogumelos nascem no dia seguinte.
 - **M5 · Planejado.** O **bosque velho**, de perigo 2: árvores enormes, musgo, clareiras pequenas e mais silêncio.

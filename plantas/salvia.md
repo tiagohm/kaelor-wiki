@@ -32,6 +32,7 @@ A erva de que se faz remédio. Tem folhas largas e claras, e duas hastes de flor
 
 ## Roadmap
 
-- **M1 · Aprovado.** Volta com o tempo: são 12 em cada área de 60 por 60 quadrados, e a cada 2 dias do mundo volta metade das que faltam, em outro lugar da área.
-- **M2 · Planejado.** Dá sementes de vez em quando. Semeada, fica pronta em 4 dias do mundo.
-- **M3 · Planejado.** Nasce também na terra revolvida pelo javali (CRI-004).
+- **M1 · Aprovado.** Volta com o tempo: a cada 2 dias do mundo volta metade das que faltam, em outro lugar.
+- **M2 · Planejado.** Em um mundo gerado, são 12 em cada área de 60 por 60 quadrados.
+- **M3 · Planejado.** Dá sementes de vez em quando. Semeada, fica pronta em 4 dias do mundo.
+- **M4 · Planejado.** Nasce também na terra revolvida pelo javali (CRI-004).

@@ -76,11 +76,12 @@ Que persegue quem carrega amoras. Não é verdade: os dois só se encontram nos 
 
 ## Roadmap
 
-- **M1 · Aprovado.** Os carrapichos voltam: são 4 em cada área de 60 por 60 quadrados, e a cada 6 dias do mundo volta metade dos que faltam.
-- **M2 · Planejado.** Ele deixa sinais: riscos retos na relva, troncos com furos na base e sementes grudadas nas pedras.
-- **M3 · Planejado.** Ele também ouve. Dormindo, acorda com um ruído médio ou com uma luz por perto.
-- **M4 · Planejado.** Ele come frutos caídos e presas pequenas, e leva sementes de uma clareira a outra nos espinhos.
-- **M5 · Planejado.** Ele estala os espinhos quando nota alguém, e a batida que ricocheteia soa mais curta e mais aguda.
-- **M6 · Pendente de aprovação.** O estalo é avisado só pelo som, sem um desenho próprio.
-- **M7 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Enxerga melhor de dia; território de 6 quadrados; ronda também ao amanhecer e ao entardecer; 3 segundos para abrir o corpo; 1,5 segundo de abertura ao parar na água ou em outra criatura.
-- **M8 · Em aberto.** Um golpe deve interromper o preparo da rolada? Hoje, não interrompe.
+- **M1 · Aprovado.** Os carrapichos voltam: a cada 6 dias do mundo volta metade dos que faltam.
+- **M2 · Planejado.** Em um mundo gerado, são 4 em cada área de 60 por 60 quadrados.
+- **M3 · Planejado.** Ele deixa sinais: riscos retos na relva, troncos com furos na base e sementes grudadas nas pedras.
+- **M4 · Planejado.** Ele também ouve. Dormindo, acorda com um ruído médio ou com uma luz por perto.
+- **M5 · Planejado.** Ele come frutos caídos e presas pequenas, e leva sementes de uma clareira a outra nos espinhos.
+- **M6 · Planejado.** Ele estala os espinhos quando nota alguém, e a batida que ricocheteia soa mais curta e mais aguda.
+- **M7 · Pendente de aprovação.** O estalo é avisado só pelo som, sem um desenho próprio.
+- **M8 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Enxerga melhor de dia; território de 6 quadrados; ronda também ao amanhecer e ao entardecer; 3 segundos para abrir o corpo; 1,5 segundo de abertura ao parar na água ou em outra criatura.
+- **M9 · Em aberto.** Um golpe deve interromper o preparo da rolada? Hoje, não interrompe.
