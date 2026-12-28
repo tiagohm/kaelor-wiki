@@ -59,7 +59,7 @@ O que faz um personagem crescer. O nível vem da luta e da descoberta, e as per�
 | **R17.** Ver uma espécie pela primeira vez                  | O mesmo que derrotar uma. Um animal inofensivo dá 20  |
 | **R18.** Derrotar um animal inofensivo, coletar ou fabricar | Nada                                                  |
 
-- **R19.** Ver é a criatura aparecer inteira na tela, sem nada que a esconda. Não é preciso chegar perto.
+- **R19.** Ver é a criatura aparecer inteira na sua tela, sem nada que a esconda. Uma janela menor mostra menos. Não é preciso chegar perto.
 - **R20.** A criatura que outra criatura derrota não dá nada.
 
 ## Perícias

@@ -43,7 +43,7 @@ Bola de espinhos do tamanho de um cão, que rola em linha reta sobre quem chega 
 | **R6.** Ataque rápido | 5    | 2 segundos                                  | 0,3 segundo                                    | A esquiva, que é sorte, ou sair do quadrado a tempo |
 | **R7.** Rolada        | 20   | 8 segundos; 5 com menos de um terço da vida | 1 segundo fechado, com a linha marcada no chão | Sair da linha                                       |
 
-- **R8.** Ele só começa a rolar quando está na mesma linha ou coluna que a pessoa, a até 6 quadrados e sem nada entre os dois.
+- **R8.** Ele só começa a rolar quando está na mesma linha ou coluna que a pessoa, a até 6 quadrados e sem nada entre os dois, nem outra criatura. Quem entra na linha depois leva a rolada (R9).
 - **R9.** A rolada vai até 6 quadrados, a 200 de velocidade, e fere o primeiro que estiver no caminho, mesmo que seja outra criatura. A rolada para ali.
 
 ## Como lidar com ele

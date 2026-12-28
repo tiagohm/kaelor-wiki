@@ -53,7 +53,7 @@ Cortar, quebrar, colher e abrir corpos. É de onde vem todo material, e **nunca 
 | **R10.** Há coisas no chão e um recurso no mesmo quadrado?                                          | O primeiro toque pega as coisas, e o segundo coleta                                                        |
 | **R11.** O quadrado à frente não aceita nada, como uma pedra ou a água em que só se nada?           | Não dá para largar ali                                                                                     |
 | **R12.** A mochila está cheia, e não há onde a sobra cair, como para quem nada junto de um arbusto? | A coleta não começa                                                                                        |
-| **R14.** Fecho o jogo no meio de um corte?                                                          | O trabalho dessa vez se perde. Só fica guardado o de quem parou antes de fechar                            |
+| **R14.** Fecho o jogo, ou só a aba, no meio de um corte?                                            | O trabalho dessa vez se perde. Só fica guardado o de quem parou antes de fechar                            |
 
 ## Roadmap
 

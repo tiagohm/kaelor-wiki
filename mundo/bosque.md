@@ -28,7 +28,7 @@ Clareiras cheias de vida, com carvalhos espaçados e uma lagoa. É onde todo per
 
 ## O que há
 
-- **R3.** O **ponto seguro** é onde o jogo começa. Tem uma [bancada](../objetos/bancada.md) e uma [fogueira com caldeirão](../objetos/fogueira-com-caldeirao.md), sempre acesa e com água. Nenhum carrapicho tem território ali.
+- **R3.** O **ponto seguro** é onde o jogo começa. Tem uma [bancada](../objetos/bancada.md) e uma [fogueira com caldeirão](../objetos/fogueira-com-caldeirao.md), sempre acesa e com água. Nenhum carrapicho tem território ali, nem vê, do território dele, quem está no começo, em um posto ou descansando junto do fogo.
 
 | Planta ou recurso                      | Onde              | O que dá                                       | Com o quê |
 | -------------------------------------- | ----------------- | ---------------------------------------------- | --------- |

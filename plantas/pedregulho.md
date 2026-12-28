@@ -30,7 +30,7 @@ A única fonte de pedra. Quebrado, não volta nunca.
 
 - **R3.** Fique de frente para ele, com a picareta no cinto. Quanto mais Força, mais rápido.
 - **R4.** Quem para no meio não perde o trabalho. Ele fica guardado na pedra por 1 hora do mundo.
-- **R5.** Quebrado, some, e o lugar fica livre para passar, para sempre.
+- **R5.** Quebrado, some para sempre, e o lugar fica livre para passar. Com o tempo, uma planta pode nascer ali.
 
 ## Para que mais serve
 

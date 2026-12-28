@@ -34,7 +34,7 @@ O personagem faz uma coisa por vez. O que você pede enquanto isso espera em uma
 
 - **R5.** Entra na fila o que se pede na mochila e no posto: vestir, empunhar, guardar, largar, mexer no cinto, fabricar, comer e beber. Tudo é feito na ordem dos pedidos. Várias unidades da mesma receita ocupam um lugar só.
 - **R6.** Comer e beber passam à frente do que espera.
-- **R7.** A tecla E não espera na fila. Ela tira os pedidos da mochila e do posto, e age assim que a ação em andamento termina. Só comer e beber vêm antes dela.
+- **R7.** A tecla E não espera na fila. Ela tira os pedidos da mochila e do posto, e age assim que a ação em andamento termina. Só comer e beber vêm antes dela. Sem nada à frente, ela só mostra um aviso, e a fila continua como está.
 - **R8.** Andar, virar-se e sofrer dano tiram da fila só os pedidos que eles interromperiam. Os outros continuam. O que o dano tira vem com um aviso.
 - **R9.** A fila só aceita o que a mochila consegue cumprir, sem contar o que os pedidos anteriores vão gastar. A mochila mostra quanto de cada coisa está reservado.
 - **R10.** O que um pedido vai produzir só serve a outro depois de pronto.
@@ -55,7 +55,7 @@ O personagem faz uma coisa por vez. O que você pede enquanto isso espera em uma
 | **R16.** A fila está cheia?                                       | O pedido novo é recusado, com um aviso                                                |
 | **R17.** Quero parar de fabricar várias unidades?                 | Um clique no pedido tira as que faltam. A que está em andamento termina               |
 | **R18.** Peço uma poção e saio andando no meio de uma fabricação? | A fabricação para, e as que esperavam saem da fila. A poção é bebida andando          |
-| **R19.** Fecho o jogo no meio de uma ação?                        | A ação é cancelada, sem custo, e a fila se perde                                      |
+| **R19.** Fecho o jogo, ou só a aba, no meio de uma ação?          | A ação é cancelada, sem custo, e a fila se perde                                      |
 | **R21.** Peço, andando, algo que se faz parado?                   | Começa quando você para. Se você continua a andar, o pedido sai da fila, com um aviso |
 
 ## Roadmap
