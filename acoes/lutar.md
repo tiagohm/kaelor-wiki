@@ -16,6 +16,7 @@ Um golpe por toque, só contra o que está à frente. Vence quem golpeia na hora
 | Bloquear           | Segurar V ou o botão direito do mouse, com uma arma pesada |
 | Preparo do golpe   | 0,3 segundo                                                |
 | O que o interrompe | Andar, virar-se ou sofrer dano                             |
+| Onde não se luta   | Nadando, como diz [Solos e água](../mundo/solos-e-agua.md) |
 
 ## Golpear
 
