@@ -29,13 +29,13 @@ O jogo salva sozinho, e o que aconteceu não se desfaz. Ao voltar, você encontr
 
 ## O que você encontra ao voltar
 
-| O que                                                             | Como está                                                                             |
-| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| **R5.** O personagem                                              | No mesmo lugar, com a mesma vida, mana e alimentação, e com tudo o que levava e sabia |
-| **R6.** A espera de uma poção ou de uma habilidade, e os reforços | Continuam de onde pararam                                                             |
-| **R7.** O que foi cortado, colhido ou quebrado                    | Continua assim                                                                        |
-| **R8.** O que você largou no chão                                 | No mesmo quadrado, até alguém pegar, mesmo muitos dias depois                         |
-| **R9.** As criaturas                                              | Onde estavam, com os mesmos ferimentos e fazendo o mesmo                              |
+| O que                                                                                                | Como está                                                                             |
+| ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| **R5.** O personagem                                                                                 | No mesmo lugar, com a mesma vida, mana e alimentação, e com tudo o que levava e sabia |
+| **R6.** A espera de uma poção, de uma habilidade, de um bloqueio ou do golpe seguinte, e os reforços | Continuam de onde pararam                                                             |
+| **R7.** O que foi cortado, colhido ou quebrado                                                       | Continua assim                                                                        |
+| **R8.** O que você largou no chão                                                                    | No mesmo quadrado, até alguém pegar, mesmo muitos dias depois                         |
+| **R9.** As criaturas                                                                                 | Onde estavam, com os mesmos ferimentos e fazendo o mesmo                              |
 
 O que se perde é a ação que estava no meio e a fila, como diz [Fila de pedidos e pausa](../acoes/fila-de-pedidos-e-pausa.md). O que fica no mapa está em [Ver, ouvir e o mapa](ver-ouvir-e-o-mapa.md).
 

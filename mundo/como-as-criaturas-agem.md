@@ -110,3 +110,4 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 - **M20 · Em aberto.** Estes pontos foram supostos pelo jogo, porque o design não os dizia. Eles ficam? A vista conta igual pelos cantos (R5); os 20 quadrados contam da borda do território (R14); quem volta de uma perseguição só ataca quem a fere, até chegar ao território (R15); a arisca assustada come sem se distrair (R16).
 - **M21 · Em aberto.** Hoje, quem volta de uma perseguição e vê você ao chegar ao território ataca sem o aviso de 1 segundo (R15). O design pede o aviso sempre. Ela devia avisar de novo?
 - **M22 · Em aberto.** Hoje, os ferimentos de uma criatura nunca saram (R17). Eles deviam sarar depois de 1 hora do mundo sem luta?
+- **M23 · Em aberto.** Hoje, a criatura que volta para casa e encontra você parado na única passagem espera ao lado, sem atacar, até você sair. Fica assim?

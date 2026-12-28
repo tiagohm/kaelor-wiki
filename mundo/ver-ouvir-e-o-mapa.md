@@ -47,7 +47,7 @@ Você vê a tela inteira, menos o que uma montanha esconde. O que está fora del
 - **R13.** A tecla M abre e fecha o mapa, que ocupa a tela toda e pausa o jogo. Não há mapa pequeno na tela.
 - **R14.** Ele mostra todo o terreno que você já viu, com o norte para cima, e o lugar exato em que você está. Plantas, pedras, postos e tocas também aparecem. Criaturas e coisas no chão, não.
 - **R15.** **Marcar um destino:** um clique em qualquer quadrado do mapa, mesmo em um que você nunca viu. Só há um destino por vez. Outro clique nele o tira.
-- **R16.** Uma seta na borda da tela, ou do painel aberto desse lado, aponta para o destino em linha reta, sem olhar o caminho. Quando ele entra na tela, uma caixa de quatro cantos com um ponto no meio mostra o quadrado.
+- **R16.** Uma seta na borda da tela, ou do painel aberto desse lado, aponta para o destino em linha reta, sem olhar o caminho. Quando ele está à vista, uma caixa de quatro cantos com um ponto no meio mostra o quadrado. Se um painel aberto o cobre, a seta continua.
 - **R17.** O destino some quando você pisa nele, mesmo sem parar. Passar por cima com a [Investida](../habilidades/investida.md) não conta: vale só o quadrado em que ela para.
 - **R18.** Um losango amarelo mostra a mochila que ficou onde você [morreu](../acoes/morrer.md), por mais longe que esteja.
 

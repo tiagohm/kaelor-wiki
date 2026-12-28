@@ -61,3 +61,4 @@ O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem
 - **M12 · Planejado.** Pesca-se nos pontos em que a água se mexe, e cada água tem os seus peixes.
 - **M13 · Planejado.** Criaturas da água atacam quem nada ou está na margem. Uma sombra na superfície avisa antes.
 - **M14 · Planejado.** Nadar treina uma perícia, que deixa a pessoa mais rápida na água.
+- **M15 · Em aberto.** Hoje, nadando também dá para trocar de armadura e fabricar, o que R8 não diz. Fica assim?

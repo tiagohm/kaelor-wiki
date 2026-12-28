@@ -40,7 +40,7 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 | **R14.** Direito, segurando            | Bloquear, como a tecla V                                                     |
 | **R15.** Nenhum, com o ponteiro parado | Sobre um atalho, uma habilidade, um pedido da fila ou o relógio, diz o que é |
 
-- **R16.** Um clique em uma parte da tela, como um painel ou uma barra, não mexe no mundo. O clique que traz a janela de volta também não.
+- **R16.** Um clique em uma parte da tela, como um painel ou uma barra, não mexe no mundo. Só a barra da ação, que fica junto do personagem, deixa o clique passar. O clique que traz a janela de volta não faz mais nada, nem no mundo nem na tela.
 
 ## A tecla E
 
@@ -52,17 +52,17 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 4. Coletar o recurso.
 5. Fechar ou reabrir a tela do posto.
 
-- **R18.** Um aviso junto do quadrado diz qual delas vai ser. Se falta uma ferramenta, ele diz qual. Sem nada ali, a tecla só mostra um aviso.
+- **R18.** Um aviso junto do quadrado diz qual delas vai ser. Ele fica ao lado do quadrado ou, com um painel aberto desse lado, em cima dele. Se falta uma ferramenta, ele diz qual. Sem nada ali, a tecla só mostra um aviso.
 - **R19.** Cada toque faz uma coisa só, e segurar não repete.
 
 ## O que fica sempre na tela
 
-| Onde                         | O que mostra                                                                                                                                                                                                                            |
-| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **R20.** Embaixo, à esquerda | A vida, a mana e a alimentação                                                                                                                                                                                                          |
-| **R21.** Embaixo, no centro  | Seis lugares de habilidade, dois de criação, ainda sem uso, e os quatro do uso rápido. Cada um mostra a tecla e quantos segundos faltam para usar de novo. A habilidade diz também se falta mana, e o uso rápido, quantos há na mochila |
-| **R22.** Embaixo, à direita  | Os atalhos da mochila, do personagem e do mapa, e dois lugares ainda vazios. O do personagem diz quantos pontos faltam distribuir                                                                                                       |
-| **R23.** No alto, à direita  | O relógio, explicado em [O dia e a noite](../mundo/o-dia-e-a-noite.md)                                                                                                                                                                  |
+| Onde                         | O que mostra                                                                                                                                                                                                                                                                  |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **R20.** Embaixo, à esquerda | A vida, a mana e a alimentação                                                                                                                                                                                                                                                |
+| **R21.** Embaixo, no centro  | Seis lugares de habilidade, dois de criação, ainda sem uso, e os quatro do uso rápido. Os do uso rápido e os que têm uma habilidade mostram a tecla e quantos segundos faltam para usar de novo. A habilidade diz também se falta mana, e o uso rápido, quantos há na mochila |
+| **R22.** Embaixo, à direita  | Os atalhos da mochila, do personagem e do mapa, e dois lugares ainda vazios. O do personagem diz quantos pontos faltam distribuir                                                                                                                                             |
+| **R23.** No alto, à direita  | O relógio, explicado em [O dia e a noite](../mundo/o-dia-e-a-noite.md)                                                                                                                                                                                                        |
 
 ## O que aparece quando acontece
 
@@ -75,21 +75,21 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 | **R28.** Um golpe                                                      | O dano, ou que errou ou foi bloqueado, acima de quem o levou                                                                                                                                                                |
 | **R29.** Um ataque forte a caminho                                     | Marcas nos quadrados do chão que ele vai atingir                                                                                                                                                                            |
 | **R30.** Um nível novo                                                 | No alto, no centro, por 6 segundos, com os pontos e a habilidade que vieram. O jogo não para                                                                                                                                |
-| **R31.** Um pedido recusado, uma perícia que sobe ou outro aviso curto | Acima das barras, por 4 segundos. São até três por vez, e os iguais viram um só. Se são recusas, ele diz quantas foram                                                                                                      |
+| **R31.** Um pedido recusado, uma perícia que sobe ou outro aviso curto | Acima das barras, por 4 segundos. São até três por vez, e os iguais viram um só. Se são recusas, ele diz quantas foram. O que diz quanto falta para algo conta os segundos sozinho, e some quando a espera acaba            |
 | **R32.** Pedidos na fila                                               | Acima da barra do centro, na ordem, até cinco à vista. O que a tecla E pediu aparece com a letra E. Um clique tira o que ainda espera, como explica a página [Fila de pedidos e pausa](../acoes/fila-de-pedidos-e-pausa.md) |
 | **R33.** O ponteiro sobre o mundo                                      | Uma caixa de quatro cantos no quadrado. Depois do clique, ela fica dourada no destino                                                                                                                                       |
 | **R34.** Um som fora da vista ou um destino no mapa                    | Na borda da tela, como explica a página [Ver, ouvir e o mapa](../mundo/ver-ouvir-e-o-mapa.md)                                                                                                                               |
-| **R35.** A pausa ou a falta de conexão                                 | Uma faixa no alto, no centro                                                                                                                                                                                                |
+| **R35.** A pausa, a falta de conexão ou um erro que parou o jogo       | Uma faixa no alto, no centro                                                                                                                                                                                                |
 
 - **R43.** Quando o jogo é salvo, a palavra **Salvando** aparece por um instante embaixo do relógio.
 - **R44.** Em uma janela menor que 1280 por 720, o jogo para, e um aviso cobre a tela e diz o tamanho de que ele precisa. Ele volta de onde parou quando a janela cresce.
 
 ## As telas
 
-- **R36.** A mochila abre à direita. A ficha do personagem e o posto abrem à esquerda, um de cada vez. O personagem continua à vista entre os painéis. O mapa ocupa a tela toda, e a [tela da morte](../acoes/morrer.md) também. Com ela aberta, nenhuma outra abre.
+- **R36.** A mochila abre à direita. A ficha do personagem e o posto abrem à esquerda, um de cada vez. O personagem continua à vista entre os painéis. O mapa ocupa a tela toda, e a [tela da morte](../acoes/morrer.md) também. Com uma das duas aberta, nenhuma outra abre nem fecha por baixo dela. Só a da morte abre por cima do mapa.
 - **R37.** A tela do posto **abre sozinha**, com a mochila ao lado, quando você para de frente para ele. Fecha sozinha quando você anda ou se vira. Se você a fecha, ela só volta com a tecla E, ou quando você sai e para ali de novo.
 - **R38.** O botão **Fixar** impede a mochila ou o posto de fechar sozinho. Longe do posto, a tela dele só mostra o que se faz sem posto.
-- **R39.** Só o mapa, a ficha e a tela da morte pausam o jogo. Com a mochila e o posto abertos, o mundo continua.
+- **R39.** Das telas, só o mapa, a ficha e a da morte pausam o jogo. Com a mochila e o posto abertos, o mundo continua.
 - **R40.** Um clique em algo que está na mochila, no corpo, no cinto ou no uso rápido abre uma caixa ao lado. Ela diz o que é, a qualidade, o peso e o que faz, com os números do seu personagem. Uma arma ou uma roupa da mochila é comparada com a que está em uso. Os botões da caixa são o que dá para fazer com o item. Outro clique no mesmo lugar a fecha.
 - **R41.** O **uso rápido** se escolhe na caixa de uma comida ou poção que está na mochila, com um botão para cada um dos quatro lugares. Quando ela acaba, o lugar continua com ela e mostra zero.
 - **R42.** O botão **Fabricar**, na mochila, abre em qualquer lugar a tela do que se faz sem posto. Ela não fecha sozinha, nem com a tecla E, que continua a agir no mundo. Mas, se você para diante de um posto com ela aberta, ela passa a mostrá-lo, e fecha quando você sai dali.
@@ -110,3 +110,4 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 - **M12 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
 - **M13 · Em aberto.** Vai dar para jogar com controle?
 - **M14 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila e guarda o lugar do que acabou (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?
+- **M15 · Em aberto.** Hoje, com mais de uma coisa no quadrado, a tecla E segue sempre a mesma ordem (R17). Com a mochila cheia, o que está no chão é recusado a cada toque, e não se chega ao corpo nem à planta que está embaixo. Como o jogador escolhe o que quer fazer?

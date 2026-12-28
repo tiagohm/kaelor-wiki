@@ -79,3 +79,4 @@ Um golpe por toque, só contra o que está à frente. Vence quem golpeia na hora
 - **M5 · Planejado.** Perícias para as armas leves e para a defesa.
 - **M6 · Em aberto.** Hoje, o golpe de uma pessoa não interrompe o ataque que a criatura prepara. Fica assim?
 - **M7 · Em aberto.** O jogo supôs o que o design não dizia: quem desiste de um golpe não perde o tempo da arma (R3), e o bloqueio espera a ação em andamento (R27). Isso fica assim?
+- **M8 · Em aberto.** Hoje, uma criatura que ainda procura você, mas o perdeu de vista, não conta como perseguição (R23): a vida volta, e dá para pôr um ponto de atributo. Fica assim?

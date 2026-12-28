@@ -39,3 +39,4 @@ A primeira peça que protege. Pede o couro de oito lebres.
 - **M1 · Planejado.** Capuz, luvas e botas de couro (ITE-042) completam o conjunto, que todo junto tira 5% do dano.
 - **M2 · Planejado.** Gasta-se com o uso: dura 500 golpes recebidos. Conserta-se na bancada.
 - **M3 · Planejado.** Aprende-se também com um artesão.
+- **M4 · Em aberto.** Hoje, ela quase não muda os golpes do carrapicho. O dano é arredondado para um número inteiro, e 2,5% de 5 ou de 20 é pouco para mudar a conta. O que ela deve fazer?

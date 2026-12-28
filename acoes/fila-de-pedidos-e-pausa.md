@@ -34,7 +34,7 @@ O personagem faz uma coisa por vez. O que você pede enquanto isso espera em uma
 
 - **R5.** Entra na fila o que se pede na mochila e no posto: vestir, empunhar, guardar, largar, mexer no cinto, fabricar, comer e beber. Tudo é feito na ordem dos pedidos. Várias unidades da mesma receita ocupam um lugar só.
 - **R6.** Comer e beber passam à frente do que espera.
-- **R7.** A tecla E não espera na fila. Ela tira os pedidos da mochila e do posto, e age assim que a ação em andamento termina. Só comer e beber vêm antes dela. Sem nada à frente, ela só mostra um aviso, e a fila continua como está.
+- **R7.** A tecla E passa à frente dos pedidos da mochila e do posto, e age assim que a ação em andamento termina. Só comer e beber vêm antes dela. Quando age, ela tira da fila os pedidos que passou. Se não dá para agir, porque não há nada à frente ou falta a ferramenta, ela só mostra um aviso, e a fila continua como está.
 - **R8.** Andar, virar-se e sofrer dano tiram da fila só os pedidos que eles interromperiam. Os outros continuam. O que o dano tira vem com um aviso.
 - **R9.** A fila só aceita o que a mochila consegue cumprir, sem contar o que os pedidos anteriores vão gastar. A mochila mostra quanto de cada coisa está reservado.
 - **R10.** O que um pedido vai produzir só serve a outro depois de pronto.
@@ -43,7 +43,7 @@ O personagem faz uma coisa por vez. O que você pede enquanto isso espera em uma
 
 ## A pausa
 
-- **R12.** O jogo pausa com a tecla P, com o mapa ou a ficha do personagem abertos, na [tela da morte](morrer.md) e quando a janela perde o foco.
+- **R12.** O jogo pausa com a tecla P, com o mapa ou a ficha do personagem abertos, na [tela da morte](morrer.md), quando a janela perde o foco e quando ela é [pequena demais](../tela/teclas-e-tela.md).
 - **R13.** A mochila e o posto **não pausam**. Com eles abertos, o mundo continua, e o personagem pode ser atacado.
 - **R14.** Em pausa, não se pede nenhuma ação, nem para depois, e não se experimentam materiais. Dá para olhar tudo, marcar o destino no mapa, distribuir pontos, escolher o uso rápido, fixar um painel e tirar pedidos da fila.
 - **R15.** A fila espera durante a pausa, e continua na volta.
