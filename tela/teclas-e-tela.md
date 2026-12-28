@@ -1,0 +1,110 @@
+---
+id: TEL-001
+nome: Teclas e tela
+tipo: Tela
+texto: em vigor
+conferido: 2026-12-28
+---
+
+# Teclas e tela
+
+O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz pelo teclado. Andar, golpear e bloquear também se fazem com o mouse.
+
+| Dado             | Valor               |
+| ---------------- | ------------------- |
+| Trocar as teclas | Ainda não dá        |
+| Menor janela     | 1280 por 720 pixels |
+
+## Teclas
+
+| Tecla                              | O que faz                                              |
+| ---------------------------------- | ------------------------------------------------------ |
+| **R1.** W, A, S e D, ou as setas   | Andar e virar ([Andar](../acoes/andar.md))             |
+| **R2.** Shift, segurando           | Correr                                                 |
+| **R3.** Barra de espaço, segurando | Ir em silêncio. Com Shift junto, vale correr           |
+| **R4.** E                          | Agir no quadrado à frente                              |
+| **R5.** V, segurando               | Bloquear ([Lutar](../acoes/lutar.md))                  |
+| **R6.** 1 a 6                      | Usar uma habilidade. O Guerreiro tem duas, na 1 e na 2 |
+| **R7.** Q, R, F e G                | Comer ou beber o que está no uso rápido                |
+| **R8.** I                          | Abrir ou fechar a mochila                              |
+| **R9.** C                          | Abrir ou fechar a ficha do personagem                  |
+| **R10.** M                         | Abrir ou fechar o mapa                                 |
+| **R11.** P                         | Pausar e voltar                                        |
+| **R12.** Esc                       | Fechar a última tela aberta                            |
+
+## Mouse
+
+| Botão                                  | O que faz                                                                    |
+| -------------------------------------- | ---------------------------------------------------------------------------- |
+| **R13.** Esquerdo, no mundo            | Andar até o quadrado, ou golpear a criatura que está à frente                |
+| **R14.** Direito, segurando            | Bloquear, como a tecla V                                                     |
+| **R15.** Nenhum, com o ponteiro parado | Sobre um atalho, uma habilidade, um pedido da fila ou o relógio, diz o que é |
+
+- **R16.** Um clique em uma parte da tela, como um painel ou uma barra, não mexe no mundo. O clique que traz a janela de volta também não.
+
+## A tecla E
+
+- **R17.** Ela faz a primeira destas coisas que houver no quadrado à frente:
+
+1. Golpear quem está ali.
+2. Pegar o que está no chão.
+3. Abrir o corpo de uma criatura.
+4. Coletar o recurso.
+5. Fechar ou reabrir a tela do posto.
+
+- **R18.** Um aviso junto do quadrado diz qual delas vai ser. Se falta uma ferramenta, ele diz qual. Sem nada ali, a tecla só mostra um aviso.
+- **R19.** Cada toque faz uma coisa só, e segurar não repete.
+
+## O que fica sempre na tela
+
+| Onde                         | O que mostra                                                                                                                                                                                                                            |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **R20.** Embaixo, à esquerda | A vida, a mana e a alimentação                                                                                                                                                                                                          |
+| **R21.** Embaixo, no centro  | Seis lugares de habilidade, dois de criação, ainda sem uso, e os quatro do uso rápido. Cada um mostra a tecla e quantos segundos faltam para usar de novo. A habilidade diz também se falta mana, e o uso rápido, quantos há na mochila |
+| **R22.** Embaixo, à direita  | Os atalhos da mochila, do personagem e do mapa, e dois lugares ainda vazios. O do personagem diz quantos pontos faltam distribuir                                                                                                       |
+| **R23.** No alto, à direita  | O relógio, explicado em [O dia e a noite](../mundo/o-dia-e-a-noite.md)                                                                                                                                                                  |
+
+## O que aparece quando acontece
+
+| O que acontece                                                         | Onde aparece                                                                                                                                                                                                                |
+| ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **R24.** Fome, luta, repouso, pouca vida ou uma habilidade que dura    | Uma etiqueta acima das barras                                                                                                                                                                                               |
+| **R25.** Menos de um quarto da vida                                    | A borda da tela fica vermelha                                                                                                                                                                                               |
+| **R26.** Uma ação que demora                                           | Uma barra junto do personagem                                                                                                                                                                                               |
+| **R27.** Algo que o personagem obtém ou recupera, e a experiência      | Acima do personagem, por 2,5 segundos, em até três linhas                                                                                                                                                                   |
+| **R28.** Um golpe                                                      | O dano, ou que errou ou foi bloqueado, acima de quem o levou                                                                                                                                                                |
+| **R29.** Um ataque forte a caminho                                     | Marcas nos quadrados do chão que ele vai atingir                                                                                                                                                                            |
+| **R30.** Um nível novo                                                 | No alto, no centro, por 6 segundos, com os pontos e a habilidade que vieram. O jogo não para                                                                                                                                |
+| **R31.** Um pedido recusado, uma perícia que sobe ou outro aviso curto | Acima das barras, por 4 segundos. São até três por vez, e os iguais viram um só. Se são recusas, ele diz quantas foram                                                                                                      |
+| **R32.** Pedidos na fila                                               | Acima da barra do centro, na ordem, até cinco à vista. O que a tecla E pediu aparece com a letra E. Um clique tira o que ainda espera, como explica a página [Fila de pedidos e pausa](../acoes/fila-de-pedidos-e-pausa.md) |
+| **R33.** O ponteiro sobre o mundo                                      | Uma caixa de quatro cantos no quadrado. Depois do clique, ela fica dourada no destino                                                                                                                                       |
+| **R34.** Um som fora da vista ou um destino no mapa                    | Na borda da tela, como explica a página [Ver, ouvir e o mapa](../mundo/ver-ouvir-e-o-mapa.md)                                                                                                                               |
+| **R35.** A pausa ou a falta de conexão                                 | Uma faixa no alto, no centro                                                                                                                                                                                                |
+
+## As telas
+
+- **R36.** A mochila abre à direita. A ficha do personagem e o posto abrem à esquerda, um de cada vez. O personagem continua à vista entre os painéis. O mapa ocupa a tela toda.
+- **R37.** A tela do posto **abre sozinha**, com a mochila ao lado, quando você para de frente para ele. Fecha sozinha quando você anda ou se vira. Se você a fecha, ela só volta com a tecla E, ou quando você sai e para ali de novo.
+- **R38.** O botão **Fixar** impede a mochila ou o posto de fechar sozinho. Longe do posto, a tela dele só mostra o que se faz sem posto.
+- **R39.** Só o mapa e a ficha pausam o jogo. Com a mochila e o posto abertos, o mundo continua.
+- **R40.** Um clique em algo que está na mochila, no corpo, no cinto ou no uso rápido abre uma caixa ao lado. Ela diz o que é, a qualidade, o peso e o que faz, com os números do seu personagem. Uma arma ou uma roupa da mochila é comparada com a que está em uso. Os botões da caixa são o que dá para fazer com o item. Outro clique no mesmo lugar a fecha.
+- **R41.** O **uso rápido** se escolhe na caixa de uma comida ou poção que está na mochila, com um botão para cada um dos quatro lugares. Quando ela acaba, o lugar continua com ela e mostra zero.
+- **R42.** O botão **Fabricar**, na mochila, abre em qualquer lugar a tela do que se faz sem posto. Ela não fecha sozinha, nem com a tecla E, que continua a agir no mundo. Mas, se você para diante de um posto com ela aberta, ela passa a mostrá-lo, e fecha quando você sai dali.
+
+## Roadmap
+
+- **M1 · Aprovado.** O jogo recusa uma janela menor que 1280 por 720.
+- **M2 · Planejado.** Uma tela de opções, em que se trocam as teclas, se escolhe o tamanho da interface, em 100%, 125% ou 150%, e se desliga o número do dano.
+- **M3 · Planejado.** Esc, sem nenhuma tela aberta, abre o menu.
+- **M4 · Planejado.** Duas telas novas: as habilidades, na tecla K, e o livro de descobertas, na L. Duas habilidades de criação, nas teclas 7 e 8.
+- **M5 · Planejado.** Telas para o baú, a negociação, a conversa e o encantamento.
+- **M6 · Planejado.** Parar o ponteiro sobre qualquer símbolo mostra o nome dele e uma frase curta.
+- **M7 · Planejado.** O frio, o calor, os efeitos de luta e os benefícios de uma refeição também aparecem junto das barras.
+- **M8 · Planejado.** A pouca vida e um nível novo têm som próprio.
+- **M9 · Planejado.** Jogando com amigos, os companheiros aparecem no alto, à esquerda, que por isso fica vazio.
+- **M10 · Em aberto.** O silêncio ia ficar no Ctrl, mas o navegador usa essa tecla. A barra de espaço fica de vez?
+- **M11 · Em aberto.** A ficha do personagem e o posto usam o mesmo lado, e abrir um fecha o outro (R36). Isso fica assim?
+- **M12 · Em aberto.** Em uma tela muito larga, o mundo corta em cima e embaixo ou ganha faixas dos lados? Hoje, corta.
+- **M13 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
+- **M14 · Em aberto.** Vai dar para jogar com controle?
+- **M15 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila e guarda o lugar do que acabou (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?
