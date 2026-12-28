@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Amoreira
 
-![Amoreira com frutos](../imagens/amoreira.png)
+![Amoreira com frutos](../../art/objeto-amoreira.png?recorte=7,14,18,18)
 
 O arbusto das amoras, a comida mais fácil de achar no começo.
 
@@ -30,7 +30,7 @@ O arbusto das amoras, a comida mais fácil de achar no começo.
 - **R3.** Quanto mais Destreza, mais rápido. A perícia de plantas também apressa, e às vezes rende 1 fruta a mais.
 - **R4.** Colhida, fica no lugar, sem frutos, e continua a barrar o caminho.
 
-![Amoreira sem frutos](../imagens/amoreira-sem-frutos.png)
+![Amoreira sem frutos](../../art/objeto-amoreira.png?recorte=39,14,18,18)
 
 ## Para que mais serve
 

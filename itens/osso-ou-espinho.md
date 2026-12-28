@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Osso ou espinho
 
-![Ícone do osso ou espinho](../imagens/osso-ou-espinho.png)
+![Ícone do osso ou espinho](../../art/icone-osso.png)
 
 Duro e pontudo. O espinho do carrapicho e o osso de um animal comum são o mesmo item. **Por enquanto, nada no jogo o usa.**
 

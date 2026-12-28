@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Roupa de couro
 
-![Ícone da roupa de couro](../imagens/roupa-de-couro.png)
+![Ícone da roupa de couro](../../art/icone-roupa-de-couro.png)
 
 A primeira peça que protege. Pede o couro de oito lebres.
 

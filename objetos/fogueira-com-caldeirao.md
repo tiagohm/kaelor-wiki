@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Fogueira com caldeirão
 
-![Caldeirão sobre uma fogueira acesa](../imagens/fogueira-com-caldeirao.png)
+![Caldeirão sobre uma fogueira acesa](../../art/objeto-fogueira-caldeirao.png?recorte=7,14,18,18)
 
 Onde se cozinha, se fazem poções e se descansa mais depressa.
 

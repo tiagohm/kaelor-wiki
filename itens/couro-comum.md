@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Couro comum
 
-![Ícone do couro comum](../imagens/couro-comum.png)
+![Ícone do couro comum](../../art/icone-couro.png)
 
 A pele dos animais do bosque. É o que falta para a primeira armadura.
 

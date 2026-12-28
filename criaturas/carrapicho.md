@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Carrapicho
 
-![Carrapicho parado, visto de frente](../imagens/carrapicho.png)
+![Carrapicho parado, visto de frente](../../art/CRI-008-carrapicho-parado.png?recorte=0,0,32,32)
 
 Bola de espinhos do tamanho de um cão, que rola em linha reta sobre quem chega perto. Pare diante de uma árvore, saia do caminho, e ele quase sempre fica preso nela.
 

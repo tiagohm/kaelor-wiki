@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Frutas comuns
 
-![Ícone das frutas comuns](../imagens/frutas-comuns.png)
+![Ícone das frutas comuns](../../art/icone-fruta.png)
 
 As amoras do bosque. É a comida mais fácil de achar, e rende mais no caldeirão.
 

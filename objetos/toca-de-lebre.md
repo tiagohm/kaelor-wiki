@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Toca de lebre
 
-![Entrada de uma toca no chão](../imagens/toca-de-lebre.png)
+![Entrada de uma toca no chão](../../art/objeto-toca.png?recorte=8,16,16,16)
 
 O buraco em que a lebre dorme e se esconde. Onde há uma toca, há uma lebre por perto.
 

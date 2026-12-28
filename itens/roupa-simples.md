@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Roupa simples
 
-![Ícone da roupa simples](../imagens/roupa-simples.png)
+![Ícone da roupa simples](../../art/icone-roupa-simples.png)
 
 A roupa do corpo com que todo personagem começa. **Não protege.**
 

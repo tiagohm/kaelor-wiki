@@ -1,0 +1,20 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "lib": ["ESNext"],
+        "types": ["bun"],
+        "module": "Preserve",
+        "moduleResolution": "bundler",
+        "moduleDetection": "force",
+        "verbatimModuleSyntax": true,
+        "strict": true,
+        "noUncheckedIndexedAccess": false,
+        "noImplicitOverride": true,
+        "noFallthroughCasesInSwitch": true,
+        "skipLibCheck": true,
+        "noEmit": true,
+        // A arte fica ao lado do wiki, e tem aqui o mesmo nome que o jogo dá a ela.
+        "paths": { "@kaelor/art/*": ["../../art/*"] }
+    },
+    "include": ["src/*.ts", "src/browser/*.test.ts", "src/browser/images.d.ts"]
+}

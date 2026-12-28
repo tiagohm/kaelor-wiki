@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Machado simples
 
-![Ícone do machado simples](../imagens/machado-simples.png)
+![Ícone do machado simples](../../art/icone-machado.png)
 
 Corta árvores. Todo personagem começa com um.
 

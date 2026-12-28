@@ -8,7 +8,7 @@ conferido: AAAA-MM-DD
 
 # Nome
 
-![O que o desenho mostra](../imagens/nome.png)
+![O que o desenho mostra](../../art/objeto-nome.png?recorte=0,0,32,32)
 
 Uma frase: o que é e o que se faz ali.
 

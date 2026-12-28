@@ -1,0 +1,5 @@
+# Dependências do gerador
+_gerador/node_modules/
+
+# Site, refeito por "bun run site"
+_gerador/dist/

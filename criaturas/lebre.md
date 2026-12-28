@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Lebre
 
-![Lebre parada, vista de lado](../imagens/lebre.png)
+![Lebre parada, vista de lado](../../art/CRI-001-lebre-parado.png?recorte=0,64,32,32)
 
 Fica imóvel até o último instante e corre para a toca. É a primeira caça do jogo, e ensina a chegar devagar.
 

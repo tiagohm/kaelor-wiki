@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Carvalho
 
-![Carvalho de copa em tufos](../imagens/carvalho.png)
+![Carvalho de copa em tufos](../../art/objeto-carvalho.png?recorte=7,13,35,35)
 
 A árvore mais comum do bosque, e a única fonte de madeira por enquanto.
 
@@ -30,7 +30,7 @@ A árvore mais comum do bosque, e a única fonte de madeira por enquanto.
 - **R3.** Quem para no meio não perde o trabalho. Ele fica guardado na árvore por 1 hora do mundo.
 - **R4.** Cortado, deixa um toco, por onde se passa. O toco não dá nada.
 
-![Toco de carvalho](../imagens/carvalho-toco.png)
+![Toco de carvalho](../../art/objeto-carvalho-toco.png?recorte=8,16,16,16)
 
 ## Para que mais serve
 

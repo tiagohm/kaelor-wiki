@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Carne com frutas
 
-![Ícone da carne com frutas](../imagens/carne-com-frutas.png)
+![Ícone da carne com frutas](../../art/icone-carne-com-frutas.png)
 
 A primeira refeição de caldeirão. Sacia quase metade da barra.
 

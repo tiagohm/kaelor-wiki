@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Erva de cura comum
 
-![Ícone da erva de cura comum](../imagens/erva-de-cura-comum.png)
+![Ícone da erva de cura comum](../../art/icone-erva-de-cura.png)
 
 A sálvia, que cresce perto das árvores. Sozinha não cura: é preciso fazer a poção.
 

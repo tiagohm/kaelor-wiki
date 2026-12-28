@@ -8,7 +8,7 @@ conferido: AAAA-MM-DD
 
 # Nome
 
-![Ícone da habilidade](../imagens/nome.png)
+![Ícone da habilidade](../../art/icone-nome.png)
 
 Uma frase: o que faz e quando salva a vida de alguém.
 

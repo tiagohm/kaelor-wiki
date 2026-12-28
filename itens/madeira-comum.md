@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Madeira comum
 
-![Ícone da madeira comum](../imagens/madeira-comum.png)
+![Ícone da madeira comum](../../art/icone-madeira.png)
 
 O tronco cortado do carvalho. Toda ferramenta leva um pouco dela.
 

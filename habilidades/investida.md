@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Investida
 
-![Ícone da Investida, uma pessoa que avança com um rastro](../imagens/investida.png)
+![Ícone da Investida, uma pessoa que avança com um rastro](../../art/icone-investida.png)
 
 Avança em linha reta e golpeia no fim. É como se alcança o que foge.
 

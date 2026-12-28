@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Pedregulho
 
-![Pedregulho claro e arredondado](../imagens/pedregulho.png)
+![Pedregulho claro e arredondado](../../art/objeto-pedregulho.png?recorte=7,14,18,18)
 
 A única fonte de pedra. Quebrado, não volta nunca.
 

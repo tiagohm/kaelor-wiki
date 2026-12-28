@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Urtiga
 
-![Urtiga, de folhas pontudas aos pares](../imagens/urtiga.png)
+![Urtiga, de folhas pontudas aos pares](../../art/objeto-urtiga.png?recorte=7,14,18,18)
 
 A erva que dá fibra. Tem um caule só, com folhas pontudas aos pares.
 

@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Clava de pedra
 
-![Ícone da clava de pedra](../imagens/clava-de-pedra.png)
+![Ícone da clava de pedra](../../art/icone-clava-de-pedra.png)
 
 Lenta e forte. É a primeira arma que se fabrica, e a única que bloqueia.
 

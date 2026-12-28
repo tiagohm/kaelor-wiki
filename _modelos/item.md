@@ -8,7 +8,7 @@ conferido: AAAA-MM-DD
 
 # Nome
 
-![Ícone do item](../imagens/nome.png)
+![Ícone do item](../../art/icone-nome.png)
 
 Uma frase: o que é e para que se quer ter um.
 

@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Lâmina quente
 
-![Ícone da Lâmina quente, uma lâmina em chamas](../imagens/lamina-quente.png)
+![Ícone da Lâmina quente, uma lâmina em chamas](../../art/icone-lamina-quente.png)
 
 Esquenta a arma por um tempo, e cada golpe passa a queimar. É a única magia do jogo por enquanto.
 

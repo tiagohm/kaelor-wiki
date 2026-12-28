@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Picareta simples
 
-![Ícone da picareta simples](../imagens/picareta-simples.png)
+![Ícone da picareta simples](../../art/icone-picareta.png)
 
 Quebra pedregulhos. Todo personagem começa com uma.
 

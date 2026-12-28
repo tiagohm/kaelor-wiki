@@ -8,7 +8,7 @@ conferido: AAAA-MM-DD
 
 # Nome
 
-![O que o desenho mostra](../imagens/nome.png)
+![O que o desenho mostra](../../art/CRI-000-nome-parado.png?recorte=0,0,32,32)
 
 Uma frase: o que é e o que mais importa saber ao encontrá-la.
 

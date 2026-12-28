@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Bancada
 
-![Bancada de madeira com ferramentas](../imagens/bancada.png)
+![Bancada de madeira com ferramentas](../../art/objeto-bancada.png?recorte=7,14,18,18)
 
 Onde se trabalham madeira, pedra, couro e fibra.
 

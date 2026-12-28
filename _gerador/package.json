@@ -1,0 +1,14 @@
+{
+    "name": "@kaelor/wiki",
+    "private": true,
+    "description": "Gerador do site do wiki, a partir das páginas em Markdown.",
+    "type": "module",
+    "scripts": {
+        "site": "bun src/main.ts",
+        "test": "bun test --only-failures",
+        "verify": "bun fmt --check && bun lint && bun run test"
+    },
+    "devDependencies": {
+        "@types/bun": "~1.5.0"
+    }
+}

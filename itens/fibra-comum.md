@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Fibra comum
 
-![Ícone da fibra comum](../imagens/fibra-comum.png)
+![Ícone da fibra comum](../../art/icone-fibra.png)
 
 O fio que se tira da urtiga. É o que costura o couro.
 

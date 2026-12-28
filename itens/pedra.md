@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Pedra
 
-![Ícone da pedra](../imagens/pedra.png)
+![Ícone da pedra](../../art/icone-pedra.png)
 
 O que sobra de um pedregulho quebrado. É a base das ferramentas e da primeira arma pesada.
 

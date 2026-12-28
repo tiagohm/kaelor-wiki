@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Poção de vida
 
-![Ícone da poção de vida](../imagens/pocao-de-vida.png)
+![Ícone da poção de vida](../../art/icone-pocao-de-vida.png)
 
 O único item que cura. Serve até no meio de uma luta.
 

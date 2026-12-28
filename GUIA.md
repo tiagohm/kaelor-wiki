@@ -1,6 +1,6 @@
 # Guia do wiki
 
-Como as páginas são escritas. Este arquivo e a pasta `_modelos/` são para quem escreve, e não viram páginas do site.
+Como as páginas são escritas. Este arquivo e as pastas que começam com um sublinhado, `_modelos/` e `_gerador/`, são para quem escreve, e não viram páginas do site.
 
 As decisões por trás dele são DEC-214, DEC-215, DEC-218 a DEC-221 e DEC-223, no `DECISIONS.md` da documentação. O que está marcado com [APROVADO] só muda com o autor. O resto é a forma de trabalhar, e pode ser ajustado.
 
@@ -429,7 +429,17 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 
 ## 7. Desenhos
 
-Ficam em `imagens/`, copiados dos aprovados em `docs/SPRITES/` e ampliados quatro vezes, sem suavizar. Quando o desenho do jogo muda, a cópia muda junto.
+São as folhas de arte do próprio jogo, do repositório [kaelor-art](https://github.com/tiagohm/kaelor-art), sem uma cópia aqui: quando o desenho do jogo muda, a página muda junto. Para o caminho funcionar, a pasta dele fica sempre ao lado da do wiki, com o nome `art`, como já é na pasta do jogo.
+
+| O que mostrar      | Como escrever                                            |
+| ------------------ | -------------------------------------------------------- |
+| A imagem inteira   | `![Texto](../../art/icone-carne.png)`                    |
+| Um pedaço da folha | `![Texto](../../art/objeto-toca.png?recorte=8,16,16,16)` |
+
+- Os números do recorte são a coluna e a linha em que ele começa, a largura e a altura, em pontos da folha e a partir do canto de cima, à esquerda. Em uma folha com células de 32 por 32, a primeira é `recorte=0,0,32,32`, e a de baixo dela, `recorte=0,32,32,32`.
+- O site amplia o desenho sozinho, sem suavizar.
+- Em `imagens/` fica só o que não é arte do jogo, como o desenho de estudo do bosque.
+- No GitHub, as páginas aparecem sem os desenhos, porque a arte está em outro repositório. No site, eles aparecem.
 
 ## 8. Quando o jogo muda
 
@@ -439,11 +449,13 @@ Ficam em `imagens/`, copiados dos aprovados em `docs/SPRITES/` e ampliados quatr
 
 ## 9. O que o site precisa fazer
 
-Requisitos para o projeto de desenvolvimento, que vai montá-lo:
+Requisitos do gerador, que está em [_gerador/](_gerador/README.md):
 
-- Transformar cada arquivo em uma página, menos este guia e `_modelos/`.
+- Transformar cada arquivo em uma página, menos este guia e o que está em uma pasta que começa com um sublinhado.
 - Dar a cada regra um endereço próprio, como `criaturas/carrapicho#r7`, com o número pequeno ao lado do texto. As linhas do Roadmap não precisam de um, porque o número delas muda.
 - Transformar em link todo ID citado que já tenha página.
 - Mostrar o quadro de dados ao lado do desenho, e o status de cada linha do Roadmap com destaque.
 - Ter busca por nome e por ID.
 - Avisar quando um link não leva a lugar nenhum ou um número de regra se repete.
+
+O site é publicado sozinho a cada mudança na `main` deste repositório, por `.github/workflows/site.yml`. Se a página usa uma folha de arte nova, o `kaelor-art` sobe primeiro. Se só a arte mudou, o site é publicado pelo botão **Run workflow**, na aba Actions.

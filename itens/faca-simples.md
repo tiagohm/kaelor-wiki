@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Faca simples
 
-![Ícone da faca simples](../imagens/faca-simples.png)
+![Ícone da faca simples](../../art/icone-faca.png)
 
 Abre os corpos do que se caça, e também luta. É a arma com que todo personagem começa.
 

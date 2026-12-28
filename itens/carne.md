@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Carne
 
-![Ícone da carne](../imagens/carne.png)
+![Ícone da carne](../../art/icone-carne.png)
 
 O que se tira da caça. Crua, sacia pouco; no caldeirão, vira refeição.
 

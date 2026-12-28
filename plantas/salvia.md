@@ -8,7 +8,7 @@ conferido: 2026-12-28
 
 # Sálvia
 
-![Sálvia, com duas hastes de flores](../imagens/salvia.png)
+![Sálvia, com duas hastes de flores](../../art/objeto-salvia.png?recorte=5,11,21,21)
 
 A erva de que se faz remédio. Tem folhas largas e claras, e duas hastes de flores roxas.
 
