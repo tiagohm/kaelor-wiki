@@ -103,7 +103,6 @@ export class PageWriter {
         // O tamanho da janela, e quanto a folha anda para trás dela.
         const frame = `width:${pixels(width * scale)}px;height:${pixels(height * scale)}px`
         const shift = `margin:${pixels(-top * scale)}px 0 0 ${pixels(-left * scale)}px`
-        console.info('%j %d', drawing, scale)
         return html`<span class="drawing" style="${frame}"><img src="${address}" width="${whole}" height="${tall}" style="${shift}" alt="${alt}" /></span>`
     }
 
