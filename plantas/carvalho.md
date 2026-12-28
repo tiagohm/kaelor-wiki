@@ -36,7 +36,7 @@ A árvore mais comum do bosque, e a única fonte de madeira por enquanto.
 ## Como volta
 
 - **R6.** A cada **10 dias do mundo**, nasce metade dos que faltam, em outros lugares da relva. A cada um que nasce, um toco some. O resto está em [O mundo guardado](../mundo/o-mundo-guardado.md).
-- **R7.** Nenhum nasce onde fecharia uma passagem, nem ao lado de um posto de trabalho, em cima de algo no chão ou onde mora uma criatura.
+- **R7.** Nenhum nasce onde fecharia uma passagem, nem ao lado de um posto de trabalho, em cima de algo no chão, onde mora uma criatura ou onde você não consegue chegar.
 
 ## Para que mais serve
 
