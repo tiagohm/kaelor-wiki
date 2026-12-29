@@ -40,7 +40,7 @@ Quem fica sem vida acorda no ponto de partida, com pouca vida e pouca alimentaç
 - **R11.** Ela espera o tempo que for preciso, e nenhuma criatura mexe nela.
 - **R12.** Um losango amarelo mostra no [mapa](../mundo/ver-ouvir-e-o-mapa.md) o lugar exato. À vista, ela brilha de leve.
 - **R13.** Ela fica sempre onde dá para chegar. A de quem morre na água em que só se nada vai para a margem mais próxima. A de quem morre no território de uma criatura agressiva fica no quadrado mais próximo fora dele.
-- **R14.** De frente para ela, a tecla E pega o que couber. O resto fica no chão, ali mesmo, como qualquer coisa largada, e outra morte não o leva.
+- **R14.** De frente para ela, a tecla E pega o que couber. Com outras coisas no quadrado, ela é a primeira da lista, e escolhê-la leva só o que havia nela. O resto fica no chão, ali mesmo, como qualquer coisa largada, e outra morte não o leva.
 - **R15.** Só uma espera por vez. **Quem morre de novo antes de alcançá-la a perde**, com tudo o que havia nela, e a nova fica no lugar.
 - **R16.** Morrer com a mochila vazia não deixa nenhuma. A que já esperava continua onde estava.
 - **R17.** Quando uma luta começa e outra morte faria perder a que espera, um aviso curto lembra disso.

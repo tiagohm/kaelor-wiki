@@ -22,7 +22,7 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 | **R1.** W, A, S e D, ou as setas   | Andar e virar ([Andar](../acoes/andar.md))             |
 | **R2.** Shift, segurando           | Correr                                                 |
 | **R3.** Barra de espaço, segurando | Ir em silêncio. Com Shift junto, vale correr           |
-| **R4.** E                          | Agir no quadrado à frente                              |
+| **R4.** E                          | Agir no quadrado à frente, ou escolher na lista dele   |
 | **R5.** V, segurando               | Bloquear ([Lutar](../acoes/lutar.md))                  |
 | **R6.** 1 a 6                      | Usar uma habilidade. O Guerreiro tem duas, na 1 e na 2 |
 | **R7.** Q, R, F e G                | Comer ou beber o que está no uso rápido                |
@@ -31,6 +31,7 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 | **R10.** M                         | Abrir ou fechar o mapa                                 |
 | **R11.** P                         | Pausar e voltar                                        |
 | **R12.** Esc                       | Fechar a última tela aberta                            |
+| **R51.** Tab                       | Passar para a linha seguinte da lista do quadrado      |
 
 ## Mouse
 
@@ -44,16 +45,18 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 
 ## A tecla E
 
-- **R17.** Ela faz a primeira destas coisas que houver no quadrado à frente:
-
-1. Golpear quem está ali.
-2. Pegar o que está no chão.
-3. Abrir o corpo de uma criatura.
-4. Coletar o recurso.
-5. Fechar ou reabrir a tela do posto.
-
-- **R18.** Um aviso junto do quadrado diz qual delas vai ser. Ele fica ao lado do quadrado ou, com um painel aberto desse lado, em cima dele. Se falta uma ferramenta, ele diz qual. Sem nada ali, a tecla só mostra um aviso.
+- **R17.** Com alguém no quadrado à frente, ela golpeia, mesmo com coisas embaixo. Sem ninguém, ela faz o que houver ali: pega o que está no chão, abre o corpo de uma criatura, coleta o recurso, ou fecha e reabre a tela do posto.
+- **R18.** Um aviso junto do quadrado diz o que ela vai fazer. Ele fica ao lado do quadrado ou, com um painel aberto desse lado, em cima dele. Se falta uma ferramenta, ele diz qual. Com mais de uma coisa ali, ele diz **Escolher** e quantas são. Sem nada, a tecla só mostra um aviso curto.
 - **R19.** Cada toque faz uma coisa só, e segurar não repete.
+
+## Mais de uma coisa no mesmo quadrado
+
+- **R45.** Dois itens diferentes, um item e um corpo, ou um item e uma planta são coisas diferentes. Com mais de uma, a tecla E abre uma lista, no lugar do aviso. O mundo não para, e andar, bloquear, comer e usar habilidades continuam nas teclas de sempre.
+- **R46.** A lista tem uma linha para cada item, com a quantidade, uma para cada espécie de corpo e uma para a planta. A mochila que ficou de uma [morte](../acoes/morrer.md) vem primeiro. Com dois itens ou mais, há também **Pegar tudo**, antes deles.
+- **R47.** A tecla E confirma a linha marcada, que começa na primeira possível: com vários itens, dois toques pegam tudo. **Tab** ou a roda do mouse passam para a seguinte, e Shift com Tab volta. Um clique escolhe qualquer linha.
+- **R48.** O que não dá para fazer aparece apagado, com o motivo, como "não cabe: falta 0,5" ou "falta uma faca", e a marca o pula.
+- **R49.** Escolhas seguidas esperam a vez, na ordem, e a linha de cada uma diz se é a de agora ou se está à espera. A lista continua aberta enquanto resta mais de uma coisa.
+- **R50.** Ela fecha com Esc, um passo, uma virada, alguém que entra no quadrado, o mapa, a ficha, a pausa ou a morte. Sofrer dano não a fecha.
 
 ## O que fica sempre na tela
 
@@ -110,4 +113,3 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 - **M12 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
 - **M13 · Em aberto.** Vai dar para jogar com controle?
 - **M14 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila e guarda o lugar do que acabou (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?
-- **M15 · Em aberto.** Hoje, com mais de uma coisa no quadrado, a tecla E segue sempre a mesma ordem (R17). Com a mochila cheia, o que está no chão é recusado a cada toque, e não se chega ao corpo nem à planta que está embaixo. Como o jogador escolhe o que quer fazer?
