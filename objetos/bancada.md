@@ -3,7 +3,7 @@ id: OBJ-001
 nome: Bancada
 tipo: Objeto do mapa
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # Bancada
@@ -25,11 +25,11 @@ Onde se trabalham madeira, pedra, couro e fibra.
 - **R2.** Serve para fabricar as receitas que pedem uma bancada. Usá-la é livre.
 - **R3.** Dá para **experimentar**: ponha de 1 a 3 materiais diferentes, e a resposta vem na hora. Basta ter um de cada, mesmo que a fila de pedidos o tenha reservado, e nada se gasta.
 
-| O que acontece ao experimentar   | O que quer dizer                                   |
-| -------------------------------- | -------------------------------------------------- |
-| **R4.** Os materiais se encaixam | A receita é revelada, e fica conhecida para sempre |
-| **R5.** Um deles brilha          | Está certo, mas falta ou sobra outro               |
-| **R6.** Nada acontece            | Não há receita com eles aqui                       |
+| O que acontece ao experimentar   | O que quer dizer                                                                |
+| -------------------------------- | ------------------------------------------------------------------------------- |
+| **R4.** Os materiais se encaixam | A receita é revelada, e fica conhecida para sempre                              |
+| **R5.** Um deles brilha          | Serve a uma receita daqui, que você já conhece ou não, mas falta ou sobra outro |
+| **R6.** Nada acontece            | Não há receita com eles aqui                                                    |
 
 <details>
 <summary>Mostrar o que se faz na bancada</summary>

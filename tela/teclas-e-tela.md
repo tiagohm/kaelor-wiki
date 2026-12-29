@@ -46,7 +46,7 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 ## A tecla E
 
 - **R17.** Com alguém no quadrado à frente, ela golpeia, mesmo com coisas embaixo. Sem ninguém, ela faz o que houver ali: pega o que está no chão, abre o corpo de uma criatura, coleta o recurso, ou fecha e reabre a tela do posto.
-- **R18.** Um aviso junto do quadrado diz o que ela vai fazer. Ele fica ao lado do quadrado ou, com um painel aberto desse lado, em cima dele. Se falta uma ferramenta, ele diz qual. Com mais de uma coisa ali, ele diz **Escolher** e quantas são. Sem nada, a tecla só mostra um aviso curto.
+- **R18.** Um aviso junto do quadrado diz o que ela vai fazer. Ele fica ao lado do quadrado ou, com um painel aberto desse lado, em cima dele. Se falta uma ferramenta, ele diz qual, e, se o que está ali não cabe na mochila, quanto peso falta. Com mais de uma coisa ali, ele diz **Escolher** e quantas são. Sem nada, a tecla só mostra um aviso curto.
 - **R19.** Cada toque faz uma coisa só, e segurar não repete.
 
 ## Mais de uma coisa no mesmo quadrado
@@ -117,4 +117,4 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 - **M16 · Em aberto.** Em uma tela muito larga, o mundo corta em cima e embaixo ou ganha faixas dos lados? Hoje, corta.
 - **M17 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
 - **M18 · Em aberto.** Vai dar para jogar com controle?
-- **M19 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila e guarda o lugar do que acabou (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?
+- **M19 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?

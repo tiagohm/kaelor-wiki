@@ -52,7 +52,7 @@ Cortar, quebrar, colher e abrir corpos. É de onde vem todo material, e **nunca 
 | **R9.** A mochila enche no meio da coleta?                                                          | O que não cabe cai no chão: onde estava o recurso ou, se ali não há espaço, como na amoreira, aos seus pés |
 | **R10.** Há coisas no chão e um recurso no mesmo quadrado?                                          | A tecla E abre uma lista, e você escolhe, como explica a página [Teclas e tela](../tela/teclas-e-tela.md)  |
 | **R11.** O quadrado à frente não aceita nada, como uma pedra ou a água em que só se nada?           | Não dá para largar ali                                                                                     |
-| **R12.** A mochila está cheia, e não há onde a sobra cair, como para quem nada junto de um arbusto? | A coleta não começa                                                                                        |
+| **R12.** A mochila está cheia, e não há onde a sobra cair, como para quem nada junto de um arbusto? | A coleta não começa, e o aviso do quadrado diz quanto peso falta                                           |
 | **R14.** Fecho o jogo, ou só a aba, no meio de um corte?                                            | O trabalho dessa vez se perde. Só fica guardado o de quem parou antes de fechar                            |
 
 ## Roadmap
