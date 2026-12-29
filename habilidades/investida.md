@@ -3,7 +3,7 @@ id: HAB-007
 nome: Investida
 tipo: Habilidade
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # Investida

@@ -3,7 +3,7 @@ id: ACO-001
 nome: Andar
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # Andar

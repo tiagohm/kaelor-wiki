@@ -3,7 +3,7 @@ id: MUN-002
 nome: Ver, ouvir e o mapa
 tipo: Mundo
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # Ver, ouvir e o mapa
