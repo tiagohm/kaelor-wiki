@@ -22,7 +22,7 @@ Quem fica sem vida acorda no ponto de partida, com pouca vida e pouca alimentaç
 - **R10.** Uma tela escura cobre o jogo e diz o que matou o personagem, onde ficou a mochila e onde ele vai acordar. Enquanto ela está aberta, o mundo para. Ela some sozinha em 5 segundos, ou antes, com Esc ou com o botão Acordar.
 - **R1.** O personagem acorda na mesma hora do mundo.
 - **R2.** Se há alguém no ponto de partida, ele acorda no quadrado livre mais perto, e nunca na água em que só se nada.
-- **R3.** Quem o perseguia desiste.
+- **R3.** Quem o perseguia desiste e volta para casa em paz: por até 1 hora do mundo, só ataca você no caminho se for ferido.
 - **R4.** Não há como desfazer a morte nem voltar a um momento anterior.
 
 ## O que se perde e o que fica

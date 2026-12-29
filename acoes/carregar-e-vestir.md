@@ -36,13 +36,13 @@ Só o peso limita o que se leva na mochila. O que está no corpo e no cinto não
 
 ## Situações comuns
 
-| Situação                                                              | O que acontece                                                           |
-| --------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| **R10.** Dá para trocar de arma no meio da luta?                      | Sim, e até andando. Quem corre passa a andar até terminar                |
-| **R11.** E de armadura?                                               | Só com calma: qualquer passo ou dano interrompe, e é preciso recomeçar   |
-| **R12.** O que tiro do corpo, da mão ou do cinto não cabe na mochila? | Fica onde está, e um aviso diz quanto peso falta                         |
-| **R13.** Troco uma peça por outra?                                    | A que sai vai para a mochila. Só conta a diferença de peso entre as duas |
-| **R14.** O cinto já tem 4 ferramentas?                                | É preciso tirar uma antes de pôr outra                                   |
+| Situação                                                              | O que acontece                                                                          |
+| --------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| **R10.** Dá para trocar de arma no meio da luta?                      | Sim, e até andando. Quem corre passa a andar até terminar                               |
+| **R11.** E de armadura?                                               | Só com calma: qualquer passo ou dano interrompe, e é preciso recomeçar. Nadando, não dá |
+| **R12.** O que tiro do corpo, da mão ou do cinto não cabe na mochila? | Fica onde está, e um aviso diz quanto peso falta                                        |
+| **R13.** Troco uma peça por outra?                                    | A que sai vai para a mochila. Só conta a diferença de peso entre as duas                |
+| **R14.** O cinto já tem 4 ferramentas?                                | É preciso tirar uma antes de pôr outra                                                  |
 
 ## Roadmap
 

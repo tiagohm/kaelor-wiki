@@ -56,19 +56,19 @@ Um golpe por toque, só contra o que está à frente. Vence quem golpeia na hora
 - **R18.** Cada grau da perícia de armas pesadas soma 1% ao dano delas. Derrotar criaturas com uma arma pesada treina a perícia.
 - **R19.** Cada qualidade da arma acima de 1 soma 25% ao dano.
 - **R20.** A armadura tira uma parte do dano, que nunca passa de 60%. Contra o dano de magia, ela vale metade.
-- **R21.** O dano nunca é sorteado. Um golpe que acerta tira pelo menos 1 de vida.
+- **R21.** O dano nunca é sorteado nem arredondado para um número inteiro: um golpe pode tirar 19,5 de vida. O que acerta tira pelo menos 1.
 
 ## Situações comuns
 
-| Situação                                                          | O que acontece                                                                                   |
-| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| **R22.** Posso fugir?                                             | Sempre, e ninguém ganha um golpe extra por isso. Mas quem corre dá as costas, e fica em abertura |
-| **R23.** Quando a luta acaba?                                     | 10 segundos depois do último dano, se nada mais persegue você. Até lá, a vida não volta sozinha  |
-| **R24.** Dá para golpear correndo?                                | Não. O golpe se dá parado                                                                        |
-| **R25.** Meu golpe interrompe o ataque da criatura?               | Não. O preparo dela vai até o fim                                                                |
-| **R26.** O que sobra de quem eu derroto?                          | O corpo, que se abre com a [faca](../itens/faca-simples.md)                                      |
-| **R28.** A criatura sai do quadrado antes de o meu golpe acertar? | O golpe se perde, com um aviso, e o próximo espera o tempo normal da arma                        |
-| **R29.** Eu e a criatura caímos no mesmo instante?                | Os dois caem, e você ainda ganha a experiência por ela                                           |
+| Situação                                                          | O que acontece                                                                                                                                           |
+| ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **R22.** Posso fugir?                                             | Sempre, e ninguém ganha um golpe extra por isso. Mas quem corre dá as costas, e fica em abertura                                                         |
+| **R23.** Quando a luta acaba?                                     | 10 segundos depois do último dano, se nenhuma criatura persegue você. A que o perdeu de vista e o procura já não conta. Até lá, a vida não volta sozinha |
+| **R24.** Dá para golpear correndo?                                | Não. O golpe se dá parado                                                                                                                                |
+| **R25.** Meu golpe interrompe o ataque da criatura?               | Não. O preparo dela vai até o fim                                                                                                                        |
+| **R26.** O que sobra de quem eu derroto?                          | O corpo, que se abre com a [faca](../itens/faca-simples.md)                                                                                              |
+| **R28.** A criatura sai do quadrado antes de o meu golpe acertar? | O golpe se perde, com um aviso, e o próximo espera o tempo normal da arma                                                                                |
+| **R29.** Eu e a criatura caímos no mesmo instante?                | Os dois caem, e você ainda ganha a experiência por ela                                                                                                   |
 
 ## Roadmap
 
@@ -79,4 +79,3 @@ Um golpe por toque, só contra o que está à frente. Vence quem golpeia na hora
 - **M5 · Planejado.** Perícias para as armas leves e para a defesa.
 - **M6 · Em aberto.** Hoje, o golpe de uma pessoa não interrompe o ataque que a criatura prepara. Fica assim?
 - **M7 · Em aberto.** O jogo supôs o que o design não dizia: quem desiste de um golpe não perde o tempo da arma (R3), e o bloqueio espera a ação em andamento (R27). Isso fica assim?
-- **M8 · Em aberto.** Hoje, uma criatura que ainda procura você, mas o perdeu de vista, não conta como perseguição (R23): a vida volta, e dá para pôr um ponto de atributo. Fica assim?

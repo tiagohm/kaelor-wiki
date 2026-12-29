@@ -42,12 +42,12 @@ Transformar materiais em ferramentas, armas, roupas, comida e poções. **Nunca 
 
 ## Situações comuns
 
-| Situação                                                                              | O que acontece                                                                                      |
-| ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| **R12.** Sofro dano no meio de várias unidades?                                       | A que estava em andamento e as que faltavam são canceladas. As prontas ficam                        |
-| **R13.** O item pronto não cabe na mochila?                                           | Cai no quadrado à frente ou, se ali não há espaço, como em um posto, aos seus pés                   |
-| **R14.** Posso pedir outra coisa enquanto fabrico?                                    | Sim. Os pedidos esperam em uma fila de até 8, e várias unidades da mesma receita ocupam um lugar só |
-| **R15.** O item pronto não cabe na mochila nem há onde ele cair, como para quem nada? | A fabricação não começa                                                                             |
+| Situação                                           | O que acontece                                                                                      |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| **R12.** Sofro dano no meio de várias unidades?    | A que estava em andamento e as que faltavam são canceladas. As prontas ficam                        |
+| **R13.** O item pronto não cabe na mochila?        | Cai no quadrado à frente ou, se ali não há espaço, como em um posto, aos seus pés                   |
+| **R14.** Posso pedir outra coisa enquanto fabrico? | Sim. Os pedidos esperam em uma fila de até 8, e várias unidades da mesma receita ocupam um lugar só |
+| **R15.** Dá para fabricar nadando?                 | Não, nem o que não pede um posto                                                                    |
 
 ## Roadmap
 

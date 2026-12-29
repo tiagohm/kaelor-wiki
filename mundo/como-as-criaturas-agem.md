@@ -43,16 +43,16 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 
 - **R10.** Toda criatura está sempre em um destes estados. O corpo dela mostra os mais importantes, como as orelhas baixas da [lebre](../criaturas/lebre.md) atenta.
 
-| Estado      | O que ela faz                                                           | Até                                          |
-| ----------- | ----------------------------------------------------------------------- | -------------------------------------------- |
-| Calma       | Come, ronda ou descansa, conforme a hora                                | Ver alguém                                   |
-| Dormindo    | Fica no abrigo ou, se não tem um, à vista                               | A hora dela chegar, ou alguém a ferir        |
-| Atenta      | Para e se vira para você                                                | Agir, ou passar 5 segundos sem ver ninguém   |
-| Fugindo     | Corre para o abrigo ou, se você está no caminho, para o lado mais livre | Chegar, ou passar 5 segundos sem ver ninguém |
-| Escondida   | Fica no abrigo, de olho na entrada                                      | Passar 5 segundos sem ver ninguém            |
-| Perseguindo | Vai até você ou até o último lugar em que o viu                         | Alcançar você, ou desistir                   |
-| Atacando    | Usa os ataques dela                                                     | O ataque terminar                            |
-| Voltando    | Anda de volta para o território                                         | Chegar                                       |
+| Estado      | O que ela faz                                                                 | Até                                          |
+| ----------- | ----------------------------------------------------------------------------- | -------------------------------------------- |
+| Calma       | Come, ronda ou descansa, conforme a hora                                      | Ver alguém                                   |
+| Dormindo    | Fica no abrigo ou, se não tem um, à vista                                     | A hora dela chegar, ou alguém a ferir        |
+| Atenta      | Para e se vira para você                                                      | Agir, ou passar 5 segundos sem ver ninguém   |
+| Fugindo     | Corre para o abrigo ou, se você está no caminho, para o lado mais livre       | Chegar, ou passar 5 segundos sem ver ninguém |
+| Escondida   | Fica no abrigo, de olho na entrada                                            | Passar 5 segundos sem ver ninguém            |
+| Perseguindo | Vai até você ou, sem o ver, direto ao último lugar em que o viu, e espera ali | Alcançar você, ou desistir                   |
+| Atacando    | Usa os ataques dela                                                           | O ataque terminar                            |
+| Voltando    | Anda de volta para o território                                               | Chegar, ou encontrar você                    |
 
 - **R11.** A agressiva que vê você fica 1 segundo parada, virada para o seu lado, antes de ir atrás. É a hora de se afastar.
 - **R12.** Todo ataque forte tem um preparo, que dá tempo de sair do lugar. Os detalhes estão em [Lutar](../acoes/lutar.md).
@@ -61,7 +61,7 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 
 - **R13.** As criaturas andam pelas mesmas regras que você, nas quatro direções, e contornam os obstáculos e quem está parado no caminho. A água em que só se nada as barra, como diz [Solos e água](solos-e-agua.md).
 - **R14.** A agressiva desiste em três casos: você está a mais de uma vez e meia da vista dela (R5); ela passa 5 segundos sem ver você; ou ela já se afastou mais de 20 quadrados do território e ainda não alcança você.
-- **R15.** Quem desiste volta andando para o território, e no caminho só ataca quem a fere. Ao chegar, ataca de novo quem estiver à vista, e dessa vez sem o aviso de 1 segundo.
+- **R15.** Quem desiste volta andando para o território. Se encontra você de novo, no caminho ou ao chegar, ataca, e dessa vez sem o aviso de 1 segundo. No caminho, só não vai atrás de você se para isso tiver de passar dos 20 quadrados (R14). A que derrubou você volta em paz, como diz [Morrer](../acoes/morrer.md).
 - **R16.** A arisca que levou um susto passa 1 hora do mundo sem se distrair ao comer.
 - **R17.** Os ferimentos de uma criatura não saram.
 
@@ -107,7 +107,6 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 
 </details>
 
-- **M20 · Em aberto.** Estes pontos foram supostos pelo jogo, porque o design não os dizia. Eles ficam? A vista conta igual pelos cantos (R5); os 20 quadrados contam da borda do território (R14); quem volta de uma perseguição só ataca quem a fere, até chegar ao território (R15); a arisca assustada come sem se distrair (R16).
-- **M21 · Em aberto.** Hoje, quem volta de uma perseguição e vê você ao chegar ao território ataca sem o aviso de 1 segundo (R15). O design pede o aviso sempre. Ela devia avisar de novo?
+- **M20 · Em aberto.** Estes pontos foram supostos pelo jogo, porque o design não os dizia. Eles ficam? A vista conta igual pelos cantos (R5); os 20 quadrados contam da borda do território (R14); a arisca assustada come sem se distrair (R16).
+- **M21 · Em aberto.** Hoje, quem volta de uma perseguição e encontra você ataca sem o aviso de 1 segundo (R15). O design pede o aviso sempre. Ela devia avisar de novo?
 - **M22 · Em aberto.** Hoje, os ferimentos de uma criatura nunca saram (R17). Eles deviam sarar depois de 1 hora do mundo sem luta?
-- **M23 · Em aberto.** Hoje, a criatura que volta para casa e encontra você parado na única passagem espera ao lado, sem atacar, até você sair. Fica assim?

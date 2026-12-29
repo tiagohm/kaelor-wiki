@@ -56,7 +56,7 @@ Bola de espinhos do tamanho de um cão, que rola em linha reta sobre quem chega 
 - **R11.** Se nada o para, se ele só atinge outra criatura ou se a rolada chega à beira da água em que só se nada, ele fica em abertura por 1,5 segundo.
 - **R12.** Se a rolada acerta você, ele não fica em abertura, e continua a atacar.
 - **R13.** Uma arma pesada, como a [clava de pedra](../itens/clava-de-pedra.md), bloqueia metade do dano de um ataque que vem da frente.
-- **R14.** Para ele desistir, fique a mais de 12 quadrados, ou fora da vista dele por 5 segundos. Ele também para quando se afasta mais de 20 quadrados do território. Depois volta para casa e, no caminho, só ataca quem o fere. Ao chegar, ataca quem estiver à vista, como explica a página [Como as criaturas agem](../mundo/como-as-criaturas-agem.md).
+- **R14.** Para ele desistir, fique a mais de 12 quadrados, ou fora da vista dele por 5 segundos. Ele também para quando se afasta mais de 20 quadrados do território. Depois volta para casa, e ataca quem encontrar no caminho ou ao chegar, como explica a página [Como as criaturas agem](../mundo/como-as-criaturas-agem.md).
 
 <details>
 <summary>Mostrar um segredo da rolada</summary>
