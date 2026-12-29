@@ -51,7 +51,7 @@ O que se perde é a ação que estava no meio e a fila, como diz [Fila de pedido
 ## O que volta
 
 - **R17.** Plantas e animais voltam. A cada prazo, volta metade do que falta, arredondada para cima, até a quantidade que o mapa tinha no começo. O prazo está na página de cada um, conta desde que algo passa a faltar, e é o mesmo com você perto ou longe.
-- **R18.** Se não sobrou nenhum, o primeiro prazo passa sem trazer nada: a volta demora o dobro para começar. Deixe ao menos um, e o resto vem mais cedo.
+- **R18.** Se não sobrou nenhum, o primeiro prazo passa sem trazer nada: a volta demora o dobro para começar. Deixe ao menos um, e o resto vem mais cedo. Os frutos da [amoreira](../plantas/amoreira.md) não seguem estas duas regras: cada arbusto tem o prazo dele, e todos os frutos voltam de uma vez.
 - **R19.** Nada nasce, chega nem some à sua vista, nem um pouco além da borda da tela. O que já devia ter voltado espera você se afastar.
 - **R20.** Quem chega é outro animal, para morar onde morava o que morreu. Se dali você pode vê-lo, ele vem andando, de fora da vista.
 - **R21.** Em um mundo criado antes de as coisas voltarem, vale o que ele tinha quando abriu com esta regra pela primeira vez. Cada toco conta como um carvalho.

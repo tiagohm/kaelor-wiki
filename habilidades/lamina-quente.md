@@ -3,7 +3,7 @@ id: HAB-008
 nome: Lâmina quente
 tipo: Habilidade
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # Lâmina quente
@@ -35,7 +35,7 @@ No começo de uma luta longa, ou contra quem tem boa armadura. A recarga conta d
 ## Limites
 
 - **R4.** Sem 15 de mana, ela não começa.
-- **R5.** Quem está nadando não a usa. Quem corre a usa entre um passo e outro.
+- **R5.** Quem está nadando não a usa. Quem corre a usa entre um passo e outro e, se a pediu antes da [Investida](investida.md), antes dela.
 - **R6.** Espera a ação em andamento terminar, e passa à frente dos pedidos que estão na fila.
 - **R7.** Morrer a termina, e a recarga continua a contar.
 

@@ -25,7 +25,7 @@ Transformar materiais em ferramentas, armas, roupas, comida e poções. **Nunca 
 - **R1.** É preciso conhecer a receita, ter os materiais e estar de frente para o posto que ela pede.
 - **R2.** A receita pede um tipo de material, e não uma coisa exata: onde se lê fruta, qualquer fruta serve.
 - **R3.** Os materiais só saem da mochila quando a unidade fica pronta. Quem é interrompido não gasta nada.
-- **R16.** Cada receita tem um campo que diz quantas unidades fazer. Ele começa em 1, vai até quantas os seus materiais livres dão, e volta a 1 depois do pedido. Enquanto você escreve nele, os números não usam habilidades.
+- **R16.** Cada receita tem um campo que diz quantas unidades fazer. Ele começa em 1, vai até quantas os seus materiais livres dão, e volta a 1 depois do pedido. Enquanto você escreve nele, os números não usam habilidades. Uma tecla do jogo, como W ou E, ou um clique no mundo tira você do campo, e os números voltam a usá-las.
 - **R4.** Várias unidades são feitas uma depois da outra. Para parar, ande, vire-se ou tire o pedido da fila. O que já ficou pronto é seu.
 
 ## Como se aprende uma receita

@@ -3,7 +3,7 @@ id: CRI-008
 nome: Carrapicho
 tipo: Criatura
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # Carrapicho
@@ -52,7 +52,7 @@ Bola de espinhos do tamanho de um cão, que rola em linha reta sobre quem chega 
 2. Quando ele se fechar, dê um passo para o lado.
 3. Golpeie enquanto ele está preso.
 
-- **R10.** Ao bater em uma árvore, uma pedra ou na montanha, ele fica **preso por 3 segundos**. Nesse tempo está em abertura: nenhum golpe seu erra, e todos causam metade a mais de dano.
+- **R10.** Ao bater em algo que barra o caminho, como uma árvore, um arbusto, uma pedra, um posto ou a montanha, ele fica **preso por 3 segundos**. Nesse tempo está em abertura: nenhum golpe seu erra, e todos causam metade a mais de dano.
 - **R11.** Se nada o para, se ele só atinge outra criatura ou se a rolada chega à beira da água em que só se nada, ele fica em abertura por 1,5 segundo.
 - **R12.** Se a rolada acerta você, ele não fica em abertura, e continua a atacar.
 - **R13.** Uma arma pesada, como a [clava de pedra](../itens/clava-de-pedra.md), bloqueia metade do dano de um ataque que vem da frente.

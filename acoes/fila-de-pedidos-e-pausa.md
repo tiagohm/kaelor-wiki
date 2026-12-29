@@ -50,14 +50,14 @@ O personagem faz uma coisa por vez. O que você pede enquanto isso espera em uma
 
 ## Situações comuns
 
-| Situação                                                            | O que acontece                                                                                                                                                             |
-| ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **R16.** A fila está cheia?                                         | O pedido novo é recusado, com um aviso                                                                                                                                     |
-| **R17.** Quero parar de fabricar várias unidades?                   | Um clique no pedido tira as que faltam. A que está em andamento termina                                                                                                    |
-| **R18.** Peço uma poção e saio andando no meio de uma fabricação?   | A fabricação para, e as que esperavam saem da fila. A poção é bebida andando                                                                                               |
-| **R19.** Fecho o jogo, ou só a aba, no meio de uma ação?            | A ação é cancelada, sem custo, e a fila se perde                                                                                                                           |
-| **R21.** Peço, andando, algo que se faz parado?                     | Começa quando você para. Se você continua a andar, o pedido sai da fila, com um aviso                                                                                      |
-| **R22.** Toco em uma direção no meio de um passo, e logo peço algo? | O personagem se vira ao fim do passo, e só então faz o que você pediu, para o novo lado. A Investida também. E o que você pede enquanto ela espera o passo vem depois dela |
+| Situação                                                            | O que acontece                                                                                                                                                                         |
+| ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **R16.** A fila está cheia?                                         | O pedido novo é recusado, com um aviso                                                                                                                                                 |
+| **R17.** Quero parar de fabricar várias unidades?                   | Um clique no pedido tira as que faltam. A que está em andamento termina                                                                                                                |
+| **R18.** Peço uma poção e saio andando no meio de uma fabricação?   | A fabricação para, e as que esperavam saem da fila. A poção é bebida andando                                                                                                           |
+| **R19.** Fecho o jogo, ou só a aba, no meio de uma ação?            | A ação é cancelada, sem custo, e a fila se perde                                                                                                                                       |
+| **R21.** Peço, andando, algo que se faz parado?                     | Começa quando você para. Se você continua a andar, o pedido sai da fila, com um aviso. A tecla que acabou de virar o personagem, enquanto você a segura, já conta como andar           |
+| **R22.** Toco em uma direção no meio de um passo, e logo peço algo? | O personagem se vira ao fim do passo, e só então faz o que você pediu, para o novo lado. A Investida também. E o que você pede enquanto ela espera o passo, ou avança, vem depois dela |
 
 ## Roadmap
 
