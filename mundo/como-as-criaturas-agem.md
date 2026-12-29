@@ -47,7 +47,7 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 | ----------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | Calma       | Come, ronda ou descansa, conforme a hora                                      | Ver alguém                                                                                  |
 | Dormindo    | Fica no abrigo ou, se não tem um, à vista                                     | A hora dela chegar, ou alguém a ferir                                                       |
-| Atenta      | Para e se vira para você                                                      | Agir, passar 5 segundos sem ver ninguém ou, se é arisca, chegar ao abrigo na hora de dormir |
+| Atenta      | Para e se vira para você                                                      | Agir, ou passar 5 segundos sem ver ninguém. A arisca que vai dormir, só ao chegar ao abrigo |
 | Fugindo     | Corre para o abrigo ou, se você está no caminho, para o lado mais livre       | Chegar, ou passar 5 segundos sem ver ninguém                                                |
 | Escondida   | Fica no abrigo, de olho na entrada                                            | Passar 5 segundos sem ver ninguém                                                           |
 | Perseguindo | Vai até você ou, sem o ver, direto ao último lugar em que o viu, e espera ali | Alcançar você, ou desistir                                                                  |
