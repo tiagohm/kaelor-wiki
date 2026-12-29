@@ -35,7 +35,7 @@ No começo de uma luta longa, ou contra quem tem boa armadura. A recarga conta d
 ## Limites
 
 - **R4.** Sem 15 de mana, ela não começa.
-- **R5.** Quem está nadando não a usa. Quem corre a usa entre um passo e outro e, se a pediu antes da [Investida](investida.md), antes dela.
+- **R5.** Quem está nadando não a usa. Quem anda a usa na hora, mesmo com a [Investida](investida.md) já pedida e à espera do passo, e o golpe dela leva o Fogo. Quem corre a usa entre um passo e outro, na ordem em que pediu as duas.
 - **R6.** Espera a ação em andamento terminar, e passa à frente dos pedidos que estão na fila.
 - **R7.** Morrer a termina, e a recarga continua a contar.
 
