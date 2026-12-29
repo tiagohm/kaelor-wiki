@@ -43,16 +43,16 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 
 - **R10.** Toda criatura está sempre em um destes estados. O corpo dela mostra os mais importantes, como as orelhas baixas da [lebre](../criaturas/lebre.md) atenta.
 
-| Estado      | O que ela faz                                                                 | Até                                          |
-| ----------- | ----------------------------------------------------------------------------- | -------------------------------------------- |
-| Calma       | Come, ronda ou descansa, conforme a hora                                      | Ver alguém                                   |
-| Dormindo    | Fica no abrigo ou, se não tem um, à vista                                     | A hora dela chegar, ou alguém a ferir        |
-| Atenta      | Para e se vira para você                                                      | Agir, ou passar 5 segundos sem ver ninguém   |
-| Fugindo     | Corre para o abrigo ou, se você está no caminho, para o lado mais livre       | Chegar, ou passar 5 segundos sem ver ninguém |
-| Escondida   | Fica no abrigo, de olho na entrada                                            | Passar 5 segundos sem ver ninguém            |
-| Perseguindo | Vai até você ou, sem o ver, direto ao último lugar em que o viu, e espera ali | Alcançar você, ou desistir                   |
-| Atacando    | Usa os ataques dela                                                           | O ataque terminar                            |
-| Voltando    | Anda de volta para o território                                               | Chegar, ou encontrar você                    |
+| Estado      | O que ela faz                                                                 | Até                                                                                         |
+| ----------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Calma       | Come, ronda ou descansa, conforme a hora                                      | Ver alguém                                                                                  |
+| Dormindo    | Fica no abrigo ou, se não tem um, à vista                                     | A hora dela chegar, ou alguém a ferir                                                       |
+| Atenta      | Para e se vira para você                                                      | Agir, passar 5 segundos sem ver ninguém ou, se é arisca, chegar ao abrigo na hora de dormir |
+| Fugindo     | Corre para o abrigo ou, se você está no caminho, para o lado mais livre       | Chegar, ou passar 5 segundos sem ver ninguém                                                |
+| Escondida   | Fica no abrigo, de olho na entrada                                            | Passar 5 segundos sem ver ninguém                                                           |
+| Perseguindo | Vai até você ou, sem o ver, direto ao último lugar em que o viu, e espera ali | Alcançar você, ou desistir                                                                  |
+| Atacando    | Usa os ataques dela                                                           | O ataque terminar                                                                           |
+| Voltando    | Anda de volta para o território                                               | Chegar, ou encontrar você                                                                   |
 
 - **R11.** A agressiva que vê você fica 1 segundo parada, virada para o seu lado, antes de ir atrás. É a hora de se afastar.
 - **R12.** Todo ataque forte tem um preparo, que dá tempo de sair do lugar. Os detalhes estão em [Lutar](../acoes/lutar.md).

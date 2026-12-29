@@ -39,7 +39,7 @@ O personagem faz uma coisa por vez. O que você pede enquanto isso espera em uma
 - **R9.** A fila só aceita o que a mochila consegue cumprir, sem contar o que os pedidos anteriores vão gastar. A mochila mostra quanto de cada coisa está reservado.
 - **R10.** O que um pedido vai produzir só serve a outro depois de pronto.
 - **R11.** Cada pedido é conferido de novo na vez dele. Se já não dá para cumprir, ele sai com um aviso, e os seguintes continuam.
-- **R20.** Bloquear e usar uma habilidade não ocupam lugar na fila. Vêm antes de tudo o que espera, assim que a ação em andamento termina. Pedidos juntos, a habilidade sai primeiro, e o bloqueio começa logo em seguida. A [Investida](../habilidades/investida.md) nem espera: ela interrompe o que um passo interromperia, e tira da fila os mesmos pedidos.
+- **R20.** Bloquear e usar uma habilidade não ocupam lugar na fila. Vêm antes de tudo o que espera, assim que a ação em andamento termina. Pedidos juntos, a habilidade sai primeiro, e o bloqueio começa logo em seguida. A [Investida](../habilidades/investida.md) nem espera: ela interrompe o que um passo interromperia, e tira da fila os mesmos pedidos. O que se pediu antes para largar é largado na hora, antes do avanço.
 
 ## A pausa
 

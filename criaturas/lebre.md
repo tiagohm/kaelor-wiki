@@ -29,9 +29,9 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 
 ## O que ela faz
 
-- **R2.** Come ao amanhecer e ao entardecer, dando um passo de vez em quando. De dia, fica parada na relva. À noite, dorme na toca.
+- **R2.** Come ao amanhecer e ao entardecer, dando um passo de vez em quando. De dia, fica parada na relva. À noite, dorme na toca, e vai andando até ela mesmo com você à vista. Se o caminho passa a 2 passos de você ou menos, ou se você está em cima da toca, ela fica onde está, de olho em você.
 - **R3.** Enquanto come, percebe só até a metade da distância. É a melhor hora para chegar perto.
-- **R4.** Quando vê alguém, abaixa as orelhas, vira-se para a pessoa e **não se mexe**.
+- **R4.** Quando vê alguém, abaixa as orelhas, vira-se para a pessoa e **não se mexe**. Só à noite ela ainda vai para a toca (R2).
 - **R5.** Foge assim que alguém anda ou corre a 2 passos dela ou menos. Também foge quando é ferida.
 - **R6.** Quem anda em silêncio, ou para, pode chegar até o quadrado vizinho. Ali, ela espera **1 segundo** antes de fugir.
 - **R7.** Corre para a toca e some dentro dela, onde ninguém a alcança. Se você está no caminho, ela foge para o lado mais livre. Só sai depois de 5 segundos sem ver ninguém por perto. A que acorda ao amanhecer sai na hora se não vê ninguém. Se vê, também espera.
