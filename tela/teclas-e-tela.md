@@ -3,7 +3,7 @@ id: TEL-001
 nome: Teclas e tela
 tipo: Tela
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # Teclas e tela
@@ -17,21 +17,21 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 
 ## Teclas
 
-| Tecla                              | O que faz                                              |
-| ---------------------------------- | ------------------------------------------------------ |
-| **R1.** W, A, S e D, ou as setas   | Andar e virar ([Andar](../acoes/andar.md))             |
-| **R2.** Shift, segurando           | Correr                                                 |
-| **R3.** Barra de espaço, segurando | Ir em silêncio. Com Shift junto, vale correr           |
-| **R4.** E                          | Agir no quadrado à frente, ou escolher na lista dele   |
-| **R5.** V, segurando               | Bloquear ([Lutar](../acoes/lutar.md))                  |
-| **R6.** 1 a 6                      | Usar uma habilidade. O Guerreiro tem duas, na 1 e na 2 |
-| **R7.** Q, R, F e G                | Comer ou beber o que está no uso rápido                |
-| **R8.** I                          | Abrir ou fechar a mochila                              |
-| **R9.** C                          | Abrir ou fechar a ficha do personagem                  |
-| **R10.** M                         | Abrir ou fechar o mapa                                 |
-| **R11.** P                         | Pausar e voltar                                        |
-| **R12.** Esc                       | Fechar a última tela aberta                            |
-| **R51.** Tab                       | Passar para a linha seguinte da lista do quadrado      |
+| Tecla                              | O que faz                                                                                   |
+| ---------------------------------- | ------------------------------------------------------------------------------------------- |
+| **R1.** W, A, S e D, ou as setas   | Andar e virar ([Andar](../acoes/andar.md))                                                  |
+| **R2.** Shift, segurando           | Correr                                                                                      |
+| **R3.** Barra de espaço, segurando | Ir em silêncio. Com Shift junto, vale correr                                                |
+| **R4.** E                          | Agir no quadrado à frente, ou escolher na lista dele                                        |
+| **R5.** V, segurando               | Bloquear ([Lutar](../acoes/lutar.md))                                                       |
+| **R6.** 1 a 6                      | Usar uma habilidade. O Guerreiro tem duas, na 1 e na 2                                      |
+| **R7.** Q, R, F e G                | Comer ou beber o que está no uso rápido                                                     |
+| **R8.** I                          | Abrir ou fechar a mochila                                                                   |
+| **R9.** C                          | Abrir ou fechar a ficha do personagem                                                       |
+| **R10.** M                         | Abrir ou fechar o mapa                                                                      |
+| **R11.** P                         | Pausar e voltar. Com o mapa, a ficha ou a tela da morte aberta, que já pausam, não faz nada |
+| **R12.** Esc                       | Fechar a última tela aberta                                                                 |
+| **R51.** Tab                       | Passar para a linha seguinte da lista do quadrado                                           |
 
 ## Mouse
 

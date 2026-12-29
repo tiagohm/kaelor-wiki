@@ -3,7 +3,7 @@ id: MUN-004
 nome: O mundo guardado
 tipo: Mundo
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # O mundo guardado
@@ -25,6 +25,7 @@ O jogo salva sozinho, e o que aconteceu não se desfaz. Ao voltar, você encontr
 - **R23.** Fabricar e subir de nível também são salvos na hora.
 - **R2.** Só fica guardado o momento mais recente. Não dá para voltar a um anterior, nem depois de um engano ou de [morrer](../acoes/morrer.md).
 - **R3.** Por enquanto, há um mundo só, com um personagem.
+- **R25.** Um mundo só abre em um jogo de cada vez. Um segundo jogo no mesmo mundo é recusado, e o primeiro continua.
 - **R4.** Um mundo que já existe continua como é, mesmo quando uma versão nova do jogo cria mundos diferentes.
 
 ## O que você encontra ao voltar

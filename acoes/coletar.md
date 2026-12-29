@@ -3,7 +3,7 @@ id: ACO-002
 nome: Coletar
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # Coletar
@@ -43,7 +43,7 @@ Cortar, quebrar, colher e abrir corpos. É de onde vem todo material, e **nunca 
 ## Pegar e largar
 
 - **R7.** Pegar o que está no chão também é com E, e leva 0,5 segundo. Com vários itens no quadrado, escolhe-se entre levar tudo o que couber ou um item só. Sofrer dano não interrompe.
-- **R8.** Largar é na hora, pela mochila: uma unidade ou todas. A coisa cai no quadrado à frente.
+- **R8.** Largar é na hora, pela mochila: uma unidade ou todas. A coisa cai no quadrado à frente. Quem está andando larga ao fim do passo, sem precisar parar.
 
 ## Situações comuns
 

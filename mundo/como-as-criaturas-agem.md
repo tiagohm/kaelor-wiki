@@ -3,7 +3,7 @@ id: MUN-005
 nome: Como as criaturas agem
 tipo: Mundo
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-29
 ---
 
 # Como as criaturas agem
@@ -61,7 +61,7 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 
 - **R13.** As criaturas andam pelas mesmas regras que você, nas quatro direções, e contornam os obstáculos e quem está parado no caminho. A água em que só se nada as barra, como diz [Solos e água](solos-e-agua.md).
 - **R14.** A agressiva desiste em três casos: você está a mais de uma vez e meia da vista dela (R5); ela passa 5 segundos sem ver você; ou ela já se afastou mais de 20 quadrados do território e ainda não alcança você.
-- **R15.** Quem desiste volta andando para o território. Se encontra você de novo, no caminho ou ao chegar, ataca, e dessa vez sem o aviso de 1 segundo. No caminho, só não vai atrás de você se para isso tiver de passar dos 20 quadrados (R14). A que derrubou você volta em paz, como diz [Morrer](../acoes/morrer.md).
+- **R15.** Quem desiste volta andando para o território. Se encontra você de novo, no caminho ou ao chegar, ataca, e dessa vez sem o aviso de 1 segundo. Só não vai atrás de você em dois casos: para isso ela teria de passar dos 20 quadrados (R14), ou o caminho a deixaria sem ver você, como quando a margem mais perto de quem nada fica atrás de uma montanha. Ao seu lado, ela ataca sempre. Isso vale também no território, por 1 hora do mundo depois de desistir. A que derrubou você volta em paz, como diz [Morrer](../acoes/morrer.md).
 - **R16.** A arisca que levou um susto passa 1 hora do mundo sem se distrair ao comer.
 - **R17.** Os ferimentos de uma criatura não saram.
 
