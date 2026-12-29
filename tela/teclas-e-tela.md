@@ -107,9 +107,14 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 - **M6 · Planejado.** O frio, o calor, os efeitos de luta e os benefícios de uma refeição também aparecem junto das barras.
 - **M7 · Planejado.** A pouca vida e um nível novo têm som próprio.
 - **M8 · Planejado.** Jogando com amigos, os companheiros aparecem no alto, à esquerda, que por isso fica vazio.
-- **M9 · Em aberto.** O silêncio ia ficar no Ctrl, mas o navegador usa essa tecla. A barra de espaço fica de vez?
-- **M10 · Em aberto.** A ficha do personagem e o posto usam o mesmo lado, e abrir um fecha o outro (R36). Isso fica assim?
-- **M11 · Em aberto.** Em uma tela muito larga, o mundo corta em cima e embaixo ou ganha faixas dos lados? Hoje, corta.
-- **M12 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
-- **M13 · Em aberto.** Vai dar para jogar com controle?
-- **M14 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila e guarda o lugar do que acabou (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?
+- **M9 · Planejado.** Painéis menores, de couro, madeira e bronze. O que se escolhe aparece em uma ficha dentro do painel, e a caixa ao lado (R40) sai.
+- **M10 · Planejado.** A barra do centro só mostra os lugares das habilidades já aprendidas (R21). O atalho do personagem (R22) vira o retrato dele, junto das barras.
+- **M11 · Planejado.** Na mochila, dois cliques fazem a ação principal do item, e arrastar o leva ao corpo, ao cinto, ao chão ou ao uso rápido, que sai do painel (R41). Ícones filtram por tipo.
+- **M12 · Planejado.** No posto, uma grade de ícones com uma ficha só. A tecla B abre a tela do que se faz sem posto (R42).
+- **M13 · Planejado.** Símbolos no lugar das palavras, nas etiquetas (R24), no que o personagem obtém (R27), na pausa (R35) e na lista do quadrado (R46).
+- **M14 · Em aberto.** O silêncio ia ficar no Ctrl, mas o navegador usa essa tecla. A barra de espaço fica de vez?
+- **M15 · Em aberto.** A ficha do personagem e o posto usam o mesmo lado, e abrir um fecha o outro (R36). Isso fica assim?
+- **M16 · Em aberto.** Em uma tela muito larga, o mundo corta em cima e embaixo ou ganha faixas dos lados? Hoje, corta.
+- **M17 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
+- **M18 · Em aberto.** Vai dar para jogar com controle?
+- **M19 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila e guarda o lugar do que acabou (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?
