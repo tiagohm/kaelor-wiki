@@ -35,7 +35,7 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 - **R5.** Foge assim que alguém anda ou corre a 2 passos dela ou menos. Também foge quando é ferida.
 - **R6.** Quem anda em silêncio, ou para, pode chegar até o quadrado vizinho. Ali, ela espera **1 segundo** antes de fugir.
 - **R7.** Corre para a toca e some dentro dela, onde ninguém a alcança. Se você está no caminho, ela foge para o lado mais livre. Só sai depois de 5 segundos sem ver ninguém por perto. A que acorda ao amanhecer sai na hora se não vê ninguém. Se vê, também espera.
-- **R8.** Depois de um susto, passa 1 hora do mundo comendo sem se distrair: percebe à distância inteira.
+- **R8.** Depois de um susto, passa 1 hora do mundo comendo sem se distrair: percebe à distância inteira. Susto é fugir. Quem ela só viu, de fora ou de dentro da toca, não a assusta.
 
 ## Como caçá-la
 

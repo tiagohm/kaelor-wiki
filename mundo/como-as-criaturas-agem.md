@@ -59,10 +59,10 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 
 ## Perseguir e desistir
 
-- **R13.** As criaturas andam pelas mesmas regras que você, nas quatro direções, e contornam os obstáculos e quem está parado no caminho. A água em que só se nada as barra, como diz [Solos e água](solos-e-agua.md).
+- **R13.** As criaturas andam pelas mesmas regras que você, nas quatro direções, e contornam os obstáculos e quem está parado no caminho. De duas que voltam para casa e se encontram de frente, uma sai do caminho e espera a outra passar. A água em que só se nada as barra, como diz [Solos e água](solos-e-agua.md).
 - **R14.** A agressiva desiste em três casos: você está a mais de uma vez e meia da vista dela (R5); ela passa 5 segundos sem ver você; ou ela já se afastou mais de 20 quadrados do território e ainda não alcança você.
 - **R15.** Quem desiste volta andando para o território. Se encontra você de novo, no caminho ou ao chegar, ataca, e dessa vez sem o aviso de 1 segundo. Só não vai atrás de você quando o caminho a faria desistir de novo, por um dos três motivos da R14: passar dos 20 quadrados, ficar longe demais de você, como quando a única passagem de um rio é distante, ou deixar de ver você, como quando a margem mais perto de quem nada fica atrás de uma montanha. Ao seu lado, ela ataca sempre. Isso vale também no território, por 1 hora do mundo depois de desistir. A que derrubou você volta em paz, como diz [Morrer](../acoes/morrer.md).
-- **R16.** A arisca que levou um susto passa 1 hora do mundo sem se distrair ao comer.
+- **R16.** A arisca que fugiu passa 1 hora do mundo sem se distrair ao comer.
 - **R17.** Os ferimentos de uma criatura não saram.
 
 ## Território e abrigo

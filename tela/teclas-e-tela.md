@@ -41,7 +41,7 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 | **R14.** Direito, segurando            | Bloquear, como a tecla V                                                     |
 | **R15.** Nenhum, com o ponteiro parado | Sobre um atalho, uma habilidade, um pedido da fila ou o relógio, diz o que é |
 
-- **R16.** Um clique em uma parte da tela, como um painel ou uma barra, não mexe no mundo. Só a barra da ação, que fica junto do personagem, deixa o clique passar. O clique que traz a janela de volta não faz mais nada, nem no mundo nem na tela.
+- **R16.** Um clique em uma parte da tela, como um painel ou uma barra, não mexe no mundo. Só deixa o clique passar o que aparece por cima do mundo: a barra da ação, o que o personagem obteve, os números dos golpes, a seta do destino, os sinais de som, a palavra **Salvando** e os avisos curtos, quando há um painel aberto embaixo deles. O clique que traz a janela de volta não faz mais nada, nem no mundo nem na tela.
 
 ## A tecla E
 
@@ -93,7 +93,7 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 - **R37.** A tela do posto **abre sozinha**, com a mochila ao lado, quando você para de frente para ele. Fecha sozinha quando você anda ou se vira. Se você a fecha, ela só volta com a tecla E, ou quando você sai e para ali de novo.
 - **R38.** O botão **Fixar** impede a mochila ou o posto de fechar sozinho. Longe do posto, a tela dele só mostra o que se faz sem posto.
 - **R39.** Das telas, só o mapa, a ficha e a da morte pausam o jogo. Com a mochila e o posto abertos, o mundo continua.
-- **R40.** Um clique em algo que está na mochila, no corpo, no cinto ou no uso rápido abre uma caixa ao lado. Ela diz o que é, a qualidade, o peso e o que faz, com os números do seu personagem. Uma arma ou uma roupa da mochila é comparada com a que está em uso. Os botões da caixa são o que dá para fazer com o item. Outro clique no mesmo lugar a fecha.
+- **R40.** Um clique em algo que está na mochila, no corpo, no cinto ou no uso rápido abre uma caixa ao lado. Ela diz o que é, a qualidade, o peso e o que faz, com os números do seu personagem. O que se come cru e também entra em receitas, como a carne e a fruta, aparece como material e consumível. Uma arma ou uma roupa da mochila é comparada com a que está em uso. Os botões da caixa são o que dá para fazer com o item. Outro clique no mesmo lugar a fecha.
 - **R41.** O **uso rápido** se escolhe na caixa de uma comida ou poção que está na mochila, com um botão para cada um dos quatro lugares. Quando ela acaba, o lugar continua com ela e mostra zero.
 - **R42.** O botão **Fabricar**, na mochila, abre em qualquer lugar a tela do que se faz sem posto. Ela não fecha sozinha, nem com a tecla E, que continua a agir no mundo. Mas, se você para diante de um posto com ela aberta, ela passa a mostrá-lo, e fecha quando você sai dali.
 
