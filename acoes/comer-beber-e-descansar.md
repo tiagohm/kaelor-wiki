@@ -3,7 +3,7 @@ id: ACO-005
 nome: Comer, beber e descansar
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-30
 ---
 
 # Comer, beber e descansar
@@ -41,7 +41,7 @@ A comida deixa a vida voltar, e o descanso a faz voltar depressa. Ninguém morre
 
 Junto do fogo, os tempos do repouso caem pela metade, como mostra a página da [fogueira](../objetos/fogueira-com-caldeirao.md).
 
-- **R12.** O repouso começa sozinho, depois de 2 segundos parado e sem fazer nada. Andar, agir ou sofrer dano o termina. Virar-se, não.
+- **R12.** O repouso começa sozinho, depois de 2 segundos parado e sem fazer nada. Andar, agir ou sofrer dano o termina. Virar-se, não. Vale também para quem boia parado na água. Quem nada está andando.
 - **R13.** Cada ponto acima de 5 faz voltar 2% mais depressa: de Vigor, a vida, e de Inteligência, a mana.
 
 ## Roadmap

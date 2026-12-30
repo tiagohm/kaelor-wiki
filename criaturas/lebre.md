@@ -43,7 +43,7 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 2. Ande em silêncio, segurando a barra de espaço, até o quadrado ao lado dela.
 3. Golpeie na hora.
 
-- **R9.** A [clava de pedra](../itens/clava-de-pedra.md) derruba com um golpe que acerte. A faca precisa de dois, e a lebre foge depois do primeiro.
+- **R9.** A [clava de pedra](../itens/clava-de-pedra.md) derruba com um golpe que acerte. A faca precisa de dois, e a lebre foge depois do primeiro. A [Investida](../habilidades/investida.md) derruba de uma vez, até com a faca.
 - **R10.** Ela não ataca, nem quando não tem para onde fugir.
 
 ## O que dá

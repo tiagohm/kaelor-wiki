@@ -3,7 +3,7 @@ id: ITE-038
 nome: Clava de pedra
 tipo: Item
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-30
 ---
 
 # Clava de pedra
@@ -24,7 +24,7 @@ Lenta e forte. É a primeira arma que se fabrica, e a única que bloqueia.
 
 ## Para que serve
 
-- **R1.** Cada ponto de Força acima de 5 soma 2% ao dano. Cada grau da perícia de armas pesadas soma 1%, e usar a clava treina essa perícia.
+- **R1.** Cada ponto de Força acima de 5 soma 2% ao dano. Cada grau da perícia de armas pesadas soma 1%, e derrotar criaturas perigosas com a clava treina essa perícia.
 - **R2.** Bloqueia um ataque que vem da frente, e corta o dano pela metade. Segura-se a tecla V ou o botão direito do mouse, por até 1 segundo. Depois, é preciso esperar 4 segundos.
 
 ## Como conseguir

@@ -3,7 +3,7 @@ id: PER-001
 nome: Atributos, nível e perícias
 tipo: Personagem
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-30
 ---
 
 # Atributos, nível e perícias
@@ -47,7 +47,7 @@ O que faz um personagem crescer. O nível vem da luta e da descoberta, e as per�
 - **R10.** Subir de nível gasta essa experiência, e o que sobra conta para o próximo. No 30, ela deixa de contar.
 - **R11.** Cada nível dá 1 ponto de atributo e um vigésimo da vida e da mana iniciais da classe. A vida e a mana do momento sobem o mesmo tanto, mas não se enchem.
 - **R12.** Alguns níveis trazem uma habilidade da classe.
-- **R13.** O ponto se põe na ficha do personagem, que mostra em números o que vai mudar e pede confirmação. Ele pode ficar guardado, e vale também em pausa. Em luta, não.
+- **R13.** O ponto se põe na ficha do personagem, que mostra em números o que vai mudar e pede confirmação. A distância de que se ouve aparece em quadrados, e só muda quando o ponto dá um quadrado a mais. Ele pode ficar guardado, e vale também em pausa. Em luta, não.
 - **R14.** Um ponto em Vigor ou Inteligência aumenta só o máximo. A vida e a mana do momento não mudam.
 
 ## De onde vem a experiência

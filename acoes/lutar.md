@@ -3,7 +3,7 @@ id: ACO-004
 nome: Lutar
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-29
+conferido: 2026-12-30
 ---
 
 # Lutar
@@ -29,7 +29,7 @@ Um golpe por toque, só contra o que está à frente. Vence quem golpeia na hora
 
 - **R5.** O golpe comum às vezes erra. Em geral, acerta 9 em cada 10, e nunca menos da metade.
 - **R6.** Cada ponto de Sentidos acima de 5 soma 1 acerto em cada 100. Cada ponto de Destreza acima de 5 faz o inimigo errar 1 a mais em cada 100.
-- **R7.** Ninguém erra três golpes seguidos no mesmo alvo. Cair e voltar à luta não recomeça a conta.
+- **R7.** Ninguém erra três golpes seguidos no mesmo alvo. Cair e voltar à luta não recomeça a conta. Golpear outro alvo, sim.
 - **R8.** O **ataque forte** não erra por sorte. Ele demora 1 segundo, marca no chão os quadrados que vai atingir, e só erra se o alvo sair dali. Se o que barrava a linha sai, como uma árvore cortada, a marca cresce na hora. É assim a rolada do [carrapicho](../criaturas/carrapicho.md).
 
 ## Abertura
@@ -53,7 +53,7 @@ Um golpe por toque, só contra o que está à frente. Vence quem golpeia na hora
 ## O que muda o dano
 
 - **R17.** Cada ponto acima de 5 soma 2% ao dano: de Força, com arma pesada ou mãos vazias, e de Destreza, com arma leve.
-- **R18.** Cada grau da perícia de armas pesadas soma 1% ao dano delas. Derrotar criaturas com uma arma pesada treina a perícia.
+- **R18.** Cada grau da perícia de armas pesadas soma 1% ao dano delas. Derrotar criaturas perigosas com uma arma pesada treina a perícia.
 - **R19.** Cada qualidade da arma acima de 1 soma 25% ao dano.
 - **R20.** A armadura tira uma parte do dano, que nunca passa de 60%. Contra o dano de magia, ela vale metade.
 - **R21.** O dano nunca é sorteado nem arredondado para um número inteiro: um golpe pode tirar 19,5 de vida. O que acerta tira pelo menos 1.

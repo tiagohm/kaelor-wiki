@@ -3,7 +3,7 @@ id: MUN-002
 nome: Ver, ouvir e o mapa
 tipo: Mundo
 texto: em vigor
-conferido: 2026-12-29
+conferido: 2026-12-30
 ---
 
 # Ver, ouvir e o mapa
@@ -35,7 +35,7 @@ Você vê a tela inteira, menos o que uma montanha esconde. O que está fora del
 | ---------- | ----------------- | ----- | ------ | ------ |
 | Baixo      | 4 quadrados       | 5     | 6      | 7      |
 | Médio      | 8 quadrados       | 9     | 10     | 12     |
-| Alto       | 14 quadrados      | 15    | 18     | 21     |
+| Alto       | 17 quadrados      | 18    | 21     | 25     |
 | Muito alto | 21 quadrados      | 22    | 26     | 30     |
 
 - **R10.** O som aparece como um **sinal na borda da tela**, do lado de onde vem, com um símbolo que diz o que é. Uma onda é longe, duas, a meio caminho, e três, perto. Ele não mostra o lugar exato.

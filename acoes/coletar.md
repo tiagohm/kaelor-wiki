@@ -3,7 +3,7 @@ id: ACO-002
 nome: Coletar
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-29
+conferido: 2026-12-30
 ---
 
 # Coletar
@@ -36,14 +36,14 @@ Cortar, quebrar, colher e abrir corpos. É de onde vem todo material, e **nunca 
 ## O que muda o resultado
 
 - **R3.** Cada ponto de Força acima de 5 deixa 2% mais rápido cortar e quebrar.
-- **R4.** Cada ponto de Destreza acima de 5 deixa 2% mais rápido colher plantas e abrir corpos.
+- **R4.** Cada ponto de Destreza acima de 5 deixa 2% mais rápido colher plantas e abrir corpos. O tempo muda de 0,05 em 0,05 segundo: em uma colheita curta, um ponto só pode não aparecer.
 - **R5.** A perícia de plantas também apressa a colheita: no grau 100, ela leva metade do tempo. Cada unidade colhida treina a perícia.
 - **R6.** A mesma perícia dá, às vezes, 1 unidade a mais de uma planta. No grau 100, isso acontece em metade das colheitas.
 
 ## Pegar e largar
 
 - **R7.** Pegar o que está no chão também é com E, e leva 0,5 segundo. Com vários itens no quadrado, escolhe-se entre levar tudo o que couber ou um item só. Sofrer dano não interrompe.
-- **R8.** Largar é na hora, pela mochila: uma unidade ou todas. A coisa cai no quadrado à frente. Quem está andando larga ao fim do passo, sem precisar parar. O que se pede para largar antes da [Investida](../habilidades/investida.md) cai antes dela, à frente de onde o personagem estava.
+- **R8.** Largar é na hora, pela mochila: uma unidade ou todas. A coisa cai no quadrado à frente. Quem está andando larga ao fim do passo, sem precisar parar, e quem come, bebe ou troca de arma larga sem esperar terminar. O que se pede para largar antes da [Investida](../habilidades/investida.md) ou da tecla E cai antes delas, à frente de onde o personagem estava.
 
 ## Situações comuns
 

@@ -3,7 +3,7 @@ id: ACO-007
 nome: Morrer
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-29
+conferido: 2026-12-30
 ---
 
 # Morrer
@@ -27,13 +27,15 @@ Quem fica sem vida acorda no ponto de partida, com pouca vida e pouca alimentaç
 
 ## O que se perde e o que fica
 
-| O que                                                                         | O que acontece                                           |
-| ----------------------------------------------------------------------------- | -------------------------------------------------------- |
-| **R5.** Nível, experiência, atributos, perícias, habilidades, receitas e mapa | Ficam                                                    |
-| **R6.** O que está vestido, na mão e no cinto                                 | Fica                                                     |
-| **R7.** A mochila e tudo o que há nela                                        | Fica onde o personagem caiu. Ele acorda com outra, vazia |
-| **R8.** O que se fazia, a fila de pedidos e os reforços ativos                | Acabam                                                   |
-| **R9.** A recarga das habilidades e a espera da poção                         | Continuam a contar                                       |
+| O que                                                                                                     | O que acontece                                           |
+| --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| **R5.** Nível, experiência, atributos, perícias, habilidades, receitas e mapa                             | Ficam                                                    |
+| **R6.** O que está vestido, na mão e no cinto                                                             | Fica                                                     |
+| **R7.** A mochila e tudo o que há nela, menos o que diz a R21                                             | Fica onde o personagem caiu. Ele acorda com outra, vazia |
+| **R8.** O que se fazia, a fila de pedidos, os reforços ativos e a espera do golpe e do bloqueio seguintes | Acabam                                                   |
+| **R9.** A recarga das habilidades e a espera da poção                                                     | Continuam a contar                                       |
+
+- **R21.** O último machado e a última picareta nunca ficam para trás: sem eles, não há como conseguir a madeira e a pedra de outros. Se não há um na mão nem no cinto, o da mochila vai para o cinto. De vários, vai o de melhor qualidade. Com o cinto cheio, ele vai para a mochila nova.
 
 ## A mochila que ficou
 

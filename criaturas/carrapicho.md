@@ -19,7 +19,7 @@ Bola de espinhos do tamanho de um cão, que rola em linha reta sobre quem chega 
 | Vida               | 250                                         |
 | Velocidade         | 150 ao andar; 200 ao rolar                  |
 | Enxerga até        | 8 quadrados; 4 à noite, se alguém o acorda  |
-| É ouvido a até     | 15 quadrados ao andar, 22 ao rolar          |
+| É ouvido a até     | 18 quadrados ao andar, 22 ao rolar          |
 | Precisão e esquiva | 95 e 5, as comuns                           |
 | Proteção           | Nenhuma                                     |
 | Onde               | [Bosque](../mundo/bosque.md), nas clareiras |
@@ -27,12 +27,12 @@ Bola de espinhos do tamanho de um cão, que rola em linha reta sobre quem chega 
 
 ## Como reconhecer
 
-- **R1.** Quase sempre se ouve o carrapicho antes de vê-lo. O som aparece como um sinal na borda da tela, do lado em que ele está: uma onda quando está longe, três quando está perto. O sinal some assim que ele entra na tela.
+- **R1.** Muitas vezes se ouve o carrapicho antes de vê-lo. O som aparece como um sinal na borda da tela, do lado em que ele está: uma onda quando está longe, três quando está perto. O sinal some assim que ele entra na tela.
 
 ## O que ele faz
 
 - **R2.** Do amanhecer ao entardecer, ronda a clareira sem se afastar mais de 6 quadrados do lugar em que dorme.
-- **R3.** À noite, dorme à vista, fechado e encostado a uma pedra. Dormindo, não percebe nada: só acorda ferido ou quando amanhece.
+- **R3.** À noite, dorme à vista, fechado e encostado a uma pedra. Dormindo, não percebe nada: só acorda ferido ou quando amanhece. Ferido, só volta a dormir depois de 1 hora do mundo sem levar outro golpe. Até lá, fica acordado no lugar em que dorme.
 - **R4.** Quando vê alguém, para e se vira para a pessoa. Fica assim por 1 segundo, e então vai atrás dela. De quem não para de andar, ele também corta o caminho: a cada 2 segundos, troca entre acompanhar a pessoa e ir para onde ela vai.
 - **R5.** Não foge, nem quase sem vida. Com menos de um terço dela, rola mais vezes (R7).
 
