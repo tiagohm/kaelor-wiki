@@ -3,7 +3,7 @@ id: CRI-001
 nome: Lebre
 tipo: Criatura
 texto: em vigor
-conferido: 2026-12-29
+conferido: 2026-12-30
 ---
 
 # Lebre
@@ -29,7 +29,7 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 
 ## O que ela faz
 
-- **R2.** Come ao amanhecer e ao entardecer, dando um passo de vez em quando. De dia, fica parada na relva. À noite, dorme na toca, e vai andando até ela mesmo com você à vista. Dá a volta para passar a mais de 2 passos de você, e só fica onde está, de olho, se não há um caminho assim ou se você está em cima da toca.
+- **R2.** Come ao amanhecer e ao entardecer, dando um passo de vez em quando. De dia, fica parada na relva. À noite, dorme na toca, e vai andando até ela mesmo com você à vista. Dá a volta para passar a mais de 2 passos de você, e só fica onde está, de olho, se não há um caminho assim ou se você está em cima da toca. Se você acompanha cada passo dela, ela para de 2 a 5 segundos antes de tentar de novo, em vez de ir e voltar.
 - **R3.** Enquanto come, percebe só até a metade da distância. É a melhor hora para chegar perto.
 - **R4.** Quando vê alguém, abaixa as orelhas, vira-se para a pessoa e **não se mexe**. Só à noite ela ainda vai para a toca (R2).
 - **R5.** Foge assim que alguém anda ou corre a 2 passos dela ou menos. Também foge quando é ferida.
@@ -63,4 +63,4 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 - **M4 · Planejado.** Ela ouve quem anda perto, mesmo sem ver.
 - **M5 · Planejado.** A raposa (CRI-005), o lince (CRI-006) e o [carrapicho](carrapicho.md) a caçam.
 - **M6 · Pendente de aprovação.** Parada na relva, de dia, ela usa o mesmo desenho de quando está de pé.
-- **M7 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Esquiva 5; enxerga igual de dia e de noite; território de 3 quadrados; espera de 1 segundo (R6); 3 segundos para abrir o corpo.
+- **M7 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Esquiva 5; enxerga igual de dia e de noite.

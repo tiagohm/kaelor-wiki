@@ -3,7 +3,7 @@ id: CRI-008
 nome: Carrapicho
 tipo: Criatura
 texto: em vigor
-conferido: 2026-12-29
+conferido: 2026-12-30
 ---
 
 # Carrapicho
@@ -33,7 +33,7 @@ Bola de espinhos do tamanho de um cão, que rola em linha reta sobre quem chega 
 
 - **R2.** Do amanhecer ao entardecer, ronda a clareira sem se afastar mais de 6 quadrados do lugar em que dorme.
 - **R3.** À noite, dorme à vista, fechado e encostado a uma pedra. Dormindo, não percebe nada: só acorda ferido ou quando amanhece.
-- **R4.** Quando vê alguém, para e se vira para a pessoa. Fica assim por 1 segundo, e então vai atrás dela.
+- **R4.** Quando vê alguém, para e se vira para a pessoa. Fica assim por 1 segundo, e então vai atrás dela. De quem não para de andar, ele também corta o caminho: a cada 2 segundos, troca entre acompanhar a pessoa e ir para onde ela vai.
 - **R5.** Não foge, nem quase sem vida. Com menos de um terço dela, rola mais vezes (R7).
 
 ## Ataques
@@ -86,5 +86,5 @@ Que persegue quem carrega amoras. Não é verdade: os dois só se encontram nos 
 - **M4 · Planejado.** Ele come frutos caídos e presas pequenas, e leva sementes de uma clareira a outra nos espinhos.
 - **M5 · Planejado.** Ele estala os espinhos quando nota alguém, e a batida que ricocheteia soa mais curta e mais aguda.
 - **M6 · Pendente de aprovação.** O estalo é avisado só pelo som, sem um desenho próprio.
-- **M7 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Enxerga melhor de dia; território de 6 quadrados; ronda também ao amanhecer e ao entardecer; 3 segundos para abrir o corpo; 1,5 segundo de abertura ao parar na água ou em outra criatura.
+- **M7 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Enxerga melhor de dia.
 - **M8 · Em aberto.** Um golpe deve interromper o preparo da rolada? Hoje, não interrompe.

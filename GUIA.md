@@ -154,7 +154,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | Qualquer um usa qualquer coisa                      | SIS-06 R13                   | ACO-006 R6                                |
 | Os lugares do corpo e o cinto                       | SIS-06 R10                   | ACO-006 R5, R7 e Roadmap                  |
 | Quanto protege cada peça                            | SIS-06 R16                   | ACO-006 R8                                |
-| Com o que se começa                                 | SIS-06 R40                   | ACO-006 R9                                |
+| Com o que se começa                                 | SIS-06 R40                   | ACO-006 R9 e ITE-347 R1                   |
 | O tempo de cada troca                               | SIS-06 R14                   | ACO-006, quadro, R10 e R11                |
 | Tipos de armadura                                   | SIS-06 R15                   | Roadmap de ACO-006                        |
 | Duas mãos e lanterna                                | SIS-06 R11                   | Roadmap de ACO-006                        |
