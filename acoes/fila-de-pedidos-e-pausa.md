@@ -33,12 +33,12 @@ O personagem faz uma coisa por vez. O que você pede enquanto isso espera em uma
 ## A fila
 
 - **R5.** Entra na fila o que se pede na mochila e no posto: vestir, empunhar, guardar, largar, mexer no cinto, fabricar, comer e beber. Tudo é feito na ordem dos pedidos. Só o que se larga não espera as ações em movimento, nem a comida e a bebida que estão na fila. Várias unidades da mesma receita ocupam um lugar só.
-- **R6.** Comer e beber passam à frente do que espera.
+- **R6.** Comer e beber passam à frente do que espera, pedidos pela tecla ou pela mochila.
 - **R7.** A tecla E passa à frente dos pedidos da mochila e do posto, e age assim que a ação em andamento termina. Só comer, beber, bloquear e usar uma habilidade (R20) vêm antes dela. Quando age, ela tira da fila os pedidos que passou, menos os de largar, que são feitos antes dela. Se não dá para agir, porque não há nada à frente ou falta a ferramenta, ela só mostra um aviso, e a fila continua como está. Sem nada à frente, o aviso vem na hora, mesmo no meio de uma ação. Um toque toma o lugar do anterior que ainda esperava. Só o que se escolhe na [lista do quadrado](../tela/teclas-e-tela.md) espera na ordem, uma escolha atrás da outra.
-- **R8.** Andar, virar-se e sofrer dano tiram da fila só os pedidos que eles interromperiam. Os outros continuam. O que o dano tira vem com um aviso.
+- **R8.** Andar, virar-se e sofrer dano tiram da fila só os pedidos que eles interromperiam. Os outros continuam. O que o dano tira vem com um aviso, e o que você mesmo tira ao andar, não.
 - **R9.** A fila só aceita o que a mochila consegue cumprir, sem contar o que os pedidos anteriores vão gastar. A mochila mostra quanto de cada coisa está reservado.
 - **R10.** O que um pedido vai produzir só serve a outro depois de pronto.
-- **R11.** Cada pedido é conferido de novo na vez dele. Se já não dá para cumprir, ele sai com um aviso, e os seguintes continuam.
+- **R11.** Cada pedido é conferido de novo na vez dele. Se já não dá para cumprir, ele sai com um aviso, e os seguintes continuam. Só o segundo toque em E, que não acha mais nada à frente, sai sem aviso.
 - **R20.** Bloquear e usar uma habilidade não ocupam lugar na fila. Vêm antes de tudo o que espera, assim que a ação em andamento termina. Pedidos juntos, a habilidade sai primeiro, e o bloqueio começa logo em seguida. A [Investida](../habilidades/investida.md) nem espera: ela interrompe o que um passo interromperia, e tira da fila os mesmos pedidos. O que se pediu antes para largar é largado na hora, antes do avanço.
 
 ## A pausa
@@ -62,5 +62,3 @@ O personagem faz uma coisa por vez. O que você pede enquanto isso espera em uma
 ## Roadmap
 
 - **M1 · Planejado.** Jogando com amigos, não há pausa. Nenhum desafio vai exigir que se use uma.
-- **M2 · Em aberto.** Hoje, tudo o que se come ou bebe passa à frente na fila, também pelo botão da mochila. Devia valer só para as teclas de uso rápido?
-- **M3 · Em aberto.** Hoje, quando o personagem sai do lugar, os pedidos que se perdem somem sem aviso. Fica assim?

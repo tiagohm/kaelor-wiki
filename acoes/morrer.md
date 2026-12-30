@@ -62,4 +62,3 @@ Quem fica sem vida acorda no ponto de partida, com pouca vida e pouca alimentaç
 - **M3 · Planejado.** Viajantes levam a mochila perdida ao povoado mais próximo, onde dá para comprar as coisas de volta.
 - **M4 · Planejado.** O que se vestia e usava perde um décimo da duração.
 - **M5 · Planejado.** O animal amansado espera junto da mochila, com a carga.
-- **M6 · Em aberto.** O jogo supôs o que o design não dizia. A tela da morte fecha com Esc, e não com a tecla E, que se aperta na luta (R10). O território que conta é o de toda criatura agressiva, e não o dos animais ariscos (R13). A mochila se alcança com E, sem uma tela própria (R14), e conta como alcançada mesmo sem espaço para nada (R18). O lembrete é um aviso no começo da luta (R17). Sem lugar ao alcance, ela continua com o personagem (R20). Isso fica assim?

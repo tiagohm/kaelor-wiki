@@ -43,5 +43,4 @@ Abre os corpos do que se caça, e também luta. É a arma com que todo personage
 
 ## Roadmap
 
-- **M1 · Planejado.** Gasta-se com o uso, e duas vezes mais depressa que uma de metal. Conserta-se na bancada.
-- **M2 · Em aberto.** Como ela é ferramenta e arma, o desgaste conta os corpos abertos, os golpes ou os dois?
+- **M1 · Planejado.** Gasta-se com o uso, e duas vezes mais depressa que uma de metal. Contam os corpos abertos e os golpes. Conserta-se na bancada.

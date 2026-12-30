@@ -23,7 +23,7 @@ A primeira refeição de caldeirão. Sacia quase metade da barra.
 ## Para que serve
 
 - **R1.** Come-se em 2 segundos, e sacia 45 de 100. Sofrer dano interrompe, mas não gasta a comida.
-- **R2.** O que passa de 100 se perde. Vale a pena esperar a fome.
+- **R2.** O que passa de 100 se perde. Vale a pena esperar a fome. Com a barra cheia, o jogo não deixa comê-la, como diz [Comer, beber e descansar](../acoes/comer-beber-e-descansar.md).
 
 ## Como conseguir
 
@@ -38,4 +38,3 @@ A primeira refeição de caldeirão. Sacia quase metade da barra.
 
 - **M1 · Planejado.** Além de saciar, **sustenta**: por 6 horas do mundo, a fome avança um quarto mais devagar.
 - **M2 · Planejado.** Aprende-se também com um cozinheiro.
-- **M3 · Em aberto.** Quem come de barra cheia gasta a comida à toa. O jogo deve recusar?

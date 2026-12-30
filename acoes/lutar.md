@@ -78,5 +78,3 @@ Um golpe por toque, só contra o que está à frente. Vence quem golpeia na hora
 - **M3 · Planejado.** Ataques enormes, com preparo de até 2 segundos, que mesmo bloqueados com escudo passam pela metade.
 - **M4 · Planejado.** Efeitos de luta, como queimando, envenenado e atordoado.
 - **M5 · Planejado.** Perícias para as armas leves e para a defesa.
-- **M6 · Em aberto.** Hoje, o golpe de uma pessoa não interrompe o ataque que a criatura prepara. Fica assim?
-- **M7 · Em aberto.** O jogo supôs o que o design não dizia: quem desiste de um golpe não perde o tempo da arma (R3), e o bloqueio espera a ação em andamento (R27). Isso fica assim?

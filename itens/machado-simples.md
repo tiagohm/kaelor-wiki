@@ -40,5 +40,3 @@ Corta árvores. Todo personagem começa com um.
 ## Roadmap
 
 - **M1 · Planejado.** Gasta-se com o uso: dura 200 trabalhos, metade de uma de metal. Conserta-se na bancada.
-- **M2 · Em aberto.** Machado, picareta e faca são três receitas, como no jogo de hoje, ou uma só de ferramenta simples?
-- **M3 · Em aberto.** No jogo, quanto mais pesada a coisa, mais demora fabricá-la. Fica assim para tudo?

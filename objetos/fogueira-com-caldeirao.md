@@ -44,4 +44,3 @@ Onde se cozinha, se fazem poções e se descansa mais depressa.
 - **M2 · Planejado.** Ilumina até 7 quadrados à noite. Animais comuns se afastam dela, mas alguns monstros são atraídos.
 - **M3 · Planejado.** O jogador monta a própria, com 3 de madeira, e põe um caldeirão em cima, de 3 de metal ou de cerâmica. Ela é o centro do acampamento.
 - **M4 · Planejado.** A que o jogador monta gasta lenha: cada carga dura 8 horas do mundo. Chuva e neve fortes a apagam, a menos que esteja abrigada.
-- **M5 · Em aberto.** Hoje, os 2 quadrados contam igual pelos cantos (R1), o que o design não dizia. Isso fica assim?

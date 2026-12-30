@@ -43,8 +43,8 @@ O que se perde é a ação que estava no meio e a fila, como diz [Fila de pedido
 ## Perto e longe
 
 - **R10.** Perto do personagem, tudo age de verdade, mesmo fora da tela. São duas telas para cada lado.
-- **R11.** Mais longe, as criaturas param. Quando você se aproxima, elas continuam de onde estavam, com os mesmos ferimentos.
-- **R12.** Os prazos não param. Mesmo longe, o corpo de uma criatura some no prazo dele, e o trabalho deixado no meio de uma árvore ou de uma pedra também.
+- **R11.** Mais longe, as criaturas param. Quando você se aproxima, elas continuam de onde estavam.
+- **R12.** Os prazos não param. Mesmo longe, o corpo de uma criatura some no prazo dele, o trabalho deixado no meio de uma árvore ou de uma pedra também, e os ferimentos leves de uma criatura saram, como diz [Como as criaturas agem](como-as-criaturas-agem.md).
 - **R22.** O corpo de uma criatura fica no lugar por 1 dia do mundo, e nunca some à sua vista. Se o prazo acaba com você por perto, ele espera você se afastar, e ainda dá para abri-lo.
 - **R13.** O [bosque](bosque.md) de hoje cabe inteiro nessa distância. Nele, nada chega a parar.
 
@@ -83,4 +83,3 @@ O [pedregulho](../plantas/pedregulho.md) quebrado não volta nunca.
 - **M12 · Planejado.** Nos povoados, o estoque e os preços mudam enquanto você está longe. Ao chegar, cada morador está onde a rotina dele manda.
 - **M13 · Planejado.** Em cada vila da mata, o personagem pode plantar uma árvore com o próprio nome. Ela fica para sempre.
 - **M14 · Pendente de aprovação.** Perder menos do jogo em uma queda de luz. Alguma coisa ainda se perde.
-- **M15 · Em aberto.** Estes pontos foram supostos pelo jogo, porque o design não os dizia. Eles ficam? A que distância de você nada volta nem some (R19 e R22); quem chega mora onde morava o que morreu (R20); um carvalho não nasce onde fecharia uma passagem, e, se todos os tocos estão à sua vista, espera (PLA-001 R6 e R7); a urtiga nunca nasce encostada a uma árvore, e a sálvia sempre nasce (PLA-003 R5 e PLA-004 R5).

@@ -84,7 +84,4 @@ Que persegue quem carrega amoras. Não é verdade: os dois só se encontram nos 
 - **M2 · Planejado.** Ele deixa sinais: riscos retos na relva, troncos com furos na base e sementes grudadas nas pedras.
 - **M3 · Planejado.** Ele também ouve. Dormindo, acorda com um ruído médio ou com uma luz por perto.
 - **M4 · Planejado.** Ele come frutos caídos e presas pequenas, e leva sementes de uma clareira a outra nos espinhos.
-- **M5 · Planejado.** Ele estala os espinhos quando nota alguém, e a batida que ricocheteia soa mais curta e mais aguda.
-- **M6 · Pendente de aprovação.** O estalo é avisado só pelo som, sem um desenho próprio.
-- **M7 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Enxerga melhor de dia.
-- **M8 · Em aberto.** Um golpe deve interromper o preparo da rolada? Hoje, não interrompe.
+- **M5 · Planejado.** Ele estala os espinhos quando nota alguém, o que se percebe só pelo som, e a batida que ricocheteia soa mais curta e mais aguda.

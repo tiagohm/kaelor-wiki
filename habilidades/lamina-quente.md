@@ -49,4 +49,3 @@ No começo de uma luta longa, ou contra quem tem boa armadura. A recarga conta d
 - **M2 · Planejado.** O lugar muda a força dela: rende mais no campo, no deserto e na savana.
 - **M3 · Planejado.** Contra quem tem afinidade com o Fogo, o dano a mais cai pela metade.
 - **M4 · Planejado.** Uma perícia de Fogo a deixa mais forte. No grau 40, o primeiro golpe deixa o alvo queimando.
-- **M5 · Em aberto.** Hoje, ela espera a ação em andamento (R6) e acaba com a morte (R7), o que a ficha não dizia. Isso fica assim?

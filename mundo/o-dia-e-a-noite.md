@@ -36,7 +36,7 @@ Um dia do mundo dura 48 minutos, e a hora muda o que as criaturas fazem. Por enq
 ## O que muda com a hora
 
 - **R6.** Cada criatura tem as suas horas de comer, de rondar e de dormir. As do bosque estão na página do [Bosque](bosque.md).
-- **R7.** Uma criatura que enxerga melhor de dia só vê até a metade da distância à noite.
+- **R7.** Uma criatura que enxerga melhor de dia só vê até a metade da distância à noite. Ao amanhecer e ao entardecer, vê como de dia.
 - **R8.** A hora muda quem está acordado, e não a força de ninguém. O perigo de um lugar é o mesmo de dia e de noite.
 
 ## Roadmap
@@ -51,4 +51,3 @@ Um dia do mundo dura 48 minutos, e a hora muda o que as criaturas fazem. Por enq
 - **M8 · Planejado.** O amanhecer e o entardecer são as melhores horas para pescar. Alguns peixes só aparecem à noite.
 - **M9 · Planejado.** Algumas magias ganham força de dia, e outras, à noite.
 - **M10 · Planejado.** Jogando com amigos, a hora é a mesma para todos, e o tempo só salta quando todos dormem.
-- **M11 · Em aberto.** Hoje, quem enxerga melhor de dia só perde alcance à noite (R7), e não ao amanhecer nem ao entardecer. O design não dizia. Isso fica assim?

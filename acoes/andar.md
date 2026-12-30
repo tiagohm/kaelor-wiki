@@ -45,11 +45,10 @@ As criaturas usam as mesmas velocidades. Quem anda a 150 acompanha uma pessoa qu
 - **R8.** Segurar a direção faz andar sem parar. Uma nova direção vale a partir do próximo quadrado.
 - **R9.** Dá para comer, beber e trocar de arma andando, mas não correndo. Quem corre passa a andar até terminar.
 - **R10.** Um clique com o botão esquerdo leva o personagem até o quadrado, pelo caminho mais rápido. Se há um obstáculo ou alguém nele, o personagem para ao lado. Ele só nada se o clique é na água média, ou se já está nela.
-- **R11.** O caminho do clique desvia dos obstáculos e de quem aparece no meio. Sem passagem, o personagem vai até onde der. Ele também para se só vai e volta, como diante de uma criatura que se mexe com ele e fecha sempre a frente. As teclas de correr e de ir em silêncio também valem nele.
+- **R11.** O caminho do clique desvia dos obstáculos e de quem aparece no meio, e prefere o terreno que você já viu. Sem passagem, o personagem vai até onde der. Ele também para se só vai e volta, como diante de uma criatura que se mexe com ele e fecha sempre a frente. As teclas de correr e de ir em silêncio também valem nele.
 - **R12.** Uma tecla de direção, a tecla E, um golpe, um bloqueio, a [Investida](../habilidades/investida.md) ou a pausa encerram o caminho do clique, e outro clique troca o destino. Sofrer dano ou abrir a mochila não o encerra.
 
 ## Roadmap
 
 - **M1 · Planejado.** O personagem troca de lugar com moradores e aliados que estejam no caminho.
 - **M2 · Planejado.** Criaturas muito grandes ocupam dois por dois quadrados, e só passam por onde cabem.
-- **M3 · Em aberto.** Hoje, quem anda com um clique continua a andar quando sofre dano (R12), o que o design não dizia. Isso fica assim?

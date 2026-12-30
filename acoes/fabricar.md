@@ -40,6 +40,7 @@ Transformar materiais em ferramentas, armas, roupas, comida e poções. **Nunca 
 - **R9.** A perícia de cozinha apressa as refeições: no grau 100, levam metade do tempo. Cada material gasto nelas treina a perícia. Nas poções, ela não conta.
 - **R10.** Quem cozinha bem às vezes gasta menos: a refeição fica pronta, e 1 unidade do segundo ingrediente continua na mochila. Na carne com frutas, sobra a fruta. Quanto maior a perícia, mais vezes isso acontece. No grau 100, é em metade das refeições.
 - **R11.** A qualidade do que se faz é a do material principal, o primeiro da receita.
+- **R17.** Nada do que se fabrica pesa mais que os materiais gastos nele. Fabricar no local é um jeito de voltar mais leve. Só a [poção de vida](../itens/pocao-de-vida.md) ainda foge disso.
 
 ## Situações comuns
 
@@ -48,7 +49,7 @@ Transformar materiais em ferramentas, armas, roupas, comida e poções. **Nunca 
 | **R12.** Sofro dano no meio de várias unidades?    | A que estava em andamento e as que faltavam são canceladas. As prontas ficam                        |
 | **R13.** O item pronto não cabe na mochila?        | Cai no quadrado à frente ou, se ali não há espaço, como em um posto, aos seus pés                   |
 | **R14.** Posso pedir outra coisa enquanto fabrico? | Sim. Os pedidos esperam em uma fila de até 8, e várias unidades da mesma receita ocupam um lugar só |
-| **R15.** Dá para fabricar nadando?                 | Não, nem o que não pede um posto                                                                    |
+| **R15.** Dá para fabricar nadando?                 | Não, nem o que não pede um posto. Só dá para experimentar materiais, se há um posto à frente        |
 
 ## Roadmap
 
@@ -56,4 +57,3 @@ Transformar materiais em ferramentas, armas, roupas, comida e poções. **Nunca 
 - **M2 · Planejado.** Outras perícias de fabricação, como a das poções, e a perícia passa a limitar a qualidade: grau 20 para a qualidade 2, 40 para a 3, e assim por diante.
 - **M3 · Planejado.** Os materiais no animal ao alcance e nos baús a até 5 quadrados contam junto com os da mochila.
 - **M4 · Planejado.** Itens de metal se derretem no forno, e devolvem parte do metal.
-- **M5 · Em aberto.** Hoje, o item pronto que não cabe cai no chão, como na coleta. Fica assim?

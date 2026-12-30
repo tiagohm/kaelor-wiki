@@ -37,7 +37,7 @@ Cortar, quebrar, colher e abrir corpos. É de onde vem todo material, e **nunca 
 
 - **R3.** Cada ponto de Força acima de 5 deixa 2% mais rápido cortar e quebrar.
 - **R4.** Cada ponto de Destreza acima de 5 deixa 2% mais rápido colher plantas e abrir corpos. O tempo muda de 0,05 em 0,05 segundo: em uma colheita curta, um ponto só pode não aparecer.
-- **R5.** A perícia de plantas também apressa a colheita: no grau 100, ela leva metade do tempo. Cada unidade colhida treina a perícia.
+- **R5.** A perícia de plantas também apressa a colheita: no grau 100, ela leva metade do tempo. Cada unidade colhida treina a perícia, também a que não coube na mochila e a que veio a mais.
 - **R6.** A mesma perícia dá, às vezes, 1 unidade a mais de uma planta. No grau 100, isso acontece em metade das colheitas.
 
 ## Pegar e largar
@@ -62,5 +62,3 @@ Cortar, quebrar, colher e abrir corpos. É de onde vem todo material, e **nunca 
 - **M3 · Planejado.** Cavar barro e areia com uma pá, e tirar minério de veios.
 - **M4 · Planejado.** Abrir caminho na mata fechada com o machado. Dá 1 de madeira e 2 de fibra.
 - **M5 · Planejado.** Um material melhor pede uma ferramenta melhor: no máximo uma qualidade abaixo da dele.
-- **M6 · Em aberto.** Hoje, quem nada pode colher o que está na margem. Fica assim?
-- **M7 · Em aberto.** O jogo supôs o que o design não dizia: o corpo aberto some na hora (R13), e fechar o jogo no meio de um corte perde o trabalho dessa vez (R14). Isso fica assim?

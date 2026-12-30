@@ -25,11 +25,11 @@ Onde se trabalham madeira, pedra, couro e fibra.
 - **R2.** Serve para fabricar as receitas que pedem uma bancada. Usá-la é livre.
 - **R3.** Dá para **experimentar**: ponha de 1 a 3 materiais diferentes, e a resposta vem na hora. Basta ter um de cada, mesmo que a fila de pedidos o tenha reservado, e nada se gasta.
 
-| O que acontece ao experimentar   | O que quer dizer                                                                                      |
-| -------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| **R4.** Os materiais se encaixam | A receita é revelada, e fica conhecida para sempre. Se você já a conhece, a bancada diz o que ela faz |
-| **R5.** Um deles brilha          | Serve a uma receita daqui, que você já conhece ou não, mas falta ou sobra outro                       |
-| **R6.** Nada acontece            | Não há receita com eles aqui                                                                          |
+| O que acontece ao experimentar   | O que quer dizer                                                                                                                                         |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **R4.** Os materiais se encaixam | A receita é revelada, e fica conhecida para sempre. Se eles servem a mais de uma, todas são reveladas. Se você já a conhece, a bancada diz o que ela faz |
+| **R5.** Um deles brilha          | Serve a uma receita daqui, que você já conhece ou não, mas falta ou sobra outro                                                                          |
+| **R6.** Nada acontece            | Não há receita com eles aqui                                                                                                                             |
 
 <details>
 <summary>Mostrar o que se faz na bancada</summary>

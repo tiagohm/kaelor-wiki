@@ -94,4 +94,3 @@ Hoje, tudo o que há no jogo é de perigo ou qualidade 1. Por isso, nenhuma per�
 - **M5 · Planejado.** Um mestre de cidade desfaz os pontos de atributo, para distribuí-los de novo.
 - **M6 · Planejado.** Equipamentos somam até 5 a um atributo, mesmo acima de 25.
 - **M7 · Planejado.** Os Sentidos ajudam a notar o que está escondido.
-- **M8 · Em aberto.** O jogo supôs o que o design não dizia: a experiência se gasta ao subir (R10), o ponto aumenta só o máximo (R14) e o custo do grau sobe aos poucos (R25). Isso fica assim?

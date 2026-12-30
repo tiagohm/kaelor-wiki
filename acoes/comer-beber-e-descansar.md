@@ -29,6 +29,7 @@ A comida deixa a vida voltar, e o descanso a faz voltar depressa. Ninguém morre
 
 - **R6.** Dá para comer e beber andando ou nadando. Quem corre passa a andar até terminar.
 - **R7.** A comida não cura e não estraga. O que passa de 100 se perde, e a tela mostra antes quanto vai sobrar.
+- **R14.** Com a barra cheia, não se come: o pedido é recusado, com um aviso, e a comida fica na mochila. O mesmo vale para uma [poção de vida](../itens/pocao-de-vida.md) com a vida cheia.
 - **R8.** Até quatro coisas de comer ou beber ficam à mão nas teclas Q, R, F e G. Elas continuam na mochila, e passam à frente do que espera na fila.
 
 ## Como a vida e a mana voltam

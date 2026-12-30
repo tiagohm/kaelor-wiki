@@ -109,6 +109,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | A qualidade mínima da ferramenta                    | SIS-07 R3                    | Roadmap de ACO-002                        |
 | O que é preciso para fabricar                       | SIS-07 R8                    | ACO-003 R1                                |
 | A receita pede famílias e tipos                     | SIS-07 R9                    | ACO-003 R2                                |
+| Nada fabricado pesa mais que os materiais           | SIS-06 R3                    | ACO-003 R17                               |
 | Quanto leva, várias unidades e como parar           | SIS-07 R14                   | ACO-003 R3 e R4                           |
 | O que todos já sabem fazer e os modos de aprender   | SIS-07 R17                   | ACO-003 R5, R6 e Roadmap                  |
 | A receita aprendida é para sempre                   | SIS-07 R22                   | ACO-003 R7                                |

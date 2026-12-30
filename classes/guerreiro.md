@@ -54,4 +54,3 @@ Luta de perto e não recua: um ataque comum não interrompe o golpe que ele prep
 - **M3 · Planejado.** Ele também aprende mais rápido armas leves, defesa, mineração e forja.
 - **M4 · Planejado.** Inabalável protege também as habilidades que levam tempo para preparar.
 - **M5 · Planejado.** O jogador escolhe a classe entre quatro: Guerreiro, Arqueiro (CLA-02), Druida (CLA-03) e Mago (CLA-04).
-- **M6 · Em aberto.** Hoje, Inabalável só protege os golpes. Deve proteger também quem coleta e fabrica?

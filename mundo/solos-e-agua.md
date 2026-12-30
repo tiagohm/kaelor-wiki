@@ -40,7 +40,7 @@ O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem
 
 - **R6.** A água **rasa** é mais clara, e se atravessa a pé. A **média** é mais escura, e só se atravessa a nado.
 - **R7.** Nadar é lento, mas não cansa: dá para nadar quanto quiser, com qualquer peso.
-- **R8.** Nadando, dá para comer, beber, trocar de arma e mexer no cinto. Não dá para trocar de roupa ou armadura, fabricar, golpear, bloquear nem usar habilidades.
+- **R8.** Nadando, dá para comer, beber, trocar de arma, mexer no cinto e colher ou pegar o que está na margem. Não dá para trocar de roupa ou armadura, fabricar, golpear, bloquear nem usar habilidades.
 - **R9.** As criaturas do bosque não nadam: param na margem. De lá, ainda atacam quem está na água ao lado delas. A rolada do [carrapicho](../criaturas/carrapicho.md) também alcança o primeiro quadrado de água média.
 - **R10.** Nada fica na água média: não dá para largar uma coisa nela.
 - **R11.** A água não muda de lugar nem de nível, e não é preciso beber: não há sede.

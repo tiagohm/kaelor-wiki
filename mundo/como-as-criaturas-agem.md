@@ -64,7 +64,7 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 - **R14.** A agressiva desiste em três casos: você está a mais de uma vez e meia da vista dela (R5); ela passa 5 segundos sem ver você; ou ela já se afastou mais de 20 quadrados do território e ainda não alcança você.
 - **R15.** Quem desiste volta andando para o território. Se encontra você de novo, no caminho ou ao chegar, ataca, e dessa vez sem o aviso de 1 segundo. Só não vai atrás de você quando o caminho a faria desistir de novo, por um dos três motivos da R14: passar dos 20 quadrados, ficar longe demais de você, como quando a única passagem de um rio é distante, ou deixar de ver você, como quando a margem mais perto de quem nada fica atrás de uma montanha. Ao seu lado, ela ataca sempre. Isso vale também no território, por 1 hora do mundo depois de desistir. A que derrubou você volta em paz, como diz [Morrer](../acoes/morrer.md).
 - **R16.** A arisca que fugiu passa 1 hora do mundo sem se distrair ao comer.
-- **R17.** Os ferimentos de uma criatura não saram.
+- **R17.** Os **ferimentos leves** de uma criatura saram. Com metade da vida ou mais, ela volta inteira depois de 1 hora do mundo sem ser ferida. Com menos da metade, os ferimentos são graves, e ficam para sempre.
 
 ## Território e abrigo
 
@@ -108,6 +108,4 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 
 </details>
 
-- **M20 · Em aberto.** Estes pontos foram supostos pelo jogo, porque o design não os dizia. Eles ficam? A vista conta igual pelos cantos (R5); os 20 quadrados contam da borda do território (R14); a arisca assustada come sem se distrair (R16).
-- **M21 · Em aberto.** Hoje, quem volta de uma perseguição e encontra você ataca sem o aviso de 1 segundo (R15). O design pede o aviso sempre. Ela devia avisar de novo?
-- **M22 · Em aberto.** Hoje, os ferimentos de uma criatura nunca saram (R17). Eles deviam sarar depois de 1 hora do mundo sem luta?
+- **M20 · Em aberto.** O jogo supôs o que o design não dizia: a vida de quem tem ferimentos leves volta de uma vez, e não aos poucos (R17). Isso fica assim?

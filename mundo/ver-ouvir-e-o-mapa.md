@@ -70,4 +70,3 @@ Você vê a tela inteira, menos o que uma montanha esconde. O que está fora del
 - **M15 · Planejado.** Placas nos cruzamentos dizem o nome dos próximos povoados e a distância.
 - **M16 · Planejado.** Ao entrar em uma região, aparecem o nome dela e uma frase que diz o quanto é perigosa. Antes de uma região mais perigosa, há sempre pelo menos dois sinais, como ossos ou silêncio.
 - **M17 · Planejado.** Viajantes levam o personagem a um povoado que ele já visitou, por 2 moedas a cada hora do mundo de viagem.
-- **M18 · Em aberto.** O jogo supôs o que o design não dizia: a montanha não abafa o som (R12), e passar pelo destino com a Investida não conta como chegar (R17). Isso fica assim?

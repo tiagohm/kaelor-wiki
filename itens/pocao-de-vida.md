@@ -24,6 +24,7 @@ O único item que cura. Serve até no meio de uma luta.
 - **R1.** Bebe-se em 1 segundo, e devolve 40 de vida. Sofrer dano não interrompe.
 - **R2.** Entre uma poção de vida e outra, é preciso esperar 1 minuto.
 - **R3.** O que passa da vida máxima se perde.
+- **R5.** Com a vida cheia, o jogo não deixa bebê-la. Um aviso diz isso, e a poção continua na mochila.
 
 ## Como conseguir
 
@@ -40,5 +41,4 @@ O único item que cura. Serve até no meio de uma luta.
 - **M2 · Planejado.** A espera de 1 minuto vale também para a poção de mana (ITE-034).
 - **M3 · Planejado.** Aprende-se também com um curandeiro.
 - **M4 · Planejado.** Vale 4,8 no comércio.
-- **M5 · Em aberto.** A poção pesa 0,5, e as duas ervas, 0,2. Vale a pena carregar as ervas e fazê-la depois?
-- **M6 · Em aberto.** Quem bebe com a vida cheia gasta a poção à toa. O jogo deve recusar?
+- **M5 · Planejado.** A receita também pede um frasco. Assim, a poção deixa de pesar mais que os materiais gastos nela, como tudo o que se fabrica ([Fabricar](../acoes/fabricar.md)).

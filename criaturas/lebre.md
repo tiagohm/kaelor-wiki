@@ -18,7 +18,7 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 | Perigo      | Nenhum                                                  |
 | Vida        | 15                                                      |
 | Velocidade  | 200 ao correr; 150 ao andar                             |
-| Enxerga até | 5 quadrados; 2 enquanto come                            |
+| Enxerga até | 5 quadrados, de dia e de noite; 2 enquanto come         |
 | Esquiva     | 5, a comum                                              |
 | Onde        | [Bosque](../mundo/bosque.md), a até 3 quadrados da toca |
 | Quando      | Do amanhecer ao entardecer                              |
@@ -29,7 +29,7 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 
 ## O que ela faz
 
-- **R2.** Come ao amanhecer e ao entardecer, dando um passo de vez em quando. De dia, fica parada na relva. À noite, dorme na toca, e vai andando até ela mesmo com você à vista. Dá a volta para passar a mais de 2 passos de você, e só fica onde está, de olho, se não há um caminho assim ou se você está em cima da toca. Se você acompanha cada passo dela, ela para de 2 a 5 segundos antes de tentar de novo, em vez de ir e voltar.
+- **R2.** Come ao amanhecer e ao entardecer, dando um passo de vez em quando. De dia, fica parada na relva, de pé. À noite, dorme na toca, e vai andando até ela mesmo com você à vista. Dá a volta para passar a mais de 2 passos de você, e só fica onde está, de olho, se não há um caminho assim ou se você está em cima da toca. Se você acompanha cada passo dela, ela para de 2 a 5 segundos antes de tentar de novo, em vez de ir e voltar.
 - **R3.** Enquanto come, percebe só até a metade da distância. É a melhor hora para chegar perto.
 - **R4.** Quando vê alguém, abaixa as orelhas, vira-se para a pessoa e **não se mexe**. Só à noite ela ainda vai para a toca (R2).
 - **R5.** Foge assim que alguém anda ou corre a 2 passos dela ou menos. Também foge quando é ferida.
@@ -62,5 +62,3 @@ Fica imóvel até o último instante e corre para a toca. É a primeira caça do
 - **M3 · Planejado.** Ela também foge para a mata fechada, e não só para a toca.
 - **M4 · Planejado.** Ela ouve quem anda perto, mesmo sem ver.
 - **M5 · Planejado.** A raposa (CRI-005), o lince (CRI-006) e o [carrapicho](carrapicho.md) a caçam.
-- **M6 · Pendente de aprovação.** Parada na relva, de dia, ela usa o mesmo desenho de quando está de pé.
-- **M7 · Em aberto.** Estes valores foram supostos pelo jogo, porque o design não os dizia. Eles ficam? Esquiva 5; enxerga igual de dia e de noite.

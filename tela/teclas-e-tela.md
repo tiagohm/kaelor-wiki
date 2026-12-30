@@ -46,7 +46,7 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 ## A tecla E
 
 - **R17.** Com alguém no quadrado à frente, ela golpeia, mesmo com coisas embaixo. Sem ninguém, ela faz o que houver ali: pega o que está no chão, abre o corpo de uma criatura, coleta o recurso, ou fecha e reabre a tela do posto.
-- **R18.** Um aviso junto do quadrado diz o que ela vai fazer e, em um recurso ou um corpo, o que ele dá. Ele fica ao lado do quadrado ou, com um painel aberto desse lado, em cima dele. Se falta uma ferramenta, ele diz qual, e, se o que está ali não cabe na mochila, quanto peso falta. Com mais de uma coisa ali, ele diz **Escolher** e quantas são. Sem nada, a tecla só mostra um aviso curto.
+- **R18.** Um aviso junto do quadrado diz o que ela vai fazer e, em um recurso ou um corpo, o que ele dá. Ele fica ao lado do quadrado ou, com um painel aberto desse lado, em cima dele. Diante de um posto, ele só aparece depois que a tela abre. Se falta uma ferramenta, ele diz qual, e, se o que está ali não cabe na mochila, quanto peso falta. Com mais de uma coisa ali, ele diz **Escolher** e quantas são. Sem nada, a tecla só mostra um aviso curto.
 - **R19.** Cada toque faz uma coisa só, e segurar não repete.
 
 ## Mais de uma coisa no mesmo quadrado
@@ -124,9 +124,5 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 - **M11 · Planejado.** Na mochila, dois cliques fazem a ação principal do item, e arrastar o leva ao corpo, ao cinto, ao chão ou ao uso rápido, que sai do painel (R41). Ícones filtram por tipo.
 - **M12 · Planejado.** No posto, uma grade de ícones com uma ficha só. A tecla B abre a tela do que se faz sem posto (R42).
 - **M13 · Planejado.** Símbolos no lugar das palavras, nas etiquetas (R24), no que o personagem obtém (R27), na pausa (R35) e na lista do quadrado (R46).
-- **M14 · Em aberto.** O silêncio ia ficar no Ctrl, mas o navegador usa essa tecla. A barra de espaço fica de vez?
-- **M15 · Em aberto.** A ficha do personagem e o posto usam o mesmo lado, e abrir um fecha o outro (R36). Isso fica assim?
-- **M16 · Em aberto.** Em uma tela muito larga, o mundo corta em cima e embaixo ou ganha faixas dos lados? Hoje, corta.
-- **M17 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
-- **M18 · Em aberto.** Vai dar para jogar com controle?
-- **M19 · Em aberto.** O jogo supôs o que o design não dizia: o uso rápido só aceita o que está na mochila (R41), e a tela aberta pelo botão Fabricar passa a fechar sozinha depois de mostrar um posto (R42). Isso fica assim?
+- **M14 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
+- **M15 · Em aberto.** Vai dar para jogar com controle?
