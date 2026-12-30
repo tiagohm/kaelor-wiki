@@ -2,7 +2,7 @@
 
 Como as páginas são escritas. Este arquivo e as pastas que começam com um sublinhado, `_modelos/` e `_gerador/`, são para quem escreve, e não viram páginas do site.
 
-As decisões por trás dele são DEC-214, DEC-215, DEC-218 a DEC-221 e DEC-223, no `DECISIONS.md` da documentação. O que está marcado com [APROVADO] só muda com o autor. O resto é a forma de trabalhar, e pode ser ajustado.
+As decisões por trás dele são DEC-214, DEC-215, DEC-218 a DEC-221, DEC-223 e DEC-240, no `DECISIONS.md` da documentação. O que está marcado com [APROVADO] só muda com o autor. O resto é a forma de trabalhar, e pode ser ajustado.
 
 ## 1. Para que serve
 
@@ -453,7 +453,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 
 ## 7. Desenhos
 
-São as folhas de arte do próprio jogo, do repositório [kaelor-art](https://github.com/tiagohm/kaelor-art), sem uma cópia aqui: quando o desenho do jogo muda, a página muda junto. Para o caminho funcionar, a pasta dele fica sempre ao lado da do wiki, com o nome `art`, como já é na pasta do jogo.
+São as folhas de arte do próprio jogo, da pasta `art/` dele, sem uma cópia aqui: quando o desenho do jogo muda, a página muda junto na publicação seguinte. Para o caminho funcionar, a pasta do wiki fica sempre dentro da do jogo, ao lado de `art/`. Só vão para o site as folhas que ele mostra.
 
 | O que mostrar      | Como escrever                                                       |
 | ------------------ | ------------------------------------------------------------------- |
@@ -465,7 +465,7 @@ São as folhas de arte do próprio jogo, do repositório [kaelor-art](https://gi
 - O site amplia o desenho sozinho, sem suavizar.
 - O `tamanho` diz quantos pontos o maior lado passa a ter, antes de o site o ampliar. Com `tamanho=16`, um carvalho e uma lebre ficam do tamanho de um ícone de item, que já tem 16. Serve para os desenhos de uma lista ficarem iguais. Ele pode vir sozinho ou com o recorte, em qualquer ordem.
 - Em `imagens/` fica só o que não é arte do jogo, como o desenho de estudo do bosque.
-- No GitHub, as páginas aparecem sem os desenhos, porque a arte está em outro repositório. No site, eles aparecem.
+- No GitHub, as páginas aparecem sem os desenhos, porque a arte está no repositório do jogo, que é privado. No site, eles aparecem.
 
 ## 8. Quando o jogo muda
 
@@ -484,4 +484,4 @@ Requisitos do gerador, que está em [_gerador/](_gerador/README.md):
 - Ter busca por nome e por ID.
 - Avisar quando um link não leva a lugar nenhum ou um número de regra se repete.
 
-O site é publicado sozinho a cada mudança na `main` deste repositório, por `.github/workflows/site.yml`. Se a página usa uma folha de arte nova, o `kaelor-art` sobe primeiro. Se só a arte mudou, o site é publicado pelo botão **Run workflow**, na aba Actions.
+O site só é publicado à mão, pelo botão **Run workflow**, na aba Actions, tenha mudado uma página ou só a arte. O que sobe para a `main` espera por ele. Se a página usa uma folha de arte nova, o commit do jogo que a traz sobe antes.

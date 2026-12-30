@@ -4,7 +4,7 @@ Transforma as páginas do wiki em um site, que abre direto do disco e é publica
 
 ## Como usar
 
-A arte do jogo, `kaelor-art`, precisa estar ao lado da pasta do wiki, com o nome `art`. No jogo, ela já fica aí.
+As folhas de arte são as da pasta `art/` do jogo, e a pasta do wiki precisa estar ao lado dela, dentro da do jogo.
 
 | Comando          | Para que serve                                                |
 | ---------------- | ------------------------------------------------------------- |
@@ -13,6 +13,12 @@ A arte do jogo, `kaelor-art`, precisa estar ao lado da pasta do wiki, com o nome
 | `bun run verify` | Confere formato, lint e testes. Roda antes de cada publicação |
 
 Na pasta do jogo, `bun run wiki` faz o mesmo que `bun run site`.
+
+## Como publicar
+
+A publicação é sempre à mão, por `.github/workflows/site.yml`: o botão **Run workflow**, na aba Actions, ou `gh workflow run site.yml --repo tiagohm/kaelor-wiki`. Ela usa o que já está na `main` dos dois repositórios, o do wiki e o do jogo.
+
+O repositório do jogo é privado, e o workflow baixa dele só a pasta `art/`, com uma chave que só lê. A parte pública dela é uma _deploy key_ do jogo, e a privada, o secret `KAELOR_DEPLOY_KEY` deste repositório.
 
 ## Como funciona
 

@@ -1,7 +1,7 @@
 import { posix } from 'node:path'
 import type { PictureSize } from './png.size'
 
-// A pasta com as folhas de arte do jogo, vista da pasta do wiki: o repositório kaelor-art, que fica sempre ao lado dele.
+// A pasta com as folhas de arte do jogo, vista da pasta do wiki, que fica sempre dentro da do jogo.
 // As páginas usam as folhas de lá, sem uma cópia no wiki (GUIA.md, seção 7).
 export const ART = '../art/'
 

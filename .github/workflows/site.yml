@@ -2,10 +2,7 @@
 name: Site
 
 on:
-    # Uma página ou o gerador que mudam aqui.
-    push:
-        branches: [main]
-    # A arte que muda no kaelor-art: o botão "Run workflow", ou "gh workflow run site.yml --repo tiagohm/kaelor-wiki".
+    # Só à mão: o botão "Run workflow", ou "gh workflow run site.yml --repo tiagohm/kaelor-wiki".
     workflow_dispatch:
 
 # Duas publicações nunca acontecem ao mesmo tempo. A que já começou vai até o fim, e das que esperam só a última fica.
@@ -26,18 +23,23 @@ jobs:
             run:
                 working-directory: wiki/_gerador
         steps:
+            # O repositório do jogo é privado, e dele só vem a pasta "art". KAELOR_DEPLOY_KEY é a parte privada de uma chave de leitura (deploy key)
+            # dele, guardada nos secrets deste repositório. Sem ela, este passo falha dizendo que não achou o repositório.
+            # Vem antes do wiki, porque baixar algo na pasta principal apaga o que já está nela.
+            - name: Baixar a arte do jogo
+              uses: actions/checkout@v7
+              with:
+                  repository: tiagohm/kaelor
+                  ssh-key: ${{ secrets.KAELOR_DEPLOY_KEY }}
+                  sparse-checkout: /art/
+                  sparse-checkout-cone-mode: false
+                  persist-credentials: false
+
+            # O wiki fica ao lado da arte, como na pasta do jogo: é por esse caminho que as páginas chegam a ela.
             - name: Baixar o wiki
               uses: actions/checkout@v7
               with:
                   path: wiki
-                  persist-credentials: false
-
-            # A arte fica sempre ao lado do wiki: é por esse caminho que as páginas chegam a ela.
-            - name: Baixar a arte
-              uses: actions/checkout@v7
-              with:
-                  repository: tiagohm/kaelor-art
-                  path: art
                   persist-credentials: false
 
             - name: Instalar o Bun

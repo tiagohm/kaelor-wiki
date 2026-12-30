@@ -9,9 +9,9 @@ const ART = join(WIKI, '../art')
 // A pasta do site.
 const OUTPUT = join(import.meta.dir, '../dist')
 
-// Sem a arte, o gerador nem carrega, porque as cenas a importam. Um submódulo que ainda não foi baixado é uma pasta vazia.
+// Sem a arte, o gerador nem carrega, porque as cenas a importam.
 if (!(await Bun.file(join(ART, 'package.json')).exists())) {
-    console.error(`A arte não está em ${ART}. No jogo, baixe-a com "git submodule update --init". Fora dele, clone o kaelor-art nessa pasta.`)
+    console.error(`A arte não está em ${ART}. Ela vem com o repositório do jogo: a pasta do wiki precisa ficar dentro da dele, ao lado de "art".`)
     process.exit(1)
 }
 
