@@ -113,18 +113,18 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 
 ## Roadmap
 
-- **M1 · Planejado.** Uma tela de opções, em que se trocam as teclas, se escolhe o tamanho da interface, em 100%, 125% ou 150%, e se desliga o número do dano.
-- **M2 · Planejado.** Esc, sem nenhuma tela aberta, abre o menu.
-- **M3 · Planejado.** Duas telas novas: as habilidades, na tecla K, e o livro de descobertas, na L. Duas habilidades de criação, nas teclas 7 e 8.
-- **M4 · Planejado.** Telas para o baú, a negociação, a conversa e o encantamento.
-- **M5 · Planejado.** Parar o ponteiro sobre qualquer símbolo mostra o nome dele e uma frase curta.
-- **M6 · Planejado.** O frio, o calor, os efeitos de luta e os benefícios de uma refeição também aparecem junto das barras.
-- **M7 · Planejado.** A pouca vida e um nível novo têm som próprio.
-- **M8 · Planejado.** Jogando com amigos, os companheiros aparecem no alto, à esquerda, que por isso fica vazio.
-- **M9 · Planejado.** Painéis menores, de couro, madeira e bronze. O que se escolhe aparece em uma ficha dentro do painel, e a caixa ao lado (R40) sai.
-- **M10 · Planejado.** A barra do centro só mostra os lugares das habilidades já aprendidas (R21). O atalho do personagem (R22) vira o retrato dele, junto das barras. A ficha (R58) deixa de repetir as três barras e ganha os números de luta.
-- **M11 · Planejado.** Na mochila, dois cliques fazem a ação principal do item, e arrastar o leva ao corpo, ao cinto, ao chão ou ao uso rápido, que sai do painel (R41). Ícones filtram por tipo.
-- **M12 · Planejado.** No posto, uma grade de ícones com uma ficha só. A tecla B abre a tela do que se faz sem posto (R42).
-- **M13 · Planejado.** Símbolos no lugar das palavras, nas etiquetas (R24), no que o personagem obtém (R27), na pausa (R35) e na lista do quadrado (R46).
+- **M1 · Aprovado.** Painéis menores, de couro, madeira e bronze. O que se escolhe aparece em uma ficha dentro do painel, e a caixa ao lado (R40) sai.
+- **M2 · Aprovado.** A barra do centro só mostra os lugares das habilidades já aprendidas (R21). O atalho do personagem (R22) vira o retrato dele, junto das barras. A ficha (R58) deixa de repetir as três barras e ganha os números de luta.
+- **M3 · Aprovado.** Na mochila, dois cliques fazem a ação principal do item, e arrastar o leva ao corpo, ao cinto, ao chão ou ao uso rápido, que sai do painel (R41). Ícones filtram por tipo.
+- **M4 · Aprovado.** No posto, uma grade de ícones com uma ficha só. A tecla B abre a tela do que se faz sem posto (R42).
+- **M5 · Aprovado.** Símbolos no lugar das palavras, nas etiquetas (R24), no que o personagem obtém (R27), na pausa (R35) e na lista do quadrado (R46).
+- **M6 · Planejado.** Uma tela de opções, em que se trocam as teclas, se escolhe o tamanho da interface, em 100%, 125% ou 150%, e se desliga o número do dano.
+- **M7 · Planejado.** Esc, sem nenhuma tela aberta, abre o menu.
+- **M8 · Planejado.** Duas telas novas: as habilidades, na tecla K, e o livro de descobertas, na L. Duas habilidades de criação, nas teclas 7 e 8.
+- **M9 · Planejado.** Telas para o baú, a negociação, a conversa e o encantamento.
+- **M10 · Planejado.** Parar o ponteiro sobre qualquer símbolo mostra o nome dele e uma frase curta.
+- **M11 · Planejado.** O frio, o calor, os efeitos de luta e os benefícios de uma refeição também aparecem junto das barras.
+- **M12 · Planejado.** A pouca vida e um nível novo têm som próprio.
+- **M13 · Planejado.** Jogando com amigos, os companheiros aparecem no alto, à esquerda, que por isso fica vazio.
 - **M14 · Planejado.** Uma barra mostra quanta vida tem uma criatura ferida.
 - **M15 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
