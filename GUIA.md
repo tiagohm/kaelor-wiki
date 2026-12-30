@@ -2,13 +2,13 @@
 
 Como as páginas são escritas. Este arquivo e as pastas que começam com um sublinhado, `_modelos/` e `_gerador/`, são para quem escreve, e não viram páginas do site.
 
-As decisões por trás dele são DEC-214, DEC-215, DEC-218 a DEC-221, DEC-223 e DEC-240, no `DECISIONS.md` da documentação. O que está marcado com [APROVADO] só muda com o autor. O resto é a forma de trabalhar, e pode ser ajustado.
+As decisões por trás dele são DEC-214, DEC-215, DEC-218 a DEC-221, DEC-223 e DEC-240, na documentação antiga do jogo, que está arquivada. O que está marcado com [APROVADO] só muda com o autor. O resto é a forma de trabalhar, e pode ser ajustado.
 
 ## 1. Para que serve
 
-**[APROVADO]** O wiki descreve o mundo para quem joga e é a referência do código para tudo o que é do mundo. `docs/` fica só com o que é técnico.
+**[APROVADO]** O wiki descreve o mundo para quem joga e é a referência do código para tudo o que é do mundo. O repositório do jogo guarda, em `docs/`, só a arquitetura, o design que ainda não foi feito e as regras futuras.
 
-**[APROVADO]** Enquanto uma página diz `texto: rascunho`, ainda vale o documento de `docs/`. Quando o autor a aprova, ela passa a `texto: em vigor`, e a ficha antiga vira um link para ela. Assim, cada regra tem sempre um só dono.
+**[APROVADO]** Enquanto uma página diz `texto: rascunho`, ainda vale o que está em `docs/`. Quando o autor a aprova, ela passa a `texto: em vigor`, e a regra sai de lá. Assim, cada regra tem sempre um só dono.
 
 ## 2. A página
 
@@ -58,7 +58,7 @@ Os modelos: [criatura](_modelos/criatura.md), [item](_modelos/item.md), [planta 
 - Por isso, só a própria página cita uma linha do Roadmap pelo número. O código não a cita. `docs/` e este guia dizem a página e a palavra Roadmap.
 - Ao citar algo que ainda não tem página, escreva o nome e o ID, como carne com frutas (ITE-026).
 
-Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md`, seção 4:
+Identificadores criados com o wiki. Os próximos livres estão em `docs/RULES.md`, na seção 1:
 
 | ID      | Nome                        | ID      | Nome                   |
 | ------- | --------------------------- | ------- | ---------------------- |
@@ -432,7 +432,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 - Uma mudança já decidida em uma regra fica aqui até o jogo a ter. O texto continua a dizer como o jogo é hoje.
 - Uma linha que fica pronta sai daqui e vira uma regra, com o próximo número R livre, ou muda o texto da regra de que ela trata.
 - Só o autor muda uma linha para Aprovado ou Planejado.
-- O que é recusado sai da página e fica registrado em `REJECTED_IDEAS.md`, com o motivo.
+- O que é recusado sai da página, e a mensagem do commit diz o motivo.
 - Um valor que o jogo usa sem o design ter dito fica no texto, porque é verdade, e ganha uma linha Em aberto.
 
 ## 5. Receitas e segredos
