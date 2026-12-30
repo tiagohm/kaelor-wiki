@@ -38,7 +38,7 @@ Você vê a tela inteira, menos o que uma montanha esconde. O que está fora del
 | Alto       | 17 quadrados      | 18    | 21     | 25     |
 | Muito alto | 21 quadrados      | 22    | 26     | 30     |
 
-- **R10.** O som aparece como um **sinal na borda da tela**, do lado de onde vem, com um símbolo que diz o que é. Uma onda é longe, duas, a meio caminho, e três, perto. Ele não mostra o lugar exato.
+- **R10.** O som aparece como um **sinal na borda da tela**, do lado de onde vem, com um símbolo que diz o que é. Com um painel aberto desse lado, ele fica na borda do painel. Uma onda é longe, duas, a meio caminho, e três, perto. Ele não mostra o lugar exato.
 - **R11.** Aparecem no máximo três sinais, os dos sons mais fortes. Dois sons do mesmo lado viram um só. O sinal some pouco mais de 1 segundo depois do último ruído.
 - **R12.** Quem você está vendo não tem sinal. Quem está atrás de uma montanha tem: ela esconde, mas não abafa o som.
 

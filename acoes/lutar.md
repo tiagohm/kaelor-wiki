@@ -31,6 +31,7 @@ Um golpe por toque, só contra o que está à frente. Vence quem golpeia na hora
 - **R6.** Cada ponto de Sentidos acima de 5 soma 1 acerto em cada 100. Cada ponto de Destreza acima de 5 faz o inimigo errar 1 a mais em cada 100.
 - **R7.** Ninguém erra três golpes seguidos no mesmo alvo. Cair e voltar à luta não recomeça a conta. Golpear outro alvo, sim.
 - **R8.** O **ataque forte** não erra por sorte. Ele demora 1 segundo, marca no chão os quadrados que vai atingir, e só erra se o alvo sair dali. Se o que barrava a linha sai, como uma árvore cortada, a marca cresce na hora. É assim a rolada do [carrapicho](../criaturas/carrapicho.md).
+- **R30.** Os seus golpes comuns são sempre rápidos. Só um golpe de habilidade, como o da [Investida](../habilidades/investida.md), conta como ataque forte.
 
 ## Abertura
 

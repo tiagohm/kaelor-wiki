@@ -29,6 +29,7 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 | Agressivo    | Para, avisa e ataca                               | O [carrapicho](../criaturas/carrapicho.md) |
 
 - **R3.** O perigo de uma espécie vai de 1 a 5, e uma presa pode não ter nenhum. Ele nunca muda: nada fica mais forte quando você sobe de nível.
+- **R24.** Uma criatura tem vida, mas não tem atributos nem mana. A página de cada uma diz quanto ela aguenta e, se ataca, quanto fere.
 
 ## Como ela percebe você
 

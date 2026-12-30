@@ -33,6 +33,7 @@ Só o peso limita o que se leva na mochila. O que está no corpo e no cinto não
 - **R7.** Hoje há o que usar na **mão principal**, que é a da arma, e no **corpo**, que é o da roupa ou armadura.
 - **R8.** A peça do corpo dá metade da proteção de uma armadura completa.
 - **R9.** Todo personagem começa com a [roupa simples](../itens/roupa-simples.md) no corpo, a [faca](../itens/faca-simples.md) na mão, e o [machado](../itens/machado-simples.md) e a [picareta](../itens/picareta-simples.md) no cinto.
+- **R15.** O personagem aparece com a roupa que veste e com o que tem na mão. Enquanto trabalha com uma ferramenta do cinto, é ela que aparece.
 
 ## Situações comuns
 

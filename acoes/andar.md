@@ -38,7 +38,8 @@ As criaturas usam as mesmas velocidades. Quem anda a 150 acompanha uma pessoa qu
 
 ## Como se anda
 
-- **R5.** Dois seres não ocupam o mesmo quadrado.
+- **R5.** Dois seres não ocupam o mesmo quadrado, nem trocam de lugar.
+- **R13.** Se dois querem o mesmo quadrado, entra quem começou o passo antes. No empate, você.
 - **R6.** Um passo iniciado vai até o fim, e o quadrado de destino já é de quem o começou.
 - **R7.** Com o personagem parado, um toque em outra direção só o vira. Segurar a tecla por 0,12 segundo o faz andar.
 - **R8.** Segurar a direção faz andar sem parar. Uma nova direção vale a partir do próximo quadrado.

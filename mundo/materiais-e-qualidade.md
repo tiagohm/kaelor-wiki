@@ -44,6 +44,8 @@ Todo material é de uma família, e todo item tem uma qualidade, de 1 a 5. Por e
 | Material principal de uma receita   | A qualidade do que se fabrica, como diz [Fabricar](../acoes/fabricar.md)                               |
 | Material que se colhe ou se cozinha | Quanto ele ensina, como diz [Atributos, nível e perícias](../personagem/atributos-nivel-e-pericias.md) |
 
+- **R7.** Dois itens com o mesmo nome e a mesma qualidade são iguais. Não há bônus sorteados.
+
 ## O que dura
 
 - **R5.** Nada estraga com o tempo: nem a comida, nem o que fica no chão.

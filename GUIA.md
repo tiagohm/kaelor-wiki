@@ -195,6 +195,10 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | Quanto cada comida sacia                            | SIS-08 R9 e R10              | ITE-013 R1, ITE-012 R1, ITE-026 R1        |
 | A qualidade do que se fabrica                       | SIS-27 R4                    | ACO-003 R11                               |
 | A ferramenta de cada qualidade                      | SIS-27 R3                    | Roadmap de ACO-002                        |
+| Dois querem o mesmo quadrado                        | SIS-01, casos-limite         | ACO-001 R13                               |
+| Os golpes comuns são rápidos                        | SIS-03 R15                   | ACO-004 R30                               |
+| O equipamento aparece no personagem                 | SIS-06 R30                   | ACO-006 R15                               |
+| Experimentar o que já se conhece                    | SIS-07, casos-limite         | OBJ-001 R4                                |
 | Qualquer material do grupo serve                    | SIS-27 R27                   | ACO-003 R2                                |
 
 ### Números antigos do personagem
@@ -299,8 +303,20 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | Pontos de pesca                            | SIS-18 R17 e R18            | Roadmap de MUN-003                                         |
 | Criaturas da água                          | SIS-18 R23                  | Roadmap de MUN-003                                         |
 | Quem não sabe nadar                        | SIS-18 R24                  | MUN-003 R9                                                 |
+| O mundo ocupa a janela inteira             | SIS-30 R1 e casos-limite    | TEL-001 R52                                                |
+| Cada coisa tem um só lugar                 | SIS-30 R2                   | TEL-001 R53 e Roadmap                                      |
+| A cor nunca é o único sinal                | SIS-30 R5                   | TEL-001 R54                                                |
+| O mesmo nome em todas as telas             | SIS-30 R6                   | TEL-001 R57                                                |
+| Onde as teclas aparecem                    | SIS-30 R15                  | TEL-001 R56                                                |
+| O que o dourado mostra                     | SIS-30 R25                  | TEL-001 R55                                                |
+| Muitas etiquetas ao mesmo tempo            | SIS-30, casos-limite        | TEL-001 R24                                                |
+| Um painel aberto do lado do som            | SIS-30, casos-limite        | MUN-002 R10                                                |
+| A ficha do personagem                      | SIS-02 e SIS-04, seção 7    | TEL-001 R58 e Roadmap                                      |
+| O peso na mochila                          | SIS-06, seção 7             | TEL-001 R59                                                |
+| O que o recurso dá, no aviso               | SIS-07, seção 7             | TEL-001 R18                                                |
+| Comparar antes de fabricar                 | SIS-07, seção 7             | TEL-001 R60                                                |
 | Cada coisa aparece onde acontece           | SIS-30 R4                   | TEL-001 R26 a R29                                          |
-| Explicar cada símbolo                      | SIS-30 R7                   | TEL-001 R15 e Roadmap                                      |
+| Explicar cada símbolo                      | SIS-30 R7                   | TEL-001 R15, R58 e Roadmap                                 |
 | O que cada lugar da barra mostra           | SIS-30 R8 e R9              | TEL-001 R21                                                |
 | Os pontos que faltam distribuir            | SIS-30 R10                  | TEL-001 R22                                                |
 | O lugar dos companheiros                   | SIS-30 R11                  | Roadmap de TEL-001                                         |
@@ -345,6 +361,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | Nada muda em pausa nem com o jogo fechado  | SIS-25 R20                  | MUN-001 R4                                                 |
 | Dormir conta como estar longe              | SIS-25 R21                  | Roadmap de MUN-004                                         |
 | O que você larga fica no chão              | SIS-27 R13                  | MUN-004 R8                                                 |
+| Criaturas não têm atributos nem mana       | SIS-02 R25                  | MUN-005 R24                                                |
 | Animal e monstro                           | SIS-09 R1                   | MUN-005 R1                                                 |
 | O temperamento                             | SIS-09 R3                   | MUN-005 R2 e Roadmap                                       |
 | A fome muda o predador                     | SIS-09 R4                   | Roadmap de MUN-005                                         |
@@ -384,8 +401,10 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 | A árvore de corte                          | SIS-21 R2                   | PLA-001, quadro                                            |
 | A pedra não volta                          | SIS-21 R22                  | PLA-005 R5                                                 |
 | Uma planta nasce no lugar da outra         | SIS-21 R8, R10 e R11        | MUN-004 R17 e R19, PLA-001 R6 e R7, PLA-003 R5, PLA-004 R5 |
+| A planta sem lugar onde nascer             | SIS-21, casos-limite        | MUN-004 R26                                                |
 | Os frutos voltam                           | SIS-21 R9                   | PLA-002 R6                                                 |
 | As barras ficam à vista                    | SIS-30 R18                  | TEL-001 R20 a R23 e R36                                    |
+| Itens de mesmo nome e qualidade são iguais | SIS-06 R23                  | MUN-006 R7                                                 |
 | As famílias de material                    | SIS-27 R1                   | MUN-006 R1 e Roadmap                                       |
 | A qualidade                                | SIS-27 R2                   | MUN-006 R3, R4 e Roadmap                                   |
 | Materiais que contam como um só            | SIS-27 R26 e R28            | Roadmap de MUN-006                                         |
