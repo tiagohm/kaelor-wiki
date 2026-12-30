@@ -43,7 +43,7 @@ Clareiras cheias de vida, com carvalhos espaçados e uma lagoa. É onde todo per
 | [Lebre](../criaturas/lebre.md)           | Em volta das tocas, nas clareiras                  | Nenhum |
 | [Carrapicho](../criaturas/carrapicho.md) | Na relva, perto de um pedregulho e longe do começo | 1      |
 
-- **R4.** Por enquanto, todo mundo novo tem o mesmo mapa, de 64 por 40 quadrados, com 6 lebres e 3 carrapichos. O que se colhe e se caça volta aos poucos, como diz [O mundo guardado](o-mundo-guardado.md). O pedregulho quebrado, não.
+- **R4.** Por enquanto, todo mundo novo tem o mesmo mapa, de 64 por 40 quadrados, com 256 carvalhos, 18 urtigas, 12 sálvias, 6 lebres e 3 carrapichos. O que se colhe e se caça volta aos poucos, como diz [O mundo guardado](o-mundo-guardado.md). O pedregulho quebrado, não.
 
 ## O que muda com a hora
 

@@ -35,6 +35,7 @@ O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem
 
 - **R4.** Urtigas, sálvias, tocos, tocas, corpos e coisas no chão não barram ninguém.
 - **R5.** Dois obstáculos que se tocam pelo canto fecham a passagem, porque não se anda na diagonal.
+- **R12.** A montanha é feita de rochas, com picos no meio. O desenho dela quase não passa dos quadrados que ela ocupa, e não esconde quem está junto dela.
 
 ## Água
 

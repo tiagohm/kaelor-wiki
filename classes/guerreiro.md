@@ -24,6 +24,7 @@ Luta de perto e não recua: um ataque comum não interrompe o golpe que ele prep
 | ----- | -------- | ----- | ------------ | -------- |
 | 7     | 5        | 6     | 3            | 4        |
 
+- **R8.** Todo personagem novo é um Guerreiro. Ainda não se escolhe a classe.
 - **R1.** Ele começa com esses valores. O 5 é o de uma pessoa comum: ele é mais forte e resistente, e pior com magia e com o que se ouve ao longe. O que cada atributo muda está em [Atributos, nível e perícias](../personagem/atributos-nivel-e-pericias.md).
 - **R2.** A vida e a mana do quadro já contam o Vigor e a Inteligência dele. Com 5 nos dois, seriam 120 e 60.
 

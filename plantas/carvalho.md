@@ -24,6 +24,7 @@ A árvore mais comum do bosque, e a única fonte de madeira por enquanto.
 ## Onde nasce
 
 - **R1.** Em todo o [bosque](../mundo/bosque.md), sobre a relva.
+- **R8.** Tem o dobro da altura de uma pessoa. O tronco ocupa um quadrado só, e a copa, com dois de largura, cobre o que está logo atrás, como explica a página [Ver, ouvir e o mapa](../mundo/ver-ouvir-e-o-mapa.md).
 
 ## Como cortar
 

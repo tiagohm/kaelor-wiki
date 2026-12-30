@@ -19,7 +19,7 @@ Você vê a tela inteira, menos o que uma montanha esconde. O que está fora del
 ## Ver
 
 - **R1.** Vê-se igual para todos os lados e em todas as horas. Não é preciso estar virado para o que se vê.
-- **R2.** **Montanhas escondem** o que está atrás. Delas aparecem a beira e mais 2 quadrados para dentro.
+- **R2.** **Montanhas escondem** o que está atrás. Delas aparecem a beira e mais 2 quadrados para dentro, contados igual para os lados e pelos cantos.
 - **R3.** Árvores, pedregulhos e água não escondem nada.
 - **R4.** Vale para os dois lados: a montanha que esconde uma criatura de você também esconde você dela.
 - **R5.** Uma criatura ou uma coisa no chão que sai da sua vista some da tela na hora.

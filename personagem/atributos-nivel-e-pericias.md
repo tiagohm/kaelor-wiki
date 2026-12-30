@@ -72,6 +72,7 @@ O que faz um personagem crescer. O nível vem da luta e da descoberta, e as per�
 | **R23.** Plantas       | Cada unidade colhida                                            | A rapidez, e às vezes 1 unidade a mais ([Coletar](../acoes/coletar.md))     |
 | **R24.** Cozinha       | Cada material gasto em uma refeição                             | A rapidez, e às vezes 1 material poupado ([Fabricar](../acoes/fabricar.md)) |
 
+- **R27.** Por enquanto, só há essas três. Cortar, quebrar, abrir corpos, fabricar o que não é refeição e lutar com uma arma leve ou de mãos vazias não treinam nenhuma perícia, nem melhoram com uma.
 - **R25.** Um uso vale de 1 a 5 pontos, conforme o perigo da criatura ou a qualidade do material. O primeiro grau custa 2 pontos, e cada grau seguinte custa um décimo de ponto a mais.
 - **R26.** Quanto maior o grau, mais difícil precisa ser o que ensina. Vale o perigo da criatura, nas armas, e a qualidade do material, nas outras:
 

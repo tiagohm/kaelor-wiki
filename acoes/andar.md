@@ -38,6 +38,7 @@ As criaturas usam as mesmas velocidades. Quem anda a 150 acompanha uma pessoa qu
 
 ## Como se anda
 
+- **R14.** Anda-se em quatro direções: para cima, para baixo, para a esquerda e para a direita. Não há passo na diagonal: o quadrado que toca o seu só pelo canto fica a dois passos.
 - **R5.** Dois seres não ocupam o mesmo quadrado, nem trocam de lugar.
 - **R13.** Se dois querem o mesmo quadrado, entra quem começou o passo antes. No empate, você.
 - **R6.** Um passo iniciado vai até o fim, e o quadrado de destino já é de quem o começou.
