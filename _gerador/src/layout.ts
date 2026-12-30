@@ -1,5 +1,5 @@
 import { SCENES } from './browser'
-import { portraitScale } from './drawing'
+import { portraitScale, type Drawing } from './drawing'
 import { HOME, addressOf, slugOf, type Library } from './library'
 import { html, type Markup } from './markup'
 import type { WikiPage } from './page'
@@ -18,8 +18,8 @@ export const ASSETS = { style: 'style.css', pages: 'pages.js', search: 'search.j
 export interface WrittenPage {
     // O arquivo HTML inteiro.
     readonly text: string
-    // Os desenhos que ela mostra, pelo caminho visto da pasta do wiki.
-    readonly pictures: ReadonlySet<string>
+    // Os desenhos que ela mostra, pelo caminho de cada um dentro do site.
+    readonly pictures: ReadonlyMap<string, Drawing>
 }
 
 // Uma data como "2026-12-28", escrita como "28/12/2026".

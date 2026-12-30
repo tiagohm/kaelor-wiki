@@ -98,9 +98,29 @@ describe('endereço de um desenho (GUIA.md, seção 7)', () => {
 })
 
 describe('lugar de um desenho no site', () => {
-    test('as folhas do jogo vão para uma pasta delas, e as imagens do wiki ficam onde estão', () => {
-        expect(publishedPath(`${ART}carvalho.png`)).toBe('arte/carvalho.png')
-        expect(publishedPath('imagens/bosque.png')).toBe('imagens/bosque.png')
+    // O caminho no site de um desenho escrito em uma página.
+    const placed = (source: string): string => {
+        // O desenho lido.
+        const drawing = read(source)
+        if ('problem' in drawing) throw new Error(drawing.problem)
+        return publishedPath(drawing)
+    }
+
+    test('os da arte do jogo vão para uma pasta deles, e as imagens do wiki ficam onde estão', () => {
+        expect(placed('../../art/carvalho.png')).toBe('arte/carvalho.png')
+        expect(placed('../imagens/bosque.png')).toBe('imagens/bosque.png')
+    })
+
+    test('cada pedaço tem o próprio arquivo, e o tamanho em que ele aparece não faz outro', () => {
+        expect(placed('../../art/carvalho.png?recorte=7,13,35,30')).toBe('arte/carvalho.7-13-35-30.png')
+        expect(placed('../../art/carvalho.png?recorte=7,13,35,30&tamanho=16')).toBe('arte/carvalho.7-13-35-30.png')
+        expect(placed('../../art/carvalho.png?recorte=0,0,96,63')).toBe('arte/carvalho.0-0-96-63.png')
+        expect(placed('../../art/carvalho.png?recorte=0,0,95,64')).toBe('arte/carvalho.0-0-95-64.png')
+        expect(placed('../imagens/bosque.png?recorte=0,0,8,8')).toBe('imagens/bosque.0-0-8-8.png')
+    })
+
+    test('um recorte do tamanho da imagem é a imagem inteira', () => {
+        expect(placed('../../art/carvalho.png?recorte=0,0,96,64')).toBe('arte/carvalho.png')
     })
 })
 

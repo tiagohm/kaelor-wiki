@@ -26,7 +26,9 @@ describe('site do wiki (GUIA.md, seção 9)', () => {
             SIZES,
         )
         expect([...files.keys()].toSorted()).toEqual(['criaturas/lebre.html', 'index.html', 'pages.js'])
-        expect([...pictures]).toEqual([['arte/lebre.png', `${ART}lebre.png`]])
+        expect([...pictures]).toEqual([
+            ['arte/lebre.0-0-32-32.png', { path: `${ART}lebre.png`, sheet: { width: 32, height: 128 }, left: 0, top: 0, width: 32, height: 32 }],
+        ])
         expect(problems).toEqual([])
     })
 

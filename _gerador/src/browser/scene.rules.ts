@@ -8,6 +8,12 @@ export interface Cell {
     readonly column: number
 }
 
+// Lado da célula de uma criatura e a linha da folha em que ela olha para a direita (SPRITES/criaturas, seção 1).
+export const CREATURE = { size: 32, row: 2 } as const
+
+// Quantas variações a relva tem.
+export const GRASS_KINDS = 6
+
 // Uma coisa parada na cena.
 export interface Prop extends Cell {
     // Coluna do quadrado, contada do centro da cena.
@@ -79,9 +85,9 @@ export function stillPose({ steps, still }: Scene): Pose {
     return { step: steps[still], x: steps[still].from, frame: 0 }
 }
 
-// A variação da relva de um quadrado, de 0 a 5. As que têm flores e pedras são mais raras que as lisas.
+// A variação da relva de um quadrado, a partir de zero. As que têm flores e pedras são mais raras que as lisas.
 export function grassAt(x: number, y: number): number {
     // Um número que parece solto, mas é sempre o mesmo para o quadrado.
     const mixed = (x * 37 + y * 91 + x * y * 13) % 23
-    return mixed < 6 ? mixed : mixed % 2
+    return mixed < GRASS_KINDS ? mixed : mixed % 2
 }

@@ -1,5 +1,5 @@
 import type { SearchEntry } from './browser'
-import { publishedPath } from './drawing'
+import type { Drawing } from './drawing'
 import { ASSETS, writePage } from './layout'
 import { HOME, Library, addressOf } from './library'
 import { parsePage } from './page'
@@ -9,8 +9,8 @@ import type { PictureSize } from './png.size'
 export interface Site {
     // O texto de cada arquivo, pelo caminho dele dentro do site.
     readonly files: ReadonlyMap<string, string>
-    // Os desenhos que alguma página mostra: o caminho de cada um dentro do site e o do arquivo dele, visto da pasta do wiki.
-    readonly pictures: ReadonlyMap<string, string>
+    // Os desenhos que alguma página mostra, pelo caminho de cada um dentro do site.
+    readonly pictures: ReadonlyMap<string, Drawing>
     // O que está errado nas páginas, com o arquivo de cada problema.
     readonly problems: readonly string[]
 }
@@ -36,7 +36,7 @@ export function buildSite(sources: ReadonlyMap<string, string>, sizes: ReadonlyM
     // Os problemas achados.
     const problems: string[] = []
     // Os desenhos usados.
-    const pictures = new Map<string, string>()
+    const pictures = new Map<string, Drawing>()
     // Os arquivos prontos.
     const files = new Map<string, string>()
 
@@ -54,7 +54,7 @@ export function buildSite(sources: ReadonlyMap<string, string>, sizes: ReadonlyM
         // A página pronta.
         const written = writePage(page, library, report)
         files.set(addressOf(HOME, page.path), written.text)
-        for (const picture of written.pictures) pictures.set(publishedPath(picture), picture)
+        for (const [path, drawing] of written.pictures) pictures.set(path, drawing)
     }
 
     // O que a busca sabe de cada página.

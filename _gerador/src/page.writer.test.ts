@@ -36,7 +36,7 @@ interface Written {
     readonly text: string
     // Os problemas avisados.
     readonly problems: readonly string[]
-    // Os desenhos usados.
+    // Os desenhos usados, pelo caminho no site.
     readonly used: readonly string[]
 }
 
@@ -49,7 +49,7 @@ function write(source: string, path = 'criaturas/lebre.md'): Written {
     const problems: string[] = []
     // Quem escreve a página.
     const writer = new PageWriter(page, LIBRARY, (problem) => problems.push(problem))
-    return { text: writer.block(source).text, problems, used: [...writer.used] }
+    return { text: writer.block(source).text, problems, used: [...writer.used.keys()] }
 }
 
 // Os endereços a que os links de um texto levam, na ordem.
@@ -197,34 +197,30 @@ describe('receitas e segredos (GUIA.md, seção 5)', () => {
 })
 
 describe('desenhos', () => {
-    test('no meio do texto, um pedaço de uma folha do jogo aparece ampliado, com o resto dela para fora da janela', () => {
+    test('no meio do texto, um pedaço de uma folha do jogo aparece ampliado', () => {
         // A segunda figura da folha, sem as beiras vazias dela.
         const { text, used, problems } = write('![Uma & outra](../../art/lebre.png?recorte=0,32,30,20)')
         expect(problems).toEqual([])
-        expect(used).toEqual([`${ART}lebre.png`])
-        expect(text).toContain('style="width:120px;height:80px"')
-        expect(text).toContain('src="../arte/lebre.png" width="128" height="512" style="margin:-128px 0 0 0px" alt="Uma &amp; outra"')
+        expect(used).toEqual(['arte/lebre.0-32-30-20.png'])
+        expect(text).toBe('<p><img src="../arte/lebre.0-32-30-20.png" width="120" height="80" alt="Uma &amp; outra" /></p>')
     })
 
-    test('com um tamanho, a janela e a folha dentro dela seguem a mesma ampliação', () => {
+    test('com um tamanho, o pedaço fica com ele no maior lado', () => {
         // A segunda figura da folha, que tem 32 pontos de lado, no tamanho de um ícone de 16.
         const { text, problems } = write('![Uma](../../art/lebre.png?tamanho=16&recorte=0,32,32,32)')
         expect(problems).toEqual([])
-        expect(text).toContain('style="width:64px;height:64px"')
-        expect(text).toContain('src="../arte/lebre.png" width="64" height="256" style="margin:-64px 0 0 0px" alt="Uma"')
+        expect(text).toContain('src="../arte/lebre.0-32-32-32.png" width="64" height="64" alt="Uma"')
     })
 
     test('uma ampliação que não é inteira fica com até três casas', () => {
-        expect(write('![Uma](../../art/lebre.png?recorte=1,2,30,20&tamanho=16)').text).toContain(
-            '<span class="drawing" style="width:64px;height:42.667px"><img src="../arte/lebre.png" width="68.267" height="273.067" style="margin:-4.267px 0 0 -2.133px"',
-        )
+        expect(write('![Uma](../../art/lebre.png?recorte=1,2,30,20&tamanho=16)').text).toContain('src="../arte/lebre.1-2-30-20.png" width="64" height="42.667"')
     })
 
     test('um tamanho errado é avisado', () => {
         expect(write('![L](../../art/lebre.png?tamanho=0)')).toMatchObject({ text: '<p>L</p>', problems: [expect.stringContaining('tamanho=pontos')] })
     })
 
-    test('uma imagem inteira não precisa de janela', () => {
+    test('uma imagem inteira do wiki aparece no tamanho dela', () => {
         expect(write('![B](../imagens/bosque.png)').text).toBe('<p><img src="../imagens/bosque.png" width="1280" height="720" alt="B" /></p>')
     })
 
@@ -249,7 +245,7 @@ describe('desenhos', () => {
             '| A | B |\n| --- | --- |\n| [Lebre](../criaturas/lebre.md) | 1 |\n| [Bosque](bosque.md) | 1 |\n| A [lebre](../criaturas/lebre.md) | 1 |',
             'mundo/bosque.md',
         )
-        expect(used).toEqual([`${ART}lebre.png`])
+        expect(used).toEqual(['arte/lebre.0-64-32-32.png'])
         expect(text.match(/<img/g)).toHaveLength(1)
     })
 })

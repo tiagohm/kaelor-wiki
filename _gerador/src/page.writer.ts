@@ -37,8 +37,8 @@ function hasAnchor({ rules, body }: WikiPage, anchor: string): boolean {
 
 // Transforma em HTML os textos em Markdown de uma página, com os links, os números das regras e os status do Roadmap.
 export class PageWriter {
-    // Os desenhos que a página usou, pelo caminho.
-    readonly used = new Set<string>()
+    // Os desenhos que a página usou, pelo caminho de cada um dentro do site.
+    readonly used = new Map<string, Drawing>()
     // A página dos textos.
     readonly #page: WikiPage
     // As outras páginas, para os links.
@@ -90,20 +90,14 @@ export class PageWriter {
         return undefined
     }
 
-    // A imagem de um desenho, ampliada tantas vezes. A de um pedaço fica em uma janela do tamanho dele, com o resto da folha escondido em volta.
+    // A imagem de um desenho, ampliada tantas vezes.
     image(alt: string | Markup, drawing: Drawing, scale: number): Markup {
-        // O que é do desenho.
-        const { path, sheet, left, top, width, height } = drawing
-        this.used.add(path)
-        // O endereço da imagem no site.
-        const address = addressOf(this.#page.path, publishedPath(path))
-        // A imagem inteira, já ampliada.
-        const [whole, tall] = [pixels(sheet.width * scale), pixels(sheet.height * scale)]
-        if (width === sheet.width && height === sheet.height) return html`<img src="${address}" width="${whole}" height="${tall}" alt="${alt}" />`
-        // O tamanho da janela, e quanto a folha anda para trás dela.
-        const frame = `width:${pixels(width * scale)}px;height:${pixels(height * scale)}px`
-        const shift = `margin:${pixels(-top * scale)}px 0 0 ${pixels(-left * scale)}px`
-        return html`<span class="drawing" style="${frame}"><img src="${address}" width="${whole}" height="${tall}" style="${shift}" alt="${alt}" /></span>`
+        // O caminho dela no site.
+        const path = publishedPath(drawing)
+        this.used.set(path, drawing)
+        // O tamanho em que ela aparece.
+        const [width, height] = [pixels(drawing.width * scale), pixels(drawing.height * scale)]
+        return html`<img src="${addressOf(this.#page.path, path)}" width="${width}" height="${height}" alt="${alt}" />`
     }
 
     // O HTML de um trecho sem partes escondidas. Nenhuma outra marcação em HTML vale nas páginas: ela aparece como texto, e é avisada.

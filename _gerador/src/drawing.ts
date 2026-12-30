@@ -1,11 +1,12 @@
 import { posix } from 'node:path'
+import type { Piece } from './png.crop'
 import type { PictureSize } from './png.size'
 
 // A pasta com as folhas de arte do jogo, vista da pasta do wiki, que fica sempre dentro da do jogo.
 // As páginas usam as folhas de lá, sem uma cópia no wiki (GUIA.md, seção 7).
 export const ART = '../art/'
 
-// A pasta do site com as folhas de arte que ele usa.
+// A pasta do site com o que ele usa das folhas de arte.
 const PUBLISHED_ART = 'arte/'
 
 // O pedaço de um desenho que aparece, escrito depois do caminho dele: a coluna, a linha, a largura e a altura, em pontos da imagem.
@@ -27,19 +28,11 @@ const ICON = 48
 const TEXT_SCALE = 4
 
 // Um desenho pronto para ser mostrado: a imagem e o pedaço dela que aparece.
-export interface Drawing {
+export interface Drawing extends Piece {
     // Caminho da imagem, visto da pasta do wiki.
     readonly path: string
     // Tamanho da imagem inteira.
     readonly sheet: PictureSize
-    // Onde o pedaço começa, em pontos da imagem.
-    readonly left: number
-    // O mesmo, na vertical.
-    readonly top: number
-    // Largura do pedaço.
-    readonly width: number
-    // Altura do pedaço.
-    readonly height: number
     // Quantos pontos o maior lado do pedaço passa a ter, quando a página diz. Sem isto, tem os da imagem.
     readonly size?: number
 }
@@ -86,9 +79,19 @@ export function readDrawing(from: string, source: string, sizes: ReadonlyMap<str
     return { path, sheet, left, top, width, height, ...(size && { size: Number(size[1]) }) }
 }
 
-// O caminho de uma imagem dentro do site. As folhas de arte ficam em uma pasta só delas, e as imagens do wiki, no mesmo lugar em que estão nele.
-export function publishedPath(path: string): string {
-    return path.startsWith(ART) ? PUBLISHED_ART + path.slice(ART.length) : path
+// Se um desenho mostra a imagem inteira.
+export function isWhole({ sheet, width, height }: Drawing): boolean {
+    return width === sheet.width && height === sheet.height
+}
+
+// O caminho de um desenho dentro do site. Os da arte do jogo ficam em uma pasta só deles, e os do wiki, no mesmo lugar em que estão nele.
+// O nome de um pedaço diz qual ele é, como "objeto-toca.8-16-16-16.png": cada pedaço de uma folha é um arquivo, e o resto dela não é publicado.
+export function publishedPath(drawing: Drawing): string {
+    // O que é do desenho.
+    const { path, left, top, width, height } = drawing
+    // O caminho da imagem inteira.
+    const place = path.startsWith(ART) ? PUBLISHED_ART + path.slice(ART.length) : path
+    return isWhole(drawing) ? place : place.replace(/\.png$/, `.${left}-${top}-${width}-${height}.png`)
 }
 
 // Quantas vezes um desenho é ampliado no quadro de dados: um número inteiro, para os pontos continuarem quadrados. Um maior que o quadro fica como é.

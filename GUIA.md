@@ -453,7 +453,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/INDEX.md
 
 ## 7. Desenhos
 
-São as folhas de arte do próprio jogo, da pasta `art/` dele, sem uma cópia aqui: quando o desenho do jogo muda, a página muda junto na publicação seguinte. Para o caminho funcionar, a pasta do wiki fica sempre dentro da do jogo, ao lado de `art/`. Só vão para o site as folhas que ele mostra.
+São as folhas de arte do próprio jogo, da pasta `art/` dele, sem uma cópia aqui: quando o desenho do jogo muda, a página muda junto na publicação seguinte. Para o caminho funcionar, a pasta do wiki fica sempre dentro da do jogo, ao lado de `art/`. Só vai para o site o pedaço que ele mostra, e não o resto da folha.
 
 | O que mostrar      | Como escrever                                                       |
 | ------------------ | ------------------------------------------------------------------- |

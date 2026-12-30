@@ -1,3 +1,4 @@
+import grass from '@kaelor/art/chao-relva.png'
 import hareFlee from '@kaelor/art/CRI-001-lebre-correndo.png'
 import hareWary from '@kaelor/art/CRI-001-lebre-orelhas-baixas.png'
 import hareIdle from '@kaelor/art/CRI-001-lebre-parado.png'
@@ -8,7 +9,7 @@ import burrRoll from '@kaelor/art/CRI-008-carrapicho-rolando.png'
 import bush from '@kaelor/art/objeto-amoreira.png'
 import oak from '@kaelor/art/objeto-carvalho.png'
 import burrow from '@kaelor/art/objeto-toca.png'
-import type { Prop, Scene } from './scene.rules'
+import { GRASS_KINDS, type Cell, type Prop, type Scene } from './scene.rules'
 
 // Quanto leva um quadrado a 200 de velocidade, em milissegundos: é o ritmo da rolada e o da lebre que corre (ACO-001 R1).
 const FAST_TILE = 300
@@ -18,6 +19,12 @@ const oakAt = (x: number, y: number, column: number): Prop => ({ image: oak, siz
 
 // Uma amoreira com frutos.
 const bushAt = (x: number, y: number): Prop => ({ image: bush, size: 32, column: 0, x, y })
+
+// A relva do chão de todas as cenas, com a última variação dela.
+export const GRASS: Cell = { image: grass, size: 16, column: GRASS_KINDS - 1 }
+
+// Os carvalhos das pontas de todas as cenas, contados da beira esquerda ou, com um número negativo, da direita.
+export const EDGES: readonly Prop[] = [oakAt(1, 1, 0), oakAt(-2, 2, 3), oakAt(-4, 5, 1)]
 
 // As cenas que abrem as páginas, pelo identificador. Uma página que não está aqui fica sem cena.
 // As legendas não dizem números: eles são das regras da página, que mudam sem a cena saber.

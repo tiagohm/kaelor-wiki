@@ -93,16 +93,6 @@ img {
     image-rendering: pixelated;
 }
 
-/* A janela de um pedaço de uma folha de arte. */
-.drawing {
-    display: inline-block;
-    overflow: hidden;
-}
-
-.drawing img {
-    display: block;
-}
-
 code {
     font: inherit;
     font-weight: 700;
@@ -297,7 +287,7 @@ aside {
     background: var(--panel);
 }
 
-aside > :is(img, .drawing) {
+aside > img {
     display: block;
     margin: 0 auto 14px;
 }

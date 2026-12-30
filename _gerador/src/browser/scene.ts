@@ -1,7 +1,5 @@
-import grass from '@kaelor/art/chao-relva.png'
-import oak from '@kaelor/art/objeto-carvalho.png'
-import { grassAt, poseAt, stillPose, type Cell, type Scene } from './scene.rules'
-import { SCENES } from './scenes'
+import { CREATURE, grassAt, poseAt, stillPose, type Cell, type Scene } from './scene.rules'
+import { EDGES, GRASS, SCENES } from './scenes'
 
 // Lado de um quadrado, em pixels da arte.
 const TILE = 16
@@ -9,20 +7,10 @@ const TILE = 16
 // Quantas linhas de quadrados a cena mostra.
 const ROWS = 6
 
-// Lado da célula de uma criatura e a linha da folha em que ela olha para a direita (SPRITES/criaturas, seção 1).
-const CREATURE = { size: 32, row: 2 } as const
-
 // A partir de quantas colunas a cena ganha os carvalhos das pontas. Em uma tela estreita, eles cairiam por cima dos outros.
 const WIDE = 18
 
-// Os carvalhos das pontas, contados da beira esquerda ou, com um número negativo, da direita.
-const EDGES = [
-    { x: 1, y: 1, column: 0 },
-    { x: -2, y: 2, column: 3 },
-    { x: -4, y: 5, column: 1 },
-] as const
-
-// Carrega uma imagem. As folhas vêm dentro do próprio script.
+// Carrega uma imagem. O pedaço de cada folha que as cenas usam vem dentro do próprio script.
 async function load(url: string): Promise<HTMLImageElement> {
     // A imagem, que só serve depois de pronta.
     const image = new Image()
@@ -49,7 +37,7 @@ async function play(canvas: HTMLCanvasElement, caption: HTMLElement, scene: Scen
     const context = canvas.getContext('2d')
     if (!context) return
     // Todas as folhas da cena, sem repetição.
-    const urls = [...new Set([grass, oak, ...scene.props.map(({ image }) => image), ...scene.steps.flatMap(({ image }) => image ?? [])])]
+    const urls = [...new Set([GRASS, ...EDGES, ...scene.props, ...scene.steps].flatMap(({ image }) => image ?? []))]
     // As imagens, pelo endereço.
     const images = new Map(await Promise.all(urls.map(async (url) => [url, await load(url)] as const)))
     // Se o leitor pediu menos movimento ao sistema.
@@ -82,12 +70,12 @@ async function play(canvas: HTMLCanvasElement, caption: HTMLElement, scene: Scen
         // As coisas paradas, das mais altas às mais baixas, para a de baixo cobrir a de cima.
         const props = [
             ...scene.props.map((prop) => ({ prop, x: prop.x + center })),
-            ...(columns < WIDE ? [] : EDGES).map(({ x, y, column }) => ({ prop: { image: oak, size: 48, column, x, y }, x: x < 0 ? columns + x : x })),
+            ...(columns < WIDE ? [] : EDGES).map((prop) => ({ prop, x: prop.x < 0 ? columns + prop.x : prop.x })),
         ].sort((a, b) => a.prop.y - b.prop.y)
 
         behind = layer(width, (target) => {
             // A folha da relva.
-            const ground = images.get(grass)
+            const ground = images.get(GRASS.image)
             if (!ground) return
             // Um quadrado de relva por vez.
             for (let y = 0; y < ROWS; y++) {
@@ -109,11 +97,11 @@ async function play(canvas: HTMLCanvasElement, caption: HTMLElement, scene: Scen
         // A folha da criatura, se ela aparece.
         const sheet = images.get(step.image ?? '')
         if (sheet) {
-            // Lado da célula dela.
-            const { size, row } = CREATURE
+            // Lado da célula dela. A folha chega aqui só com a linha em que ela olha para a direita (scene.sheets.ts).
+            const { size } = CREATURE
             // O pé dela fica dois pontos acima da beira do quadrado.
             const [left, top] = [Math.round((x + center) * TILE + (TILE - size) / 2), scene.lane * TILE - 12]
-            context.drawImage(sheet, frame * size, row * size, size, size, left, top, size, size)
+            context.drawImage(sheet, frame * size, 0, size, size, left, top, size, size)
         }
         if (ahead) context.drawImage(ahead, 0, 0)
         if (caption.textContent !== step.caption) caption.textContent = step.caption
