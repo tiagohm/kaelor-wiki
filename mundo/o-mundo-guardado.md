@@ -82,4 +82,3 @@ O [pedregulho](../plantas/pedregulho.md) quebrado não volta nunca.
 - **M11 · Planejado.** Há no máximo um acontecimento por região. No mundo inteiro, são até 3 ao mesmo tempo no pequeno, 5 no médio e 8 no grande, e um novo começa a cada 4, 3 ou 2 dias. Nenhum destrói uma cidade nem mata um morador. Perto do começo, não há nenhum ruim nos 3 primeiros dias.
 - **M12 · Planejado.** Nos povoados, o estoque e os preços mudam enquanto você está longe. Ao chegar, cada morador está onde a rotina dele manda.
 - **M13 · Planejado.** Em cada vila da mata, o personagem pode plantar uma árvore com o próprio nome. Ela fica para sempre.
-- **M14 · Pendente de aprovação.** Perder menos do jogo em uma queda de luz. Alguma coisa ainda se perde.

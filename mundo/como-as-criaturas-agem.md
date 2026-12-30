@@ -107,5 +107,3 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 - **M19 · Planejado.** Os animais tocados pela magia vivem em volta do lugar de onde ela sai. Ao entardecer, voltam para ele, e, à noite, brilham. Quem os segue de longe chega lá.
 
 </details>
-
-- **M20 · Em aberto.** O jogo supôs o que o design não dizia: em que ritmo a vida de uma criatura volta, de zero ao máximo em 4 minutos (R17). Isso fica assim?
