@@ -124,5 +124,6 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 - **M11 · Planejado.** Na mochila, dois cliques fazem a ação principal do item, e arrastar o leva ao corpo, ao cinto, ao chão ou ao uso rápido, que sai do painel (R41). Ícones filtram por tipo.
 - **M12 · Planejado.** No posto, uma grade de ícones com uma ficha só. A tecla B abre a tela do que se faz sem posto (R42).
 - **M13 · Planejado.** Símbolos no lugar das palavras, nas etiquetas (R24), no que o personagem obtém (R27), na pausa (R35) e na lista do quadrado (R46).
-- **M14 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
-- **M15 · Em aberto.** Vai dar para jogar com controle?
+- **M14 · Planejado.** Uma barra mostra quanta vida tem uma criatura ferida.
+- **M15 · Em aberto.** Como se mira de longe, com o arco e as magias, sem marcar um alvo?
+- **M16 · Em aberto.** Vai dar para jogar com controle?

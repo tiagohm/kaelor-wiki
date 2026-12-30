@@ -64,7 +64,7 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 - **R14.** A agressiva desiste em três casos: você está a mais de uma vez e meia da vista dela (R5); ela passa 5 segundos sem ver você; ou ela já se afastou mais de 20 quadrados do território e ainda não alcança você.
 - **R15.** Quem desiste volta andando para o território. Se encontra você de novo, no caminho ou ao chegar, ataca, e dessa vez sem o aviso de 1 segundo. Só não vai atrás de você quando o caminho a faria desistir de novo, por um dos três motivos da R14: passar dos 20 quadrados, ficar longe demais de você, como quando a única passagem de um rio é distante, ou deixar de ver você, como quando a margem mais perto de quem nada fica atrás de uma montanha. Ao seu lado, ela ataca sempre. Isso vale também no território, por 1 hora do mundo depois de desistir. A que derrubou você volta em paz, como diz [Morrer](../acoes/morrer.md).
 - **R16.** A arisca que fugiu passa 1 hora do mundo sem se distrair ao comer.
-- **R17.** Os **ferimentos leves** de uma criatura saram. Com metade da vida ou mais, ela volta inteira depois de 1 hora do mundo sem ser ferida. Com menos da metade, os ferimentos são graves, e ficam para sempre.
+- **R17.** Os **ferimentos leves** de uma criatura saram. Com metade da vida ou mais, a vida dela começa a voltar 1 hora do mundo depois do último ferimento, aos poucos. O ritmo é o mesmo para todas: de zero ao máximo em 4 minutos, como o de uma pessoa que anda. Com menos da metade, os ferimentos são graves, e ficam para sempre.
 
 ## Território e abrigo
 
@@ -108,4 +108,4 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 
 </details>
 
-- **M20 · Em aberto.** O jogo supôs o que o design não dizia: a vida de quem tem ferimentos leves volta de uma vez, e não aos poucos (R17). Isso fica assim?
+- **M20 · Em aberto.** O jogo supôs o que o design não dizia: em que ritmo a vida de uma criatura volta, de zero ao máximo em 4 minutos (R17). Isso fica assim?

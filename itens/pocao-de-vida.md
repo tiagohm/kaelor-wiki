@@ -41,4 +41,4 @@ O único item que cura. Serve até no meio de uma luta.
 - **M2 · Planejado.** A espera de 1 minuto vale também para a poção de mana (ITE-034).
 - **M3 · Planejado.** Aprende-se também com um curandeiro.
 - **M4 · Planejado.** Vale 4,8 no comércio.
-- **M5 · Planejado.** A receita também pede um frasco. Assim, a poção deixa de pesar mais que os materiais gastos nela, como tudo o que se fabrica ([Fabricar](../acoes/fabricar.md)).
+- **M5 · Planejado.** A receita também pede um frasco: 1 de cerâmica ou de vidro, quando existirem. Assim, a poção deixa de pesar mais que os materiais gastos nela, como tudo o que se fabrica ([Fabricar](../acoes/fabricar.md)).
