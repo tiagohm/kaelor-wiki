@@ -8,7 +8,7 @@ export interface Cell {
     readonly column: number
 }
 
-// Lado da célula de uma criatura e a linha da folha em que ela olha para a direita (SPRITES/criaturas, seção 1).
+// Lado da célula de uma criatura e a linha da folha em que ela olha para a direita (seção 6 de docs/DESIGN.md, no repositório do jogo).
 export const CREATURE = { size: 32, row: 2 } as const
 
 // Quantas variações a relva tem.
