@@ -3,7 +3,7 @@ id: ACO-003
 nome: Fabricar
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-29
+conferido: 2026-12-31
 ---
 
 # Fabricar
@@ -19,7 +19,7 @@ Transformar materiais em ferramentas, armas, roupas, comida e poções. **Nunca 
 ## Como se faz
 
 1. Tenha os materiais na mochila.
-2. Pare de frente para a [bancada](../objetos/bancada.md) ou o [caldeirão](../objetos/fogueira-com-caldeirao.md). O que não pede posto se faz em qualquer lugar, pela mochila.
+2. Pare de frente para a [bancada](../objetos/bancada.md) ou o [caldeirão](../objetos/fogueira-com-caldeirao.md). O que não pede posto se faz em qualquer lugar, pela mochila ou pela tecla B, e não aparece na tela de um posto.
 3. Escolha a receita e quantas unidades quer.
 
 - **R1.** É preciso conhecer a receita, ter os materiais e estar de frente para o posto que ela pede.

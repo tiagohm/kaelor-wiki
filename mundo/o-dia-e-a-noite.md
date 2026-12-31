@@ -3,7 +3,7 @@ id: MUN-001
 nome: O dia e a noite
 tipo: Mundo
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-31
 ---
 
 # O dia e a noite
@@ -31,7 +31,7 @@ Um dia do mundo dura 48 minutos, e a hora muda o que as criaturas fazem. Por enq
 - **R2.** É igual em todo lugar e em todos os dias. Não há estações.
 - **R3.** O calendário só conta os dias, desde que o mundo foi criado. O dia vira à meia-noite.
 - **R4.** O tempo para durante a pausa e com o jogo fechado. O que pausa o jogo está em [Fila de pedidos e pausa](../acoes/fila-de-pedidos-e-pausa.md).
-- **R5.** O relógio mostra o sol, das 5h às 21h, ou a lua, à noite. O lugar dele no arco diz quanto já passou. Com o ponteiro sobre ele, aparecem o dia, a hora e o período.
+- **R5.** O relógio mostra o sol, das 5h às 21h, ou a lua, à noite. O lugar dele no arco diz quanto já passou. A hora vem escrita dentro do arco, com os minutos, e o dia do calendário, em um canto, no alto, à esquerda. Com o ponteiro sobre ele, aparecem o dia e o período.
 
 ## O que muda com a hora
 

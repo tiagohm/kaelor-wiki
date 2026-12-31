@@ -3,7 +3,7 @@ id: ACO-002
 nome: Coletar
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-30
+conferido: 2026-12-31
 ---
 
 # Coletar
@@ -43,17 +43,17 @@ Cortar, quebrar, colher e abrir corpos. É de onde vem todo material, e **nunca 
 ## Pegar e largar
 
 - **R7.** Pegar o que está no chão também é com E, e leva 0,5 segundo. Com vários itens no quadrado, escolhe-se entre levar tudo o que couber ou um item só. Sofrer dano não interrompe.
-- **R8.** Largar é na hora, pela mochila: uma unidade ou todas. A coisa cai no quadrado à frente. Quem está andando larga ao fim do passo, sem precisar parar, e quem come, bebe ou troca de arma larga sem esperar terminar. O que se pede para largar antes da [Investida](../habilidades/investida.md) ou da tecla E cai antes delas, à frente de onde o personagem estava.
+- **R8.** Largar é na hora, pela mochila: uma unidade ou todas. A coisa cai no quadrado à frente ou, se ele não aceita nada, aos seus pés. Quem está andando larga ao fim do passo, sem precisar parar, e quem come, bebe ou troca de arma larga sem esperar terminar. O que se pede para largar antes da [Investida](../habilidades/investida.md) ou da tecla E cai antes delas, à frente de onde o personagem estava.
 
 ## Situações comuns
 
-| Situação                                                                                            | O que acontece                                                                                             |
-| --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| **R9.** A mochila enche no meio da coleta?                                                          | O que não cabe cai no chão: onde estava o recurso ou, se ali não há espaço, como na amoreira, aos seus pés |
-| **R10.** Há coisas no chão e um recurso no mesmo quadrado?                                          | A tecla E abre uma lista, e você escolhe, como explica a página [Teclas e tela](../tela/teclas-e-tela.md)  |
-| **R11.** O quadrado à frente não aceita nada, como uma pedra ou a água em que só se nada?           | Não dá para largar ali                                                                                     |
-| **R12.** A mochila está cheia, e não há onde a sobra cair, como para quem nada junto de um arbusto? | A coleta não começa, e o aviso do quadrado diz quanto peso falta                                           |
-| **R14.** Fecho o jogo, ou só a aba, no meio de um corte?                                            | O trabalho dessa vez se perde. Só fica guardado o de quem parou antes de fechar                            |
+| Situação                                                                                              | O que acontece                                                                                             |
+| ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| **R9.** A mochila enche no meio da coleta?                                                            | O que não cabe cai no chão: onde estava o recurso ou, se ali não há espaço, como na amoreira, aos seus pés |
+| **R10.** Há coisas no chão e um recurso no mesmo quadrado?                                            | A tecla E abre uma lista, e você escolhe, como explica a página [Teclas e tela](../tela/teclas-e-tela.md)  |
+| **R11.** O quadrado à frente não aceita nada, como uma árvore, uma pedra ou a água em que só se nada? | A coisa cai aos seus pés. Só quem nada, sem margem à frente, não tem onde largar: nada fica na água        |
+| **R12.** A mochila está cheia, e não há onde a sobra cair, como para quem nada junto de um arbusto?   | A coleta não começa, e o aviso do quadrado diz quanto peso falta                                           |
+| **R14.** Fecho o jogo, ou só a aba, no meio de um corte?                                              | O trabalho dessa vez se perde. Só fica guardado o de quem parou antes de fechar                            |
 
 ## Roadmap
 
