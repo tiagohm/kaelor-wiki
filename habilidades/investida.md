@@ -3,7 +3,7 @@ id: HAB-007
 nome: Investida
 tipo: Habilidade
 texto: em vigor
-conferido: 2026-12-30
+conferido: 2026-12-31
 ---
 
 # Investida
@@ -36,7 +36,7 @@ Para alcançar uma lebre em fuga, para começar uma luta ou para sair da linha d
 ## Limites
 
 - **R6.** Não funciona contra quem está no quadrado vizinho.
-- **R7.** Para diante de qualquer obstáculo e da água em que só se nada. Quem está nadando não a usa.
+- **R7.** Para diante de qualquer obstáculo, da água em que só se nada e da água funda. Quem está nadando não a usa.
 - **R8.** Interrompe o que se faz parado, como coletar, fabricar e trocar de armadura. Não começa enquanto se come, se bebe ou se troca de arma.
 - **R9.** Dá para usá-la entre dois golpes. O golpe seguinte espera o tempo da arma, contado dela.
 - **R10.** Quem a vê reage como a quem corre.

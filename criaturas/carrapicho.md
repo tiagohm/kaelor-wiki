@@ -3,7 +3,7 @@ id: CRI-008
 nome: Carrapicho
 tipo: Criatura
 texto: em vigor
-conferido: 2026-12-30
+conferido: 2026-12-31
 ---
 
 # Carrapicho
@@ -53,7 +53,7 @@ Bola de espinhos do tamanho de um cão, que rola em linha reta sobre quem chega 
 3. Golpeie enquanto ele está preso.
 
 - **R10.** Ao bater em algo que barra o caminho, como uma árvore, um arbusto, uma pedra, um posto ou a montanha, ele fica **preso por 3 segundos**. Nesse tempo está em abertura: nenhum golpe seu erra, e todos causam metade a mais de dano.
-- **R11.** Se nada o para, se ele só atinge outra criatura ou se a rolada chega à beira da água em que só se nada, ele fica em abertura por 1,5 segundo.
+- **R11.** Se nada o para, se ele só atinge outra criatura ou se a rolada chega à beira da água em que só se nada ou da água funda, ele fica em abertura por 1,5 segundo.
 - **R12.** Se a rolada acerta você, ele não fica em abertura, e continua a atacar.
 - **R13.** Uma arma pesada, como a [clava de pedra](../itens/clava-de-pedra.md), bloqueia metade do dano de um ataque que vem da frente.
 - **R14.** Para ele desistir, fique a mais de 12 quadrados, ou fora da vista dele por 5 segundos. Ele também para quando se afasta mais de 20 quadrados do território. Depois volta para casa, e ataca quem encontrar no caminho ou ao chegar, como explica a página [Como as criaturas agem](../mundo/como-as-criaturas-agem.md).
@@ -85,3 +85,4 @@ Que persegue quem carrega amoras. Não é verdade: os dois só se encontram nos 
 - **M3 · Planejado.** Ele também ouve. Dormindo, acorda com um ruído médio ou com uma luz por perto.
 - **M4 · Planejado.** Ele come frutos caídos e presas pequenas, e leva sementes de uma clareira a outra nos espinhos.
 - **M5 · Planejado.** Ele estala os espinhos quando nota alguém, o que se percebe só pelo som, e a batida que ricocheteia soa mais curta e mais aguda.
+- **M6 · Em aberto.** A rolada que chega à beira da água funda deixa o carrapicho em abertura, como na beira da água em que só se nada (R11), ou conta como uma batida, que o prende por 3 segundos (R10)? Hoje vale a abertura.

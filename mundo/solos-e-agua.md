@@ -3,17 +3,17 @@ id: MUN-003
 nome: Solos e água
 tipo: Mundo
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-31
 ---
 
 # Solos e água
 
-O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem anda. A água rasa atrasa, e a média só se atravessa a nado.
+O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem anda. A água rasa atrasa, a média só se atravessa a nado, e na funda ninguém entra.
 
 | Dado     | Valor                           |
 | -------- | ------------------------------- |
 | Solos    | Terra, relva e rocha            |
-| Água     | Rasa e média                    |
+| Água     | Rasa, média e funda             |
 | Direções | Quatro: não se anda na diagonal |
 
 ## Solos
@@ -40,15 +40,16 @@ O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem
 ## Água
 
 - **R6.** A água **rasa** é mais clara, e se atravessa a pé. A **média** é mais escura, e só se atravessa a nado.
+- **R13.** A água **funda** é a mais escura de todas. Ninguém entra nela, nem a pé nem a nado: quem nada para na beira, como diante de um obstáculo. Ela não esconde o que está do outro lado.
 - **R7.** Nadar é lento, mas não cansa: dá para nadar quanto quiser, com qualquer peso.
 - **R8.** Nadando, dá para comer, beber, trocar de arma, mexer no cinto e colher ou pegar o que está na margem. Não dá para trocar de roupa ou armadura, fabricar, golpear, bloquear nem usar habilidades.
 - **R9.** As criaturas do bosque não nadam: param na margem. De lá, ainda atacam quem está na água ao lado delas. A rolada do [carrapicho](../criaturas/carrapicho.md) também alcança o primeiro quadrado de água média.
-- **R10.** Nada fica na água média: não dá para largar uma coisa nela.
+- **R10.** Nada fica na água média nem na funda: não dá para largar uma coisa nelas.
 - **R11.** A água não muda de lugar nem de nível, e não é preciso beber: não há sede.
 
 ## Roadmap
 
-- **M1 · Em desenvolvimento.** Com o mundo gerado por uma seed: a água funda, que barra quem anda e quem nada, e é o mar em volta da ilha, raso na praia e depois fundo; rios que nascem junto de uma montanha e acabam em uma lagoa ou no mar, com trechos rasos para atravessar; passagens estreitas nas montanhas; e trilhas de terra entre as clareiras.
+- **M1 · Em desenvolvimento.** Com o mundo gerado por uma seed: o mar em volta da ilha, raso na praia e depois fundo; rios que nascem junto de uma montanha e acabam em uma lagoa ou no mar, com trechos rasos para atravessar; passagens estreitas nas montanhas; e trilhas de terra entre as clareiras.
 - **M2 · Planejado.** Outros solos, com a velocidade de quem anda neles: estrada, 176; gelo, 150; cascalho, 136; areia e neve, 120; lama, 100; e neve funda, 75, sem poder correr.
 - **M3 · Planejado.** No gelo, quem corre desliza mais 2 quadrados ao parar ou virar.
 - **M4 · Planejado.** Na neve funda, quem passa abre um caminho, que serve para todos até nevar de novo.
