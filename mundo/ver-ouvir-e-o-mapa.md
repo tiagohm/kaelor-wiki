@@ -66,7 +66,8 @@ Você vê a tela inteira, menos o que uma montanha esconde. O que está fora del
 - **M11 · Planejado.** Pegadas ficam no chão por 6 horas do mundo e mostram a direção e o tamanho de quem passou. A perícia de caça revela o resto. A água não guarda nenhuma.
 - **M12 · Planejado.** O que está escondido brilha por um instante quando se chega perto: a 2 quadrados com 5 de Sentidos, e 1 a mais a cada 5 pontos. Há sempre também uma pista que qualquer um vê.
 - **M13 · Planejado.** O mapa marca sozinho os lugares visitados, os acampamentos, o barco e o ponto seguro. Também aceita marcas suas, com um símbolo e uma frase.
-- **M14 · Planejado.** Cada nível de caverna e cada ruína tem o próprio mapa.
-- **M15 · Planejado.** Placas nos cruzamentos dizem o nome dos próximos povoados e a distância.
-- **M16 · Planejado.** Ao entrar em uma região, aparecem o nome dela e uma frase que diz o quanto é perigosa. Antes de uma região mais perigosa, há sempre pelo menos dois sinais, como ossos ou silêncio.
-- **M17 · Planejado.** Viajantes levam o personagem a um povoado que ele já visitou, por 2 moedas a cada hora do mundo de viagem.
+- **M14 · Planejado.** A roda do mouse sobre o mapa o aproxima e o afasta.
+- **M15 · Planejado.** Cada nível de caverna e cada ruína tem o próprio mapa.
+- **M16 · Planejado.** Placas nos cruzamentos dizem o nome dos próximos povoados e a distância.
+- **M17 · Planejado.** Ao entrar em uma região, aparecem o nome dela e uma frase que diz o quanto é perigosa. Antes de uma região mais perigosa, há sempre pelo menos dois sinais, como ossos ou silêncio.
+- **M18 · Planejado.** Viajantes levam o personagem a um povoado que ele já visitou, por 2 moedas a cada hora do mundo de viagem.
