@@ -48,17 +48,18 @@ O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem
 
 ## Roadmap
 
-- **M1 · Planejado.** Outros solos, com a velocidade de quem anda neles: estrada, 176; gelo, 150; cascalho, 136; areia e neve, 120; lama, 100; e neve funda, 75, sem poder correr.
-- **M2 · Planejado.** No gelo, quem corre desliza mais 2 quadrados ao parar ou virar.
-- **M3 · Planejado.** Na neve funda, quem passa abre um caminho, que serve para todos até nevar de novo.
-- **M4 · Planejado.** Cada solo faz o seu ruído, e alguns guardam pegadas. O que isso muda está em [Ver, ouvir e o mapa](ver-ouvir-e-o-mapa.md).
-- **M5 · Planejado.** A chuva, a neve e o fogo mudam o solo por algum tempo.
-- **M6 · Planejado.** No capim alto e no juncal, quem fica parado só é visto a até 2 quadrados.
-- **M7 · Planejado.** Penhascos e fendas não se atravessam. A mata fechada se abre com o machado, como explica a página [Coletar](../acoes/coletar.md).
-- **M8 · Planejado.** As montanhas têm veios de minério, cavernas e passagens estreitas. Um trecho rachado se quebra com a picareta e abre um atalho para sempre.
-- **M9 · Planejado.** Trilhas levam a lugares de interesse, e estradas ligam os povoados.
-- **M10 · Planejado.** A água funda só se atravessa de barco, que é mais rápido que andar e fica onde você o deixa.
-- **M11 · Planejado.** Todo rio nasce junto de uma montanha e acaba em um lago ou no mar. Onde uma estrada o encontra, há uma ponte ou um trecho raso.
-- **M12 · Planejado.** Pesca-se nos pontos em que a água se mexe, e cada água tem os seus peixes.
-- **M13 · Planejado.** Criaturas da água atacam quem nada ou está na margem. Uma sombra na superfície avisa antes.
-- **M14 · Planejado.** Nadar treina uma perícia, que deixa a pessoa mais rápida na água.
+- **M1 · Em desenvolvimento.** Com o mundo gerado por uma seed: a água funda, que barra quem anda e quem nada, e é o mar em volta da ilha, raso na praia e depois fundo; rios que nascem junto de uma montanha e acabam em uma lagoa ou no mar, com trechos rasos para atravessar; passagens estreitas nas montanhas; e trilhas de terra entre as clareiras.
+- **M2 · Planejado.** Outros solos, com a velocidade de quem anda neles: estrada, 176; gelo, 150; cascalho, 136; areia e neve, 120; lama, 100; e neve funda, 75, sem poder correr.
+- **M3 · Planejado.** No gelo, quem corre desliza mais 2 quadrados ao parar ou virar.
+- **M4 · Planejado.** Na neve funda, quem passa abre um caminho, que serve para todos até nevar de novo.
+- **M5 · Planejado.** Cada solo faz o seu ruído, e alguns guardam pegadas. O que isso muda está em [Ver, ouvir e o mapa](ver-ouvir-e-o-mapa.md).
+- **M6 · Planejado.** A chuva, a neve e o fogo mudam o solo por algum tempo.
+- **M7 · Planejado.** No capim alto e no juncal, quem fica parado só é visto a até 2 quadrados.
+- **M8 · Planejado.** Penhascos e fendas não se atravessam. A mata fechada se abre com o machado, como explica a página [Coletar](../acoes/coletar.md).
+- **M9 · Planejado.** As montanhas têm veios de minério e cavernas. Um trecho rachado se quebra com a picareta e abre um atalho para sempre.
+- **M10 · Planejado.** Trilhas levam também a lugares de interesse, e estradas ligam os povoados.
+- **M11 · Planejado.** O barco atravessa a água funda. É mais rápido que andar e fica onde você o deixa.
+- **M12 · Planejado.** Onde uma estrada encontra um rio, há uma ponte ou um trecho raso.
+- **M13 · Planejado.** Pesca-se nos pontos em que a água se mexe, e cada água tem os seus peixes.
+- **M14 · Planejado.** Criaturas da água atacam quem nada ou está na margem. Uma sombra na superfície avisa antes.
+- **M15 · Planejado.** Nadar treina uma perícia, que deixa a pessoa mais rápida na água.

@@ -69,11 +69,11 @@ O [pedregulho](../plantas/pedregulho.md) quebrado não volta nunca.
 
 ## Roadmap
 
-- **M1 · Aprovado.** Abrir um baú, comprar, vender e descobrir um lugar também são salvos na hora, quando existirem.
-- **M2 · Planejado.** Ao criar um mundo, você escolhe a seed ou deixa que ela seja sorteada. A mesma seed dá sempre o mesmo mundo.
+- **M1 · Em desenvolvimento.** Cada mundo nasce de uma seed, escolhida ao abrir o jogo ou sorteada. A mesma seed dá sempre o mesmo mundo.
+- **M2 · Aprovado.** Abrir um baú, comprar, vender e descobrir um lugar também são salvos na hora, quando existirem.
 - **M3 · Planejado.** Longe, vale o que teria acontecido. Até 1 hora do mundo, tudo está como você deixou. De 1 hora a 1 dia, as criaturas já se recuperaram e estão onde deveriam naquela hora. Depois de 1 dia, o lugar se refez. O mesmo vale para quem dorme.
 - **M4 · Planejado.** Nada do que é seu é destruído, roubado ou gasto enquanto você está longe. O acampamento, os baús abertos e os caminhos que você abriu ficam como estavam. A fogueira acesa se apaga.
-- **M5 · Planejado.** Ao criar um mundo, você também escolhe o nome, que pode mudar depois.
+- **M5 · Planejado.** Uma tela de criar o mundo pede a seed e o nome, que pode mudar depois.
 - **M6 · Planejado.** Um mundo pode ter vários personagens, jogados um de cada vez. O mundo é o mesmo para todos, com o que cada um mudou e guardou nele. O mapa e as descobertas são de cada um. Quem não está em jogo não sente fome nem é atacado.
 - **M7 · Planejado.** Apagar um mundo apaga os personagens dele, e por isso pede confirmação. Gastar material de qualidade 4 ou 5 também pede.
 - **M8 · Planejado.** Um lugar de que alguém falou aparece no mapa só como um sinal na direção dele, sem nome. O nome e o lugar exato vêm com a visita.

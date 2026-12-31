@@ -57,7 +57,7 @@ Clareiras cheias de vida, com carvalhos espaçados e uma lagoa. É onde todo per
 
 ### O mapa
 
-- **M1 · Planejado.** Cada mundo tem o próprio bosque, gerado por uma seed, com um começo seguro, água, os recursos e as duas criaturas.
+- **M1 · Em desenvolvimento.** Cada mundo tem o próprio bosque, gerado por uma seed: uma ilha, com mar em volta, montanhas em cadeia, rios, um começo seguro, os recursos e as duas criaturas. Entre as clareiras, ligadas por trilhas de terra, há arvoredos de carvalhos juntos, até a mata fechada existir.
 - **M2 · Planejado.** Paredes de mata fechada separam as clareiras, que se ligam por trilhas. Dá para abrir a mata com o machado, mas o barulho se ouve a 18 quadrados.
 - **M3 · Planejado.** Chove a cada 2 dias, em média. Os cogumelos nascem no dia seguinte.
 - **M4 · Planejado.** O **bosque velho**, de perigo 2: árvores enormes, musgo, clareiras pequenas e mais silêncio.
