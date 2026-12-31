@@ -319,7 +319,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/RULES.md
 | Cada coisa aparece onde acontece           | SIS-30 R4                   | TEL-001 R26 a R29                                          |
 | Explicar cada símbolo                      | SIS-30 R7                   | TEL-001 R15, R58 e Roadmap                                 |
 | O que cada lugar da barra mostra           | SIS-30 R8 e R9              | TEL-001 R21                                                |
-| Os pontos que faltam distribuir            | SIS-30 R10                  | TEL-001 R22                                                |
+| Os pontos que faltam distribuir            | SIS-30 R10                  | TEL-001 R20                                                |
 | O lugar dos companheiros                   | SIS-30 R11                  | Roadmap de TEL-001                                         |
 | Avisos curtos                              | SIS-30 R12                  | TEL-001 R31                                                |
 | Nível novo                                 | SIS-30 R13                  | TEL-001 R30 e Roadmap                                      |
@@ -414,7 +414,20 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/RULES.md
 | Materiais e magia                          | SIS-27 R5                   | Roadmap de MUN-006                                         |
 | Nada estraga com o tempo                   | SIS-27 R16 e R22            | MUN-006 R5                                                 |
 | O desgaste e o conserto                    | SIS-27 R17 a R21 e R24      | MUN-006 R6 e Roadmap                                       |
-| A caixa de um item                         | SIS-30 R19                  | TEL-001 R40                                                |
+| A ficha de um item                         | SIS-30 R19                  | TEL-001 R40                                                |
+| O lugar de cada coisa, e o que não aparece | SIS-30 R2                   | TEL-001 R53                                                |
+| O que fica sempre na tela, e o que não     | SIS-30 R3 e R4              | TEL-001 R70 e R71                                          |
+| O sinal de mana                            | SIS-30 R8                   | TEL-001 R21                                                |
+| O tamanho dos painéis                      | SIS-30 R16                  | TEL-001 R36                                                |
+| O tamanho da interface e a aparência       | SIS-30 R24 a R27            | TEL-001 R63 a R66                                          |
+| O botão de fixar                           | SIS-30 R33                  | TEL-001 R38                                                |
+| O ícone fala primeiro                      | SIS-30 R36                  | TEL-001 R24 e R72                                          |
+| Uma ficha só em cada painel                | SIS-30 R37                  | TEL-001 R73                                                |
+| A lista em uma fileira de ícones           | SIS-30 R38                  | TEL-001 R46                                                |
+| Os gestos e o uso rápido                   | SIS-30 R39                  | TEL-001 R41 e R67                                          |
+| A mochila                                  | SIS-30 R40                  | TEL-001 R40, R68 e Roadmap                                 |
+| O posto de trabalho                        | SIS-30 R41                  | TEL-001 R42, R60 e R69                                     |
+| A ficha do personagem, sem as barras       | SIS-30 R42                  | TEL-001 R58                                                |
 
 ## 4. Roadmap
 
