@@ -73,12 +73,12 @@ O [pedregulho](../plantas/pedregulho.md) quebrado não volta nunca.
 - **M2 · Planejado.** Ao criar um mundo, você escolhe a seed ou deixa que ela seja sorteada. A mesma seed dá sempre o mesmo mundo.
 - **M3 · Planejado.** Longe, vale o que teria acontecido. Até 1 hora do mundo, tudo está como você deixou. De 1 hora a 1 dia, as criaturas já se recuperaram e estão onde deveriam naquela hora. Depois de 1 dia, o lugar se refez. O mesmo vale para quem dorme.
 - **M4 · Planejado.** Nada do que é seu é destruído, roubado ou gasto enquanto você está longe. O acampamento, os baús abertos e os caminhos que você abriu ficam como estavam. A fogueira acesa se apaga.
-- **M5 · Planejado.** Ao criar um mundo, você também escolhe o nome e o tamanho: pequeno, médio ou grande. Só o nome pode mudar depois.
+- **M5 · Planejado.** Ao criar um mundo, você também escolhe o nome, que pode mudar depois.
 - **M6 · Planejado.** Um mundo pode ter vários personagens, jogados um de cada vez. O mundo é o mesmo para todos, com o que cada um mudou e guardou nele. O mapa e as descobertas são de cada um. Quem não está em jogo não sente fome nem é atacado.
 - **M7 · Planejado.** Apagar um mundo apaga os personagens dele, e por isso pede confirmação. Gastar material de qualidade 4 ou 5 também pede.
 - **M8 · Planejado.** Um lugar de que alguém falou aparece no mapa só como um sinal na direção dele, sem nome. O nome e o lugar exato vêm com a visita.
 - **M9 · Planejado.** O livro de descobertas guarda os lugares, as plantas, as criaturas, os materiais e as receitas que o personagem conheceu. Cada registro se completa aos poucos: quem só viu uma criatura não sabe a fraqueza dela. Ele não dá bônus nem conta quanto falta.
 - **M10 · Planejado.** Acontecimentos mudam o mundo longe de você: monstros ocupam uma estrada, falta comida em uma cidade, um animal raro passa. Cada um tem uma causa, dá sinais e termina sozinho em 3 a 10 dias. Quem ajuda ganha algo.
-- **M11 · Planejado.** Há no máximo um acontecimento por região. No mundo inteiro, são até 3 ao mesmo tempo no pequeno, 5 no médio e 8 no grande, e um novo começa a cada 4, 3 ou 2 dias. Nenhum destrói uma cidade nem mata um morador. Perto do começo, não há nenhum ruim nos 3 primeiros dias.
+- **M11 · Planejado.** Há no máximo um acontecimento por região. No mundo inteiro, são até 3 ao mesmo tempo, e um novo começa a cada 4 dias. Nenhum destrói uma cidade nem mata um morador. Perto do começo, não há nenhum ruim nos 3 primeiros dias.
 - **M12 · Planejado.** Nos povoados, o estoque e os preços mudam enquanto você está longe. Ao chegar, cada morador está onde a rotina dele manda.
 - **M13 · Planejado.** Em cada vila da mata, o personagem pode plantar uma árvore com o próprio nome. Ela fica para sempre.

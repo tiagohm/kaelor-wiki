@@ -71,3 +71,4 @@ Você vê a tela inteira, menos o que uma montanha esconde. O que está fora del
 - **M16 · Planejado.** Placas nos cruzamentos dizem o nome dos próximos povoados e a distância.
 - **M17 · Planejado.** Ao entrar em uma região, aparecem o nome dela e uma frase que diz o quanto é perigosa. Antes de uma região mais perigosa, há sempre pelo menos dois sinais, como ossos ou silêncio.
 - **M18 · Planejado.** Viajantes levam o personagem a um povoado que ele já visitou, por 2 moedas a cada hora do mundo de viagem.
+- **M19 · Planejado.** Uma bússola pequena, junto do relógio, aponta em linha reta para o ponto seguro, sem dizer a distância. Em uma caverna, ela não funciona. O mapa mostra as coordenadas de onde você está e do quadrado sob o ponteiro.
