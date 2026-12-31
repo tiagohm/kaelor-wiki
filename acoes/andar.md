@@ -3,7 +3,7 @@ id: ACO-001
 nome: Andar
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-29
+conferido: 2026-12-31
 ---
 
 # Andar
@@ -42,12 +42,12 @@ As criaturas usam as mesmas velocidades. Quem anda a 150 acompanha uma pessoa qu
 - **R5.** Dois seres não ocupam o mesmo quadrado, nem trocam de lugar.
 - **R13.** Se dois querem o mesmo quadrado, entra quem começou o passo antes. No empate, você.
 - **R6.** Um passo iniciado vai até o fim, e o quadrado de destino já é de quem o começou.
-- **R7.** Com o personagem parado, um toque em outra direção só o vira. Segurar a tecla por 0,12 segundo o faz andar.
+- **R7.** Com o personagem parado, um toque em outra direção só o vira. Segurar a tecla por 0,12 segundo o faz andar. A roda do mouse também o vira, e nunca o faz andar ([Teclas e tela](../tela/teclas-e-tela.md)).
 - **R8.** Segurar a direção faz andar sem parar. Uma nova direção vale a partir do próximo quadrado.
 - **R9.** Dá para comer, beber e trocar de arma andando, mas não correndo. Quem corre passa a andar até terminar.
 - **R10.** Um clique com o botão esquerdo leva o personagem até o quadrado, pelo caminho mais rápido. Se há um obstáculo ou alguém nele, o personagem para ao lado. Ele só nada se o clique é na água média, ou se já está nela.
 - **R11.** O caminho do clique desvia dos obstáculos e de quem aparece no meio, e prefere o terreno que você já viu. Sem passagem, o personagem vai até onde der. Ele também para se só vai e volta, como diante de uma criatura que se mexe com ele e fecha sempre a frente. As teclas de correr e de ir em silêncio também valem nele.
-- **R12.** Uma tecla de direção, a tecla E, um golpe, um bloqueio, a [Investida](../habilidades/investida.md) ou a pausa encerram o caminho do clique, e outro clique troca o destino. Sofrer dano ou abrir a mochila não o encerra.
+- **R12.** Uma tecla de direção, a roda do mouse, a tecla E, um golpe, um bloqueio, a [Investida](../habilidades/investida.md) ou a pausa encerram o caminho do clique, e outro clique troca o destino. Sofrer dano ou abrir a mochila não o encerra.
 
 ## Roadmap
 

@@ -42,8 +42,8 @@ Cortar, quebrar, colher e abrir corpos. É de onde vem todo material, e **nunca 
 
 ## Pegar e largar
 
-- **R7.** Pegar o que está no chão também é com E, e leva 0,5 segundo. Com vários itens no quadrado, escolhe-se entre levar tudo o que couber ou um item só. Sofrer dano não interrompe.
-- **R8.** Largar é na hora, pela mochila: uma unidade ou todas. A coisa cai no quadrado à frente ou, se ele não aceita nada, aos seus pés. Quem está andando larga ao fim do passo, sem precisar parar, e quem come, bebe ou troca de arma larga sem esperar terminar. O que se pede para largar antes da [Investida](../habilidades/investida.md) ou da tecla E cai antes delas, à frente de onde o personagem estava.
+- **R7.** Pegar o que está no chão também é com E, e leva 0,5 segundo. Sofrer dano não interrompe. Com vários itens no quadrado, escolhe-se entre levar tudo o que couber ou um item só. De um item, dá para dizer quantas unidades levar, com as teclas − e +, com a roda do mouse sobre o aviso ou, na [lista do quadrado](../tela/teclas-e-tela.md), com o contador. Sem dizer, vêm todas as que cabem. A quantidade vale por uma vez, e é esquecida diante de outro quadrado. Com uma escolhida, tocar em E outra vez, antes de o item chegar à mochila, não leva mais nada.
+- **R8.** Largar é na hora, pela mochila, de uma unidade até todas. A coisa cai no quadrado à frente ou, se ele não aceita nada, aos seus pés. Quem está andando larga ao fim do passo, sem precisar parar, e quem come, bebe ou troca de arma larga sem esperar terminar. O que se pede para largar antes da [Investida](../habilidades/investida.md) ou da tecla E cai antes delas, à frente de onde o personagem estava.
 
 ## Situações comuns
 

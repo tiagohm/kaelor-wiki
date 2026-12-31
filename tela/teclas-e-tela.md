@@ -8,7 +8,7 @@ conferido: 2026-12-31
 
 # Teclas e tela
 
-O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz pelo teclado. Andar, golpear e bloquear também se fazem com o mouse.
+O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz pelo teclado. Andar, virar, golpear, bloquear e agir no quadrado à frente também se fazem com o mouse.
 
 | Dado                 | Valor                                    |
 | -------------------- | ---------------------------------------- |
@@ -20,46 +20,56 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 
 ## Teclas
 
-| Tecla                              | O que faz                                                                                   |
-| ---------------------------------- | ------------------------------------------------------------------------------------------- |
-| **R1.** W, A, S e D, ou as setas   | Andar e virar ([Andar](../acoes/andar.md))                                                  |
-| **R2.** Shift, segurando           | Correr                                                                                      |
-| **R3.** Barra de espaço, segurando | Ir em silêncio. Com Shift junto, vale correr                                                |
-| **R4.** E                          | Agir no quadrado à frente, ou escolher na lista dele                                        |
-| **R5.** V, segurando               | Bloquear ([Lutar](../acoes/lutar.md))                                                       |
-| **R6.** 1 a 6                      | Usar uma habilidade. O Guerreiro tem duas, na 1 e na 2                                      |
-| **R7.** Q, R, F e G                | Comer ou beber o que está no uso rápido, ou dar o lugar ao que o pediu (R41)                |
-| **R8.** I                          | Abrir ou fechar a mochila                                                                   |
-| **R9.** C                          | Abrir ou fechar a ficha do personagem                                                       |
-| **R10.** M                         | Abrir ou fechar o mapa                                                                      |
-| **R69.** B                         | Abrir ou fechar a tela do que se fabrica sem posto                                          |
-| **R11.** P                         | Pausar e voltar. Com o mapa, a ficha ou a tela da morte aberta, que já pausam, não faz nada |
-| **R12.** Esc                       | Fechar a última tela aberta                                                                 |
-| **R51.** Tab                       | Passar para o ícone seguinte da lista do quadrado                                           |
+| Tecla                              | O que faz                                                                                                               |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| **R1.** W, A, S e D, ou as setas   | Andar e virar ([Andar](../acoes/andar.md))                                                                              |
+| **R2.** Shift, segurando           | Correr                                                                                                                  |
+| **R3.** Barra de espaço, segurando | Ir em silêncio. Com Shift junto, vale correr                                                                            |
+| **R4.** E                          | Agir no quadrado à frente, ou escolher na lista dele                                                                    |
+| **R5.** V, segurando               | Bloquear ([Lutar](../acoes/lutar.md))                                                                                   |
+| **R6.** 1 a 6                      | Usar uma habilidade. O Guerreiro tem duas, na 1 e na 2                                                                  |
+| **R7.** Q, R, F e G                | Comer ou beber o que está no uso rápido, ou dar o lugar ao que o pediu (R41)                                            |
+| **R8.** I                          | Abrir ou fechar a mochila                                                                                               |
+| **R9.** C                          | Abrir ou fechar a ficha do personagem                                                                                   |
+| **R10.** M                         | Abrir ou fechar o mapa                                                                                                  |
+| **R69.** B                         | Abrir ou fechar a tela do que se fabrica sem posto                                                                      |
+| **R11.** P                         | Pausar e voltar. Com o mapa, a ficha ou a tela da morte aberta, que já pausam, não faz nada                             |
+| **R12.** Esc                       | Fechar a última tela aberta                                                                                             |
+| **R51.** Tab                       | Passar para o ícone seguinte da lista do quadrado                                                                       |
+| **R80.** − e +                     | Tirar e pôr uma unidade do que se vai pegar do chão, no aviso ou na lista do quadrado. Com um contador em foco, as dele |
 
 ## Mouse
 
-| Botão                                  | O que faz                                                                        |
-| -------------------------------------- | -------------------------------------------------------------------------------- |
-| **R13.** Esquerdo, no mundo            | Andar até o quadrado, ou golpear a criatura que está à frente                    |
-| **R14.** Direito, segurando            | Bloquear, como a tecla V                                                         |
-| **R15.** Nenhum, com o ponteiro parado | Sobre qualquer símbolo da tela, diz o nome dele e, quando ajuda, uma frase curta |
+| Botão                                  | O que faz                                                                                                            |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **R13.** Esquerdo, no mundo            | Andar até o quadrado, ou golpear a criatura que está à frente                                                        |
+| **R14.** Direito, segurando            | Bloquear, como a tecla V                                                                                             |
+| **R15.** Nenhum, com o ponteiro parado | Sobre qualquer símbolo da tela, diz o nome dele e, quando ajuda, uma frase curta                                     |
+| Roda                                   | Virar o personagem. Sobre um contador, muda a quantidade (R78), e com a lista do quadrado aberta, move a marca (R47) |
 
 - **R16.** Um clique em uma parte da tela, como um painel ou uma barra, não mexe no mundo. Só deixa o clique passar o que aparece por cima do mundo: a barra da ação, o que o personagem obteve, os números dos golpes, a seta do destino, os sinais de som, a ficha do quadrado sob o ponteiro (R76), a palavra **Salvando** e os avisos curtos, quando há um painel aberto embaixo deles. O clique que traz a janela de volta não faz mais nada, nem no mundo nem na tela.
 - **R74.** A dica do ponteiro fica acima do símbolo. Junto de uma borda da janela, ela muda de lado para caber inteira.
 - **R76.** Sobre aquilo em que se age, fora da mochila, o ponteiro mostra uma ficha pequena, como a da mochila, sem botões: o ícone, o nome, o que a coisa é e os números, com os símbolos. No uso rápido e na lista do quadrado, é a do item. No mundo, é a do que há no quadrado: o item no chão, o recurso, a criatura, o corpo, o posto e a mochila que ficou de uma morte. O recurso diz a ferramenta que pede, com o sinal de que você a tem ou não, o tempo de coletar, com o seu personagem, e o que rende. O que já foi colhido, como a amoreira sem frutos e o toco, diz que não rende nada agora. A criatura diz o nome, o perigo e a vida, em uma barra, sem o número: o que o corpo dá e como ela ataca se descobrem jogando. O corpo diz a faca que pede, o tempo de abrir e o que dá. Com várias coisas no mesmo quadrado, cada uma tem uma linha: o ícone, o nome, com a quantidade, e o peso. No mundo, a ficha fica presa ao quadrado, do lado de fora do personagem, e some em pausa.
+- **R77.** Um clique no aviso do quadrado à frente (R18) faz o mesmo que a tecla E: pega, coleta, golpeia, abre a lista, e fecha ou reabre a tela do posto. Se falta uma ferramenta ou espaço, a resposta também é a mesma. O clique vale para o quadrado que o aviso mostrava: se o personagem sai dali antes, como com a [Investida](../habilidades/investida.md), nada acontece.
+- **R78.** Sobre um contador, o de largar, o de fabricar ou o de pegar, cada passo da roda muda uma unidade: para cima aumenta, e para baixo diminui, de 1 até o máximo. Sobre o aviso de um item no chão, ela muda quantas unidades pegar. Sobre os filtros da mochila, passa de um para outro. As habilidades e o uso rápido não têm nada na roda: um giro sem querer gastaria mana ou uma poção.
+- **R79.** Em qualquer outro lugar, cada passo da roda vira o personagem um quarto de volta, para baixo no sentido do relógio e para cima ao contrário, sem nunca o fazer andar. No meio de um passo, ele se vira ao fim dele. Ela não o vira:
+    - quando ele perderia o que faz ou o que acabou de pedir, como o corte de uma árvore, uma fabricação, um golpe ou o bloqueio;
+    - com uma tecla de direção apertada;
+    - em pausa;
+    - sobre um painel aberto, mesmo onde nada rola;
+    - com a lista do quadrado aberta, em que ela move a marca (R47).
 
 ## A tecla E
 
 - **R17.** Com alguém no quadrado à frente, ela golpeia, mesmo com coisas embaixo. Sem ninguém, ela faz o que houver ali: pega o que está no chão, abre o corpo de uma criatura, coleta o recurso, ou fecha e reabre a tela do posto.
-- **R18.** Um aviso junto do quadrado mostra a tecla, um ícone, que diz o que ela vai fazer, e uma palavra, que diz no que ela age, como **Carvalho**. Diante de um item no chão, a palavra traz a quantidade, quando é mais de uma, como **3 Pedra**. O ponteiro diz o verbo e, em um recurso ou um corpo, o que ele dá. O aviso fica ao lado do quadrado ou, com um painel aberto desse lado, em cima dele. Diante de um posto, ele só aparece depois que a tela abre, sempre com o ícone de fabricar: o ponteiro diz se a tecla fecha ou reabre a tela. Se falta uma ferramenta, ou se o que está ali não cabe na mochila, o ícone fica apagado, com o sinal de falta, e o motivo toma o lugar da palavra: qual ferramenta, ou quanto peso falta. Com mais de uma coisa ali, ele diz quantas são. Sem nada, a tecla só mostra um aviso curto.
+- **R18.** Um aviso junto do quadrado mostra a tecla, um ícone, que diz o que ela vai fazer, e uma palavra, que diz no que ela age, como **Carvalho**. Diante de um item no chão, a palavra traz a quantidade, quando é mais de uma, como **7 Pedra**. Quem escolhe pegar só uma parte lê as duas, como **3 de 7 Pedra** ([Coletar](../acoes/coletar.md)). O ponteiro diz o verbo e, em um recurso ou um corpo, o que ele dá. O aviso fica ao lado do quadrado ou, com um painel aberto desse lado, em cima dele. Diante de um posto, ele só aparece depois que a tela abre, sempre com o ícone de fabricar: o ponteiro diz se a tecla fecha ou reabre a tela. Se falta uma ferramenta, ou se o que está ali não cabe na mochila, o ícone fica apagado, com o sinal de falta, e o motivo toma o lugar da palavra: qual ferramenta, ou quanto peso falta. Com mais de uma coisa ali, ele diz quantas são. Sem nada, a tecla só mostra um aviso curto.
 - **R19.** Cada toque faz uma coisa só, e segurar não repete.
 
 ## Mais de uma coisa no mesmo quadrado
 
 - **R45.** Dois itens diferentes, um item e um corpo, ou um item e uma planta são coisas diferentes. Com mais de uma, a tecla E abre uma lista, no lugar do aviso. O mundo não para, e andar, bloquear, comer e usar habilidades continuam nas teclas de sempre.
-- **R46.** A lista é uma fileira de ícones: um para cada item, com a quantidade, um para cada espécie de corpo e um para a planta. A mochila que ficou de uma [morte](../acoes/morrer.md) vem primeiro. Com dois itens ou mais, há também **Pegar tudo**, antes deles. Só o ícone marcado mostra o nome, embaixo da fileira.
-- **R47.** A tecla E confirma o ícone marcado, que começa no primeiro possível: com vários itens, dois toques pegam tudo. **Tab** ou a roda do mouse passam para o seguinte, e Shift com Tab volta. Um clique escolhe qualquer um.
+- **R46.** A lista é uma fileira de ícones: um para cada item, com a quantidade, um para cada espécie de corpo e um para a planta. A mochila que ficou de uma [morte](../acoes/morrer.md) vem primeiro. Com dois itens ou mais, há também **Pegar tudo**, antes deles. Só o ícone marcado mostra o nome, embaixo da fileira. Se é o de um item de que cabe mais de uma unidade, embaixo do nome fica o contador de quantas pegar, o mesmo de largar e de fabricar. A lista guarda o lugar dele, para os ícones não andarem quando a marca passa para outro.
+- **R47.** A tecla E confirma o ícone marcado, que começa no primeiro possível: com vários itens, dois toques pegam tudo. **Tab** ou a roda do mouse, em qualquer lugar menos sobre o contador, passam para o seguinte, e Shift com Tab volta. Um clique escolhe qualquer um: o marcado, com a quantidade do contador, e outro, com todas as unidades. Passar a marca para outro ícone esquece a quantidade.
 - **R48.** O que não dá para fazer aparece apagado, com o sinal de falta, e a marca o pula. Com o ponteiro em cima, o motivo aparece junto do nome, como "não cabe: falta 0,5" ou "falta uma faca".
 - **R49.** Escolhas seguidas esperam a vez, na ordem, e o ponteiro sobre cada uma diz se é a de agora ou se está à espera. A lista continua aberta enquanto resta mais de uma coisa.
 - **R50.** Ela fecha com Esc, um passo, uma virada, alguém que entra no quadrado, o mapa, a ficha, a pausa ou a morte. Sofrer dano não a fecha.
@@ -121,7 +131,7 @@ O que cada tecla faz, e o que cada parte da tela mostra. No mundo, tudo se faz p
 - **R39.** Das telas, só o mapa, a ficha e a da morte pausam o jogo. Com a mochila e o posto abertos, o mundo continua.
 - **R40.** A mochila mostra, de cima para baixo: o peso; o personagem, com os oito lugares do corpo em volta; o cinto e o botão de fabricar; os filtros; os grupos, 7 por linha; e a ficha (R73). Um lugar do corpo vazio mostra a silhueta do que vai nele. Um clique em algo que está na mochila, no corpo ou no cinto o escolhe, e outro clique no mesmo lugar desfaz a escolha. A ficha diz o que é o item, a qualidade e, em números com símbolos, o peso e o que ele faz, com os números do seu personagem. O que se come cru e também entra em receitas, como a carne e a fruta, aparece como material e consumível. Uma arma ou uma roupa da mochila é comparada com a que está em uso, em números, com uma seta para cima ou para baixo e a cor. Os botões da ficha, só com o símbolo, são o que dá para fazer com o item.
 - **R67.** Na mochila, no corpo, no cinto e no uso rápido, **um clique** escolhe, e **dois cliques** fazem a ação principal do item: empunhar, vestir, pôr no cinto, comer ou beber, e guardar o que está em uso. **Arrastar** leva ao corpo, ao cinto, ao uso rápido ou ao chão, e só acendem os lugares que aceitam o item. O que está no corpo ou no cinto volta para a mochila arrastado até os grupos. Os botões da ficha fazem tudo o que os gestos fazem. O que é uma ação do personagem entra na fila, como pelo botão. **Largar** um grupo pergunta a quantidade uma vez só, com o mesmo contador de fabricar: um campo de número, com os sinais de menos, mais e máximo.
-- **R68.** Os filtros da mochila são quatro: tudo, equipamento e ferramentas, comida e poções, e materiais. O que é material e consumível aparece nos dois.
+- **R68.** Os filtros da mochila são quatro: tudo, equipamento e ferramentas, comida e poções, e materiais. Um clique ou a roda do mouse os troca. O que é material e consumível aparece nos dois.
 - **R41.** O **uso rápido** fica só na barra do centro. Na ficha de uma comida ou poção, um botão pede o lugar, e a tecla Q, R, F ou G, ou um clique em um deles, responde. Sem esse pedido, as teclas só usam o que está no lugar, mesmo com a mochila aberta: quem bebe no meio de uma luta não troca o item sem querer. O pedido acaba quando a mochila fecha. Também dá para arrastar a comida ou a poção até um lugar. Cada uma só ocupa um lugar: levá-la a outro, arrastando ou pelo botão, a muda de lugar, e o anterior fica vazio. Arrastá-la para fora da barra esvazia o lugar. Escolher o lugar não é uma ação do personagem, e vale em pausa. Quando a comida ou a poção acaba, o lugar continua com ela e mostra zero.
 - **R42.** O botão de fabricar, na mochila, e a tecla B abrem em qualquer lugar a tela do que se faz sem posto. Ela não fecha sozinha, nem com a tecla E, que continua a agir no mundo. Mas, se você para diante de um posto com ela aberta, ela passa a mostrá-lo, e fecha quando você sai dali.
 - **R58.** A ficha do personagem mostra a classe, o nível, a experiência, os cinco atributos, os números de luta e as perícias. Não repete a vida, a mana e a alimentação, que estão nas barras. O atributo escolhido diz para que serve e, em números, o que muda hoje em você. Com pontos a distribuir, ele diz também a quanto cada número passaria, e só o botão põe o ponto. A perícia escolhida diz como cresce, o que o grau já melhora e, quando o mais fácil já não ensina, o que procurar.
