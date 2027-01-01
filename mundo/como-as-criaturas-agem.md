@@ -3,7 +3,7 @@ id: MUN-005
 nome: Como as criaturas agem
 tipo: Mundo
 texto: em vigor
-conferido: 2026-12-30
+conferido: 2027-01-01
 ---
 
 # Como as criaturas agem
@@ -71,6 +71,11 @@ Aqui está o que vale para todas. O que é de cada espécie, como a vista, a vel
 - **R18.** Cada criatura tem um território em volta do lugar em que dorme. Só sai dele para fugir ou para perseguir alguém.
 - **R19.** Algumas têm um abrigo, como a [toca](../objetos/toca-de-lebre.md). Lá dentro, ninguém as vê nem as alcança.
 - **R20.** Por enquanto, as criaturas não caçam umas às outras nem fogem umas das outras.
+
+## Modo pacífico
+
+- **R25.** Ao abrir o jogo, dá para escolher o **modo pacífico**, para explorar o mundo sem ser atacado. Nele, a agressiva ignora você até você a ferir. Ferida, ela avisa e ataca como sempre, até desistir (R14). Na volta e em casa, ignora você de novo, até o próximo ferimento. Um golpe seu que erra não a provoca, nem o ferimento que vem de outra criatura. A arisca foge de você como sempre.
+- **R26.** O modo vale só até o jogo fechar, e o mundo não o guarda: o mesmo mundo abre com ele ou sem ele. A criatura que estava atrás de você sem você a ter ferido desiste assim que o mundo abre no modo pacífico.
 
 ## Situações comuns
 
