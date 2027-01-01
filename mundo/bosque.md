@@ -3,7 +3,7 @@ id: REG-01
 nome: Bosque
 tipo: Lugar
 texto: em vigor
-conferido: 2026-12-31
+conferido: 2027-01-01
 ---
 
 # Bosque
@@ -49,7 +49,7 @@ Uma ilha de clareiras cheias de vida, com carvalhos, rios e montanhas no meio. �
 ## A ilha
 
 - **R9.** Cada mundo tem o próprio bosque, que sai da seed dele, como diz [O mundo guardado](o-mundo-guardado.md). É uma ilha com cerca de 360 mil quadrados de terra, e perto de 800 de um lado ao outro.
-- **R10.** O mar cerca a ilha: raso na praia, e depois fundo. O que cada água deixa fazer está em [Solos e água](solos-e-agua.md).
+- **R10.** O mar cerca a ilha: raso na praia, depois médio, e depois fundo. O que cada água deixa fazer está em [Solos e água](solos-e-agua.md).
 - **R11.** As montanhas formam uma cadeia grande, que atravessa cerca de metade da ilha, e uma ou duas menores. Nenhuma chega à costa: sempre dá para contornar uma cadeia pela praia, ou cruzá-la por uma passagem.
 - **R12.** Os rios nascem ao pé das montanhas e descem até o mar. Há lagoas longe da costa.
 - **R13.** As clareiras, de 10 a 16 quadrados de largura, são ligadas por trilhas de terra. Do ponto seguro chega-se a pé a todas elas e a toda criatura, sem nadar e sem precisar de ferramenta.

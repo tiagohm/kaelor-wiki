@@ -3,7 +3,7 @@ id: MUN-003
 nome: Solos e água
 tipo: Mundo
 texto: em vigor
-conferido: 2026-12-31
+conferido: 2027-01-01
 ---
 
 # Solos e água
@@ -43,7 +43,7 @@ O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem
 
 - **R6.** A água **rasa** é mais clara, e se atravessa a pé. A **média** é mais escura, e só se atravessa a nado.
 - **R13.** A água **funda** é a mais escura de todas. Ninguém entra nela, nem a pé nem a nado: quem nada para na beira, como diante de um obstáculo. Ela não esconde o que está do outro lado.
-- **R16.** O mar é raso na praia, por cerca de 4 quadrados, e depois fundo.
+- **R16.** O mar é raso na praia, por 3 a 4 quadrados. Depois é de água média, por ao menos o dobro dessa largura, e dá para nadar ao longo da costa. Mais longe, é fundo.
 - **R17.** Os rios nascem ao pé de uma montanha e descem até o mar ou até uma lagoa. Juntam-se pelo caminho, e nunca se dividem. O riacho, de 1 ou 2 quadrados de largura, é todo raso. O rio, de 3 a 6, é médio no meio e raso nas margens.
 - **R18.** O rio tem **vaus:** trechos em que o meio também é raso, e se atravessa a pé. De qualquer ponto de um rio, subindo por ele, acha-se em até 96 quadrados um vau ou o trecho em que ele ainda é um riacho.
 - **R19.** A lagoa é rasa na beira e média no meio.
@@ -69,4 +69,4 @@ O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem
 - **M12 · Planejado.** Pesca-se nos pontos em que a água se mexe, e cada água tem os seus peixes.
 - **M13 · Planejado.** Criaturas da água atacam quem nada ou está na margem. Uma sombra na superfície avisa antes.
 - **M14 · Planejado.** Nadar treina uma perícia, que deixa a pessoa mais rápida na água.
-- **M15 · Em aberto.** A faixa rasa da praia, de cerca de 4 quadrados, os 3 de largura das trilhas e das passagens e os 96 entre dois vaus são os valores certos?
+- **M15 · Em aberto.** A faixa rasa da praia, de 3 a 4 quadrados, os 3 de largura das trilhas e das passagens e os 96 entre dois vaus são os valores certos?
