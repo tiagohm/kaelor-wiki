@@ -54,6 +54,7 @@ Uma ilha de clareiras cheias de vida, com carvalhos, rios e montanhas no meio. �
 - **R12.** Os rios nascem ao pé das montanhas e descem até o mar. Há lagoas longe da costa.
 - **R13.** As clareiras, de 10 a 16 quadrados de largura, são ligadas por trilhas de terra. Do ponto seguro chega-se a pé a todas elas e a toda criatura, sem nadar e sem precisar de ferramenta.
 - **R14.** A até uma tela do ponto seguro há água doce. A até 10 passos dele há ao menos um carvalho, um pedregulho, uma amoreira, uma urtiga e uma sálvia.
+- **R15.** Nenhum trecho da ilha fica sem nada. Em todo trecho de 64 por 64 quadrados com mais da metade de terra há ao menos um carvalho, um pedregulho, uma amoreira, uma urtiga e uma sálvia, e moram ao menos duas lebres.
 
 ## O que muda com a hora
 
@@ -73,22 +74,23 @@ Uma ilha de clareiras cheias de vida, com carvalhos, rios e montanhas no meio. �
 - **M4 · Em aberto.** As quantidades de cada trecho de 60 por 60 quadrados são as certas? Partem do que o mapa de antes tinha, e das 10 lebres e dos 4 carrapichos do design.
 - **M5 · Em aberto.** O tamanho das clareiras, de 10 a 16 quadrados, a parte da ilha que os arvoredos cobrem, perto de 15 quadrados em cada 100, e os 10 passos do ponto seguro aos recursos estão bons?
 - **M6 · Em aberto.** A ilha deve ter uma cadeia grande e uma ou duas menores, como hoje?
+- **M7 · Em aberto.** Para o mínimo de cada trecho, a montanha conta como terra, como hoje?
 
 ### O que vive nele
 
-- **M7 · Planejado.** As perdizes (CRI-002) cantam enquanto não há perigo por perto. Quando se calam, algo se aproxima.
-- **M8 · Planejado.** Outros animais: veado (CRI-003), javali (CRI-004), raposa (CRI-005), lince (CRI-006), gralha (CRI-007) e urso (CRI-010).
-- **M9 · Planejado.** Outros seres: o cepo (CRI-009), que se passa por um toco, e a mariposa-lume (CRI-011).
-- **M10 · Planejado.** Outras plantas: freixo, macieira-silvestre, taboa, cogumelos, sineta-da-noite, trufa e erva-lume, além de colmeias.
+- **M8 · Planejado.** As perdizes (CRI-002) cantam enquanto não há perigo por perto. Quando se calam, algo se aproxima.
+- **M9 · Planejado.** Outros animais: veado (CRI-003), javali (CRI-004), raposa (CRI-005), lince (CRI-006), gralha (CRI-007) e urso (CRI-010).
+- **M10 · Planejado.** Outros seres: o cepo (CRI-009), que se passa por um toco, e a mariposa-lume (CRI-011).
+- **M11 · Planejado.** Outras plantas: freixo, macieira-silvestre, taboa, cogumelos, sineta-da-noite, trufa e erva-lume, além de colmeias.
 
 ### Lugares
 
-- **M11 · Planejado.** A árvore-mãe, o pomar esquecido, os marcos de pedra, a árvore das gralhas, a roda de cogumelos e a gruta de raízes.
-- **M12 · Planejado.** Vilas do povo da mata e do povo das margens.
+- **M12 · Planejado.** A árvore-mãe, o pomar esquecido, os marcos de pedra, a árvore das gralhas, a roda de cogumelos e a gruta de raízes.
+- **M13 · Planejado.** Vilas do povo da mata e do povo das margens.
 
 <details>
 <summary>Mostrar um segredo planejado</summary>
 
-- **M13 · Planejado.** O javali fareja trufas enterradas. Quem o segue de longe, sem ser visto, acha onde elas estão. A pista é a terra revolvida em fila.
+- **M14 · Planejado.** O javali fareja trufas enterradas. Quem o segue de longe, sem ser visto, acha onde elas estão. A pista é a terra revolvida em fila.
 
 </details>
