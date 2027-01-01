@@ -189,7 +189,7 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/RULES.md
 | Ações na hora e ações que demoram                   | SIS-01 R16                   | TEL-001 R26, ACO-008 R2 e R3              |
 | Morre quem fica sem vida                            | SIS-02 R15                   | ACO-007, quadro                           |
 | Armas leves e pesadas                               | SIS-06 R19                   | ACO-004 R17 e Roadmap, Roadmap de ACO-006 |
-| Experimentar no posto                               | SIS-07 R18 e R19             | OBJ-001 R3 a R6 e Roadmap                 |
+| Aprender uma receita com o material                 | SIS-07 R18 e R19             | ACO-003 R6                                |
 | O que cada posto faz                                | SIS-07 R26                   | OBJ-001, OBJ-002                          |
 | A espera entre poções                               | SIS-07 R37                   | ITE-033 R2 e Roadmap                      |
 | Uma cura não passa do máximo                        | SIS-02 R24                   | ITE-033 R3                                |
@@ -199,7 +199,6 @@ Identificadores criados com o wiki. Os próximos livres estão em `docs/RULES.md
 | Dois querem o mesmo quadrado                        | SIS-01, casos-limite         | ACO-001 R13                               |
 | Os golpes comuns são rápidos                        | SIS-03 R15                   | ACO-004 R30                               |
 | O equipamento aparece no personagem                 | SIS-06 R30                   | ACO-006 R15                               |
-| Experimentar o que já se conhece                    | SIS-07, casos-limite         | OBJ-001 R4                                |
 | Qualquer material do grupo serve                    | SIS-27 R27                   | ACO-003 R2                                |
 
 ### Números antigos do personagem

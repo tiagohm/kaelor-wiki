@@ -3,7 +3,7 @@ id: ACO-003
 nome: Fabricar
 tipo: Ação
 texto: em vigor
-conferido: 2026-12-31
+conferido: 2027-01-01
 ---
 
 # Fabricar
@@ -31,7 +31,7 @@ Transformar materiais em ferramentas, armas, roupas, comida e poções. **Nunca 
 ## Como se aprende uma receita
 
 - **R5.** Todo personagem já sabe fazer o machado, a picareta e a faca simples.
-- **R6.** As outras se descobrem ao experimentar materiais no posto, como explica a página da [bancada](../objetos/bancada.md).
+- **R6.** As outras se aprendem com os materiais. Quando um item entra na mochila, você passa a conhecer todas as receitas que o usam, mesmo sem ter o resto do que elas pedem. Vale para o que você colhe, pega do chão, tira de um corpo ou fabrica. O que não coube e ficou no chão só ensina quando é pego. Cada receita nova ganha um aviso, com o ícone e o nome do que ela faz e o símbolo do posto.
 - **R7.** O que se aprende é para sempre.
 
 ## O que muda o resultado
@@ -49,7 +49,7 @@ Transformar materiais em ferramentas, armas, roupas, comida e poções. **Nunca 
 | **R12.** Sofro dano no meio de várias unidades?    | A que estava em andamento e as que faltavam são canceladas. As prontas ficam                        |
 | **R13.** O item pronto não cabe na mochila?        | Cai no quadrado à frente ou, se ali não há espaço, como em um posto, aos seus pés                   |
 | **R14.** Posso pedir outra coisa enquanto fabrico? | Sim. Os pedidos esperam em uma fila de até 8, e várias unidades da mesma receita ocupam um lugar só |
-| **R15.** Dá para fabricar nadando?                 | Não, nem o que não pede um posto. Só dá para experimentar materiais, se há um posto à frente        |
+| **R15.** Dá para fabricar nadando?                 | Não, nem o que não pede um posto                                                                    |
 
 ## Roadmap
 

@@ -3,7 +3,7 @@ id: ITE-033
 nome: Poção de vida
 tipo: Item
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2027-01-01
 ---
 
 # Poção de vida
@@ -31,7 +31,7 @@ O único item que cura. Serve até no meio de uma luta.
 <details>
 <summary>Mostrar a receita</summary>
 
-- **R4.** 2 [ervas de cura](erva-de-cura-comum.md), no [caldeirão](../objetos/fogueira-com-caldeirao.md). Leva 2 segundos. Descobre-se ao experimentar a erva no caldeirão.
+- **R4.** 2 [ervas de cura](erva-de-cura-comum.md), no [caldeirão](../objetos/fogueira-com-caldeirao.md). Leva 2 segundos. Aprende-se ao obter a erva.
 
 </details>
 

@@ -3,7 +3,7 @@ id: ITE-348
 nome: Roupa de couro
 tipo: Item
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2027-01-01
 ---
 
 # Roupa de couro
@@ -30,7 +30,7 @@ A primeira peça que protege. Pede o couro de oito lebres.
 <details>
 <summary>Mostrar a receita</summary>
 
-- **R2.** 8 de [couro](couro-comum.md) e 2 de [fibra](fibra-comum.md), na [bancada](../objetos/bancada.md). Leva 8 segundos. Descobre-se ao experimentar couro e fibra na bancada.
+- **R2.** 8 de [couro](couro-comum.md) e 2 de [fibra](fibra-comum.md), na [bancada](../objetos/bancada.md). Leva 8 segundos. Aprende-se ao obter couro ou fibra.
 
 </details>
 

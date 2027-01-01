@@ -3,7 +3,7 @@ id: OBJ-002
 nome: Fogueira com caldeirão
 tipo: Objeto do mapa
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2027-01-01
 ---
 
 # Fogueira com caldeirão
@@ -29,7 +29,6 @@ Onde se cozinha, se fazem poções e se descansa mais depressa.
 
 - **R4.** Está sempre acesa, e o caldeirão, sempre com água. Não é preciso lenha.
 - **R5.** Quem para de frente para ela vê a tela do caldeirão abrir sozinha. Ali se fazem refeições e poções.
-- **R6.** Também dá para experimentar, do mesmo jeito que na [bancada](bancada.md).
 
 <details>
 <summary>Mostrar o que se faz no caldeirão</summary>

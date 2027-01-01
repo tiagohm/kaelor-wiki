@@ -3,7 +3,7 @@ id: ITE-026
 nome: Carne com frutas
 tipo: Item
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2027-01-01
 ---
 
 # Carne com frutas
@@ -30,7 +30,7 @@ A primeira refeição de caldeirão. Sacia quase metade da barra.
 <details>
 <summary>Mostrar a receita</summary>
 
-- **R3.** 1 de [carne](carne.md) e 1 de [fruta](frutas-comuns.md), no [caldeirão](../objetos/fogueira-com-caldeirao.md). Leva 2 segundos e treina a cozinha. Descobre-se ao experimentar carne e fruta no caldeirão.
+- **R3.** 1 de [carne](carne.md) e 1 de [fruta](frutas-comuns.md), no [caldeirão](../objetos/fogueira-com-caldeirao.md). Leva 2 segundos e treina a cozinha. Aprende-se ao obter carne ou fruta.
 
 </details>
 

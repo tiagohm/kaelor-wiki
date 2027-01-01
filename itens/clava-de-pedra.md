@@ -3,7 +3,7 @@ id: ITE-038
 nome: Clava de pedra
 tipo: Item
 texto: em vigor
-conferido: 2026-12-30
+conferido: 2027-01-01
 ---
 
 # Clava de pedra
@@ -32,7 +32,7 @@ Lenta e forte. É a primeira arma que se fabrica, e a única que bloqueia.
 <details>
 <summary>Mostrar a receita</summary>
 
-- **R3.** 3 de [pedra](pedra.md) e 2 de [madeira](madeira-comum.md), na [bancada](../objetos/bancada.md). Leva 10 segundos. Descobre-se ao experimentar pedra e madeira na bancada.
+- **R3.** 3 de [pedra](pedra.md) e 2 de [madeira](madeira-comum.md), na [bancada](../objetos/bancada.md). Leva 10 segundos. Aprende-se ao obter pedra ou madeira.
 
 </details>
 
