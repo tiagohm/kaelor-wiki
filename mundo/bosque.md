@@ -3,7 +3,7 @@ id: REG-01
 nome: Bosque
 tipo: Lugar
 texto: em vigor
-conferido: 2026-12-28
+conferido: 2026-12-31
 ---
 
 # Bosque
@@ -12,19 +12,20 @@ conferido: 2026-12-28
 
 _Desenho de estudo, feito com a arte do jogo. Não é uma tela do jogo._
 
-Clareiras cheias de vida, com carvalhos espaçados e uma lagoa. É onde todo personagem começa, e onde se aprende a ouvir antes de ver.
+Uma ilha de clareiras cheias de vida, com carvalhos, rios e montanhas no meio. É onde todo personagem começa, e onde se aprende a ouvir antes de ver.
 
 | Dado   | Valor                                                         |
 | ------ | ------------------------------------------------------------- |
 | Perigo | 1                                                             |
 | Solos  | Relva, terra e rocha                                          |
 | Água   | Rasa, que se atravessa a pé, e média, que se atravessa a nado |
-| Limite | Montanhas em toda a volta                                     |
+| Limite | O mar, em toda a volta                                        |
 
 ## Como reconhecer
 
-- **R1.** A relva cobre quase tudo. As trilhas são de terra, e há um trecho de rocha.
-- **R2.** As montanhas fecham o mapa e escondem o que está atrás delas. Árvores isoladas e pedregulhos barram o caminho, mas deixam ver.
+- **R1.** A relva cobre quase tudo. As trilhas são de terra, e a rocha fica ao pé das montanhas.
+- **R2.** As montanhas escondem o que está atrás delas. Árvores isoladas e pedregulhos barram o caminho, mas deixam ver.
+- **R8.** Entre as clareiras há **arvoredos:** carvalhos juntos, sem espaço para passar. Dá para abrir caminho neles com o machado.
 
 ## O que há
 
@@ -43,7 +44,16 @@ Clareiras cheias de vida, com carvalhos espaçados e uma lagoa. É onde todo per
 | [Lebre](../criaturas/lebre.md)           | Em volta das tocas, nas clareiras                  | Nenhum |
 | [Carrapicho](../criaturas/carrapicho.md) | Na relva, perto de um pedregulho e longe do começo | 1      |
 
-- **R4.** Por enquanto, todo mundo novo tem o mesmo mapa, de 64 por 40 quadrados, com 256 carvalhos, 18 urtigas, 12 sálvias, 6 lebres e 3 carrapichos. O que se colhe e se caça volta aos poucos, como diz [O mundo guardado](o-mundo-guardado.md). O pedregulho quebrado, não.
+- **R4.** Em cada trecho de 60 por 60 quadrados há cerca de 10 lebres, 4 carrapichos, 15 amoreiras, 24 urtigas, 17 sálvias e 31 pedregulhos. O que se colhe e se caça volta aos poucos, como diz [O mundo guardado](o-mundo-guardado.md). O pedregulho quebrado, não.
+
+## A ilha
+
+- **R9.** Cada mundo tem o próprio bosque, que sai da seed dele, como diz [O mundo guardado](o-mundo-guardado.md). É uma ilha com cerca de 360 mil quadrados de terra, e perto de 800 de um lado ao outro.
+- **R10.** O mar cerca a ilha: raso na praia, e depois fundo. O que cada água deixa fazer está em [Solos e água](solos-e-agua.md).
+- **R11.** As montanhas formam uma cadeia grande, que atravessa cerca de metade da ilha, e uma ou duas menores. Nenhuma chega à costa: sempre dá para contornar uma cadeia pela praia, ou cruzá-la por uma passagem.
+- **R12.** Os rios nascem ao pé das montanhas e descem até o mar. Há lagoas longe da costa.
+- **R13.** As clareiras, de 10 a 16 quadrados de largura, são ligadas por trilhas de terra. Do ponto seguro chega-se a pé a todas elas e a toda criatura, sem nadar e sem precisar de ferramenta.
+- **R14.** A até uma tela do ponto seguro há água doce. A até 10 passos dele há ao menos um carvalho, um pedregulho, uma amoreira, uma urtiga e uma sálvia.
 
 ## O que muda com a hora
 
@@ -57,26 +67,28 @@ Clareiras cheias de vida, com carvalhos espaçados e uma lagoa. É onde todo per
 
 ### O mapa
 
-- **M1 · Em desenvolvimento.** Cada mundo tem o próprio bosque, gerado por uma seed: uma ilha, com mar em volta, montanhas em cadeia, rios, um começo seguro, os recursos e as duas criaturas. Entre as clareiras, ligadas por trilhas de terra, há arvoredos de carvalhos juntos, até a mata fechada existir.
-- **M2 · Planejado.** Paredes de mata fechada separam as clareiras, que se ligam por trilhas. Dá para abrir a mata com o machado, mas o barulho se ouve a 18 quadrados.
-- **M3 · Planejado.** Chove a cada 2 dias, em média. Os cogumelos nascem no dia seguinte.
-- **M4 · Planejado.** O **bosque velho**, de perigo 2: árvores enormes, musgo, clareiras pequenas e mais silêncio.
+- **M1 · Planejado.** Paredes de mata fechada separam as clareiras, que se ligam por trilhas. Dá para abrir a mata com o machado, mas o barulho se ouve a 18 quadrados.
+- **M2 · Planejado.** Chove a cada 2 dias, em média. Os cogumelos nascem no dia seguinte.
+- **M3 · Planejado.** O **bosque velho**, de perigo 2: árvores enormes, musgo, clareiras pequenas e mais silêncio.
+- **M4 · Em aberto.** As quantidades de cada trecho de 60 por 60 quadrados são as certas? Partem do que o mapa de antes tinha, e das 10 lebres e dos 4 carrapichos do design.
+- **M5 · Em aberto.** O tamanho das clareiras, de 10 a 16 quadrados, a parte da ilha que os arvoredos cobrem, perto de 15 quadrados em cada 100, e os 10 passos do ponto seguro aos recursos estão bons?
+- **M6 · Em aberto.** A ilha deve ter uma cadeia grande e uma ou duas menores, como hoje?
 
 ### O que vive nele
 
-- **M5 · Planejado.** As perdizes (CRI-002) cantam enquanto não há perigo por perto. Quando se calam, algo se aproxima.
-- **M6 · Planejado.** Outros animais: veado (CRI-003), javali (CRI-004), raposa (CRI-005), lince (CRI-006), gralha (CRI-007) e urso (CRI-010).
-- **M7 · Planejado.** Outros seres: o cepo (CRI-009), que se passa por um toco, e a mariposa-lume (CRI-011).
-- **M8 · Planejado.** Outras plantas: freixo, macieira-silvestre, taboa, cogumelos, sineta-da-noite, trufa e erva-lume, além de colmeias.
+- **M7 · Planejado.** As perdizes (CRI-002) cantam enquanto não há perigo por perto. Quando se calam, algo se aproxima.
+- **M8 · Planejado.** Outros animais: veado (CRI-003), javali (CRI-004), raposa (CRI-005), lince (CRI-006), gralha (CRI-007) e urso (CRI-010).
+- **M9 · Planejado.** Outros seres: o cepo (CRI-009), que se passa por um toco, e a mariposa-lume (CRI-011).
+- **M10 · Planejado.** Outras plantas: freixo, macieira-silvestre, taboa, cogumelos, sineta-da-noite, trufa e erva-lume, além de colmeias.
 
 ### Lugares
 
-- **M9 · Planejado.** A árvore-mãe, o pomar esquecido, os marcos de pedra, a árvore das gralhas, a roda de cogumelos e a gruta de raízes.
-- **M10 · Planejado.** Vilas do povo da mata e do povo das margens.
+- **M11 · Planejado.** A árvore-mãe, o pomar esquecido, os marcos de pedra, a árvore das gralhas, a roda de cogumelos e a gruta de raízes.
+- **M12 · Planejado.** Vilas do povo da mata e do povo das margens.
 
 <details>
 <summary>Mostrar um segredo planejado</summary>
 
-- **M11 · Planejado.** O javali fareja trufas enterradas. Quem o segue de longe, sem ser visto, acha onde elas estão. A pista é a terra revolvida em fila.
+- **M13 · Planejado.** O javali fareja trufas enterradas. Quem o segue de longe, sem ser visto, acha onde elas estão. A pista é a terra revolvida em fila.
 
 </details>

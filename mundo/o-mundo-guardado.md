@@ -3,7 +3,7 @@ id: MUN-004
 nome: O mundo guardado
 tipo: Mundo
 texto: em vigor
-conferido: 2026-12-29
+conferido: 2026-12-31
 ---
 
 # O mundo guardado
@@ -27,6 +27,8 @@ O jogo salva sozinho, e o que aconteceu não se desfaz. Ao voltar, você encontr
 - **R3.** Por enquanto, há um mundo só, com um personagem.
 - **R25.** Um mundo só abre em um jogo de cada vez. Um segundo jogo no mesmo mundo é recusado, e o primeiro continua.
 - **R4.** Um mundo que já existe continua como é, mesmo quando uma versão nova do jogo cria mundos diferentes.
+- **R27.** Cada mundo nasce de uma **seed:** um texto ou um número, escolhido ao abrir o jogo. Sem uma, ela é sorteada. A mesma seed, na mesma versão do jogo, dá sempre o mesmo mundo. Maiúsculas e espaços contam: "Mar" e "mar" são mundos diferentes.
+- **R28.** A seed do mundo aparece quando o jogo abre, junto do endereço dele. Pedir outra seed para um mundo que já existe é recusado, com um aviso que diz o que fazer: o mundo criado não muda.
 
 ## O que você encontra ao voltar
 
@@ -46,11 +48,11 @@ O que se perde é a ação que estava no meio e a fila, como diz [Fila de pedido
 - **R11.** Mais longe, as criaturas param. Quando você se aproxima, elas continuam de onde estavam.
 - **R12.** Os prazos não param. Mesmo longe, o corpo de uma criatura some no prazo dele, o trabalho deixado no meio de uma árvore ou de uma pedra também, e os ferimentos leves de uma criatura saram, como diz [Como as criaturas agem](como-as-criaturas-agem.md).
 - **R22.** O corpo de uma criatura fica no lugar por 1 dia do mundo, e nunca some à sua vista. Se o prazo acaba com você por perto, ele espera você se afastar, e ainda dá para abri-lo.
-- **R13.** O [bosque](bosque.md) de hoje cabe inteiro nessa distância. Nele, nada chega a parar.
+- **R13.** O [bosque](bosque.md) é bem maior do que essa distância. Longe de você, as criaturas dele param, e os prazos continuam.
 
 ## O que volta
 
-- **R17.** Plantas e animais voltam. A cada prazo, volta metade do que falta, arredondada para cima, até a quantidade que o mapa tinha no começo. O prazo está na página de cada um, conta desde que algo passa a faltar, e é o mesmo com você perto ou longe.
+- **R17.** Plantas e animais voltam. O mapa é contado em trechos de 64 por 64 quadrados. A cada prazo, volta metade do que falta no trecho, arredondada para cima, até a quantidade que ele tinha no começo: o que falta em um não volta em outro. O prazo está na página de cada um, conta desde que algo passa a faltar, e é o mesmo com você perto ou longe.
 - **R18.** Se não sobrou nenhum, o primeiro prazo passa sem trazer nada: a volta demora o dobro para começar. Deixe ao menos um, e o resto vem mais cedo. Os frutos da [amoreira](../plantas/amoreira.md) não seguem estas duas regras: cada arbusto tem o prazo dele, e todos os frutos voltam de uma vez.
 - **R19.** Nada nasce, chega nem some à sua vista, nem um pouco além da borda da tela. O que já devia ter voltado espera você se afastar.
 - **R26.** A planta que não tem onde nascer também espera, até haver um lugar que sirva.
@@ -69,16 +71,16 @@ O [pedregulho](../plantas/pedregulho.md) quebrado não volta nunca.
 
 ## Roadmap
 
-- **M1 · Em desenvolvimento.** Cada mundo nasce de uma seed, escolhida ao abrir o jogo ou sorteada. A mesma seed dá sempre o mesmo mundo.
-- **M2 · Aprovado.** Abrir um baú, comprar, vender e descobrir um lugar também são salvos na hora, quando existirem.
-- **M3 · Planejado.** Longe, vale o que teria acontecido. Até 1 hora do mundo, tudo está como você deixou. De 1 hora a 1 dia, as criaturas já se recuperaram e estão onde deveriam naquela hora. Depois de 1 dia, o lugar se refez. O mesmo vale para quem dorme.
-- **M4 · Planejado.** Nada do que é seu é destruído, roubado ou gasto enquanto você está longe. O acampamento, os baús abertos e os caminhos que você abriu ficam como estavam. A fogueira acesa se apaga.
-- **M5 · Planejado.** Uma tela de criar o mundo pede a seed e o nome, que pode mudar depois.
-- **M6 · Planejado.** Um mundo pode ter vários personagens, jogados um de cada vez. O mundo é o mesmo para todos, com o que cada um mudou e guardou nele. O mapa e as descobertas são de cada um. Quem não está em jogo não sente fome nem é atacado.
-- **M7 · Planejado.** Apagar um mundo apaga os personagens dele, e por isso pede confirmação. Gastar material de qualidade 4 ou 5 também pede.
-- **M8 · Planejado.** Um lugar de que alguém falou aparece no mapa só como um sinal na direção dele, sem nome. O nome e o lugar exato vêm com a visita.
-- **M9 · Planejado.** O livro de descobertas guarda os lugares, as plantas, as criaturas, os materiais e as receitas que o personagem conheceu. Cada registro se completa aos poucos: quem só viu uma criatura não sabe a fraqueza dela. Ele não dá bônus nem conta quanto falta.
-- **M10 · Planejado.** Acontecimentos mudam o mundo longe de você: monstros ocupam uma estrada, falta comida em uma cidade, um animal raro passa. Cada um tem uma causa, dá sinais e termina sozinho em 3 a 10 dias. Quem ajuda ganha algo.
-- **M11 · Planejado.** Há no máximo um acontecimento por região. No mundo inteiro, são até 3 ao mesmo tempo, e um novo começa a cada 4 dias. Nenhum destrói uma cidade nem mata um morador. Perto do começo, não há nenhum ruim nos 3 primeiros dias.
-- **M12 · Planejado.** Nos povoados, o estoque e os preços mudam enquanto você está longe. Ao chegar, cada morador está onde a rotina dele manda.
-- **M13 · Planejado.** Em cada vila da mata, o personagem pode plantar uma árvore com o próprio nome. Ela fica para sempre.
+- **M1 · Aprovado.** Abrir um baú, comprar, vender e descobrir um lugar também são salvos na hora, quando existirem.
+- **M2 · Planejado.** Longe, vale o que teria acontecido. Até 1 hora do mundo, tudo está como você deixou. De 1 hora a 1 dia, as criaturas já se recuperaram e estão onde deveriam naquela hora. Depois de 1 dia, o lugar se refez. O mesmo vale para quem dorme.
+- **M3 · Planejado.** Nada do que é seu é destruído, roubado ou gasto enquanto você está longe. O acampamento, os baús abertos e os caminhos que você abriu ficam como estavam. A fogueira acesa se apaga.
+- **M4 · Planejado.** Uma tela de criar o mundo pede a seed e o nome, que pode mudar depois.
+- **M5 · Planejado.** Um mundo pode ter vários personagens, jogados um de cada vez. O mundo é o mesmo para todos, com o que cada um mudou e guardou nele. O mapa e as descobertas são de cada um. Quem não está em jogo não sente fome nem é atacado.
+- **M6 · Planejado.** Apagar um mundo apaga os personagens dele, e por isso pede confirmação. Gastar material de qualidade 4 ou 5 também pede.
+- **M7 · Planejado.** Um lugar de que alguém falou aparece no mapa só como um sinal na direção dele, sem nome. O nome e o lugar exato vêm com a visita.
+- **M8 · Planejado.** O livro de descobertas guarda os lugares, as plantas, as criaturas, os materiais e as receitas que o personagem conheceu. Cada registro se completa aos poucos: quem só viu uma criatura não sabe a fraqueza dela. Ele não dá bônus nem conta quanto falta.
+- **M9 · Planejado.** Acontecimentos mudam o mundo longe de você: monstros ocupam uma estrada, falta comida em uma cidade, um animal raro passa. Cada um tem uma causa, dá sinais e termina sozinho em 3 a 10 dias. Quem ajuda ganha algo.
+- **M10 · Planejado.** Há no máximo um acontecimento por região. No mundo inteiro, são até 3 ao mesmo tempo, e um novo começa a cada 4 dias. Nenhum destrói uma cidade nem mata um morador. Perto do começo, não há nenhum ruim nos 3 primeiros dias.
+- **M11 · Planejado.** Nos povoados, o estoque e os preços mudam enquanto você está longe. Ao chegar, cada morador está onde a rotina dele manda.
+- **M12 · Planejado.** Em cada vila da mata, o personagem pode plantar uma árvore com o próprio nome. Ela fica para sempre.
+- **M13 · Em aberto.** A volta é contada em trechos de 64 por 64 quadrados, e o design fala em 60 por 60. Vale 64?
