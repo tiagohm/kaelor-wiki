@@ -43,10 +43,10 @@ O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem
 
 - **R6.** A água **rasa** é mais clara, e se atravessa a pé. A **média** é mais escura, e só se atravessa a nado.
 - **R13.** A água **funda** é a mais escura de todas. Ninguém entra nela, nem a pé nem a nado: quem nada para na beira, como diante de um obstáculo. Ela não esconde o que está do outro lado.
-- **R16.** O mar é raso na praia, por 3 a 4 quadrados. Depois é de água média, por ao menos o dobro dessa largura, e dá para nadar ao longo da costa. Mais longe, é fundo.
-- **R17.** Os rios nascem ao pé de uma montanha e descem até o mar ou até uma lagoa. Juntam-se pelo caminho, e nunca se dividem. O riacho, de 1 ou 2 quadrados de largura, é todo raso. O rio, de 3 a 6, é médio no meio e raso nas margens.
+- **R16.** O mar é raso na praia, por 3 a 4 quadrados. Depois é de água média, por ao menos o dobro dessa largura, e dá para nadar ao longo da costa. Mais longe, é fundo. A costa é recortada, sem trechos retos longos.
+- **R17.** Os rios nascem ao pé de uma montanha e descem até o mar ou até uma lagoa. Correm em curvas. Juntam-se pelo caminho, e nunca se dividem. O riacho, de 1 ou 2 quadrados de largura, é todo raso. O rio, de 3 a 6, é médio no meio e raso nas margens.
 - **R18.** O rio tem **vaus:** trechos em que o meio também é raso, e se atravessa a pé. De qualquer ponto de um rio, subindo por ele, acha-se em até 96 quadrados um vau ou o trecho em que ele ainda é um riacho.
-- **R19.** A lagoa é rasa na beira e média no meio.
+- **R19.** A lagoa é rasa na beira e média no meio. A beira dela é irregular.
 - **R7.** Nadar é lento, mas não cansa: dá para nadar quanto quiser, com qualquer peso.
 - **R8.** Nadando, dá para comer, beber, trocar de arma, mexer no cinto e colher ou pegar o que está na margem. Não dá para trocar de roupa ou armadura, fabricar, golpear, bloquear nem usar habilidades.
 - **R9.** As criaturas do bosque não nadam: param na margem. De lá, ainda atacam quem está na água ao lado delas. A rolada do [carrapicho](../criaturas/carrapicho.md) também alcança o primeiro quadrado de água média.
@@ -69,4 +69,4 @@ O chão diz por onde dá para passar. Terra, relva e rocha são iguais para quem
 - **M12 · Planejado.** Pesca-se nos pontos em que a água se mexe, e cada água tem os seus peixes.
 - **M13 · Planejado.** Criaturas da água atacam quem nada ou está na margem. Uma sombra na superfície avisa antes.
 - **M14 · Planejado.** Nadar treina uma perícia, que deixa a pessoa mais rápida na água.
-- **M15 · Em aberto.** A faixa rasa da praia, de 3 a 4 quadrados, os 3 de largura das trilhas e das passagens e os 96 entre dois vaus são os valores certos?
+- **M15 · Em aberto.** A faixa rasa da praia, de 3 a 4 quadrados, os 3 de largura das trilhas e das passagens e os 96 entre dois vaus são os valores certos? E as curvas dos rios e o recorte da costa e das lagoas, de até 3 quadrados, estão bons?

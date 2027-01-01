@@ -53,7 +53,7 @@ Uma ilha de clareiras cheias de vida, com carvalhos, rios e montanhas no meio. �
 - **R11.** As montanhas formam uma cadeia grande, que atravessa cerca de metade da ilha, e uma ou duas menores. Nenhuma chega à costa: sempre dá para contornar uma cadeia pela praia, ou cruzá-la por uma passagem.
 - **R12.** Os rios nascem ao pé das montanhas e descem até o mar. Há lagoas longe da costa.
 - **R13.** As clareiras, de 10 a 16 quadrados de largura, são ligadas por trilhas de terra. Do ponto seguro chega-se a pé a todas elas e a toda criatura, sem nadar e sem precisar de ferramenta.
-- **R14.** A até uma tela do ponto seguro há água doce. A até 10 passos dele há ao menos um carvalho, um pedregulho, uma amoreira, uma urtiga e uma sálvia.
+- **R14.** A até uma tela do ponto seguro há água doce: onde não há rio nem lagoa, uma lagoa pequena e rasa. A até 10 passos dele há ao menos um carvalho, um pedregulho, uma amoreira, uma urtiga e uma sálvia.
 - **R15.** Nenhum trecho da ilha fica sem nada. Em todo trecho de 64 por 64 quadrados com mais da metade de terra há ao menos um carvalho, um pedregulho, uma amoreira, uma urtiga e uma sálvia, e moram ao menos duas lebres.
 
 ## O que muda com a hora
@@ -72,7 +72,7 @@ Uma ilha de clareiras cheias de vida, com carvalhos, rios e montanhas no meio. �
 - **M2 · Planejado.** Chove a cada 2 dias, em média. Os cogumelos nascem no dia seguinte.
 - **M3 · Planejado.** O **bosque velho**, de perigo 2: árvores enormes, musgo, clareiras pequenas e mais silêncio.
 - **M4 · Em aberto.** As quantidades de cada trecho de 60 por 60 quadrados são as certas? Partem do que o mapa de antes tinha, e das 10 lebres e dos 4 carrapichos do design.
-- **M5 · Em aberto.** O tamanho das clareiras, de 10 a 16 quadrados, a parte da ilha que os arvoredos cobrem, perto de 15 quadrados em cada 100, e os 10 passos do ponto seguro aos recursos estão bons?
+- **M5 · Em aberto.** O tamanho das clareiras, de 10 a 16 quadrados, a parte da ilha que os arvoredos cobrem, perto de 15 quadrados em cada 100, e os 10 passos do ponto seguro aos recursos estão bons? E a tela até a água doce, contada como 30 quadrados para os lados e 16 para cima e para baixo?
 - **M6 · Em aberto.** A ilha deve ter uma cadeia grande e uma ou duas menores, como hoje?
 - **M7 · Em aberto.** Para o mínimo de cada trecho, a montanha conta como terra, como hoje?
 
