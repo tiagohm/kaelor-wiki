@@ -72,7 +72,7 @@ Uma ilha de clareiras cheias de vida, com carvalhos, rios e montanhas no meio. �
 - **M2 · Planejado.** Chove a cada 2 dias, em média. Os cogumelos nascem no dia seguinte.
 - **M3 · Planejado.** O **bosque velho**, de perigo 2: árvores enormes, musgo, clareiras pequenas e mais silêncio.
 - **M4 · Em aberto.** As quantidades de cada trecho de 60 por 60 quadrados são as certas? Partem do que o mapa de antes tinha, e das 10 lebres e dos 4 carrapichos do design.
-- **M5 · Em aberto.** O tamanho das clareiras, de 10 a 16 quadrados, a parte da ilha que os arvoredos cobrem, perto de 15 quadrados em cada 100, e os 10 passos do ponto seguro aos recursos estão bons? E a tela até a água doce, contada como 30 quadrados para os lados e 16 para cima e para baixo?
+- **M5 · Em aberto.** O tamanho das clareiras, de 10 a 16 quadrados, a parte da ilha que os arvoredos cobrem, perto de 11 quadrados em cada 100, e os 10 passos do ponto seguro aos recursos estão bons? E a tela até a água doce, contada como 30 quadrados para os lados e 16 para cima e para baixo?
 - **M6 · Em aberto.** A ilha deve ter uma cadeia grande e uma ou duas menores, como hoje?
 - **M7 · Em aberto.** Para o mínimo de cada trecho, a montanha conta como terra, como hoje?
 
