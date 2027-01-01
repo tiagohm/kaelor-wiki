@@ -28,7 +28,7 @@ O jogo salva sozinho, e o que aconteceu não se desfaz. Ao voltar, você encontr
 - **R25.** Um mundo só abre em um jogo de cada vez. Um segundo jogo no mesmo mundo é recusado, e o primeiro continua.
 - **R4.** Um mundo que já existe continua como é, mesmo quando uma versão nova do jogo cria mundos diferentes.
 - **R27.** Cada mundo nasce de uma **seed:** um texto ou um número, escolhido ao abrir o jogo. Sem uma, é sorteado um número. A mesma seed, na mesma versão do jogo, dá sempre o mesmo mundo.
-- **R29.** Um número inteiro de 0 a 4.294.967.295 vale por ele mesmo: cada número é um mundo, e dois números diferentes nunca dão o mesmo. Um texto vira um desses números. Maiúsculas e espaços contam: "Mar" e "mar" são mundos diferentes. Dois textos diferentes podem dar o mesmo mundo, mas é muito raro: uma vez em bilhões.
+- **R29.** Um número inteiro de 0 a 4.294.967.295 vale por ele mesmo: cada número é um mundo, e dois números diferentes nunca dão o mesmo. Um texto vira um desses números. Maiúsculas e espaços contam: "Mar" e "mar" são mundos diferentes. Uma letra com acento vale pelo que se vê, seja qual for o jeito de o teclado a escrever. Dois textos diferentes podem dar o mesmo mundo, mas é muito raro: uma vez em bilhões.
 - **R28.** A seed do mundo aparece quando o jogo abre, junto do endereço dele. A que é um texto aparece com o número que vale: quem escreve esse número como seed tem o mesmo mundo. Pedir outra seed para um mundo que já existe é recusado, com um aviso que diz o que fazer: o mundo criado não muda.
 
 ## O que você encontra ao voltar
